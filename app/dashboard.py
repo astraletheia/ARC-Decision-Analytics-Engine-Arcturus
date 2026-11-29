@@ -1,3 +1,6 @@
+import base64
+from pathlib import Path
+
 import streamlit as st
 import hashlib
 import json
@@ -36,9 +39,44 @@ def apply_roles(data, edited):
 def compute(raw,metadata,roles,config,project_id,dataset_id,code_version):
     return compute_profile(raw,metadata,roles,config,project_id,dataset_id)
 
+def apply_brand_theme():
+    logo_path=Path(__file__).parent.parent/'brand'/'ARC_Brand.svg'
+    logo=base64.b64encode(logo_path.read_bytes()).decode('ascii')
+    st.markdown(f"""
+<style>
+.stApp {{
+  background-color: #101216;
+  background-image: linear-gradient(rgba(16,18,22,.80),rgba(16,18,22,.80)), url("data:image/svg+xml;base64,{logo}");
+  background-repeat: no-repeat;
+  background-position: calc(50% + 9.5vw) calc(50% + 157px);
+  background-size: cover;
+  background-attachment: fixed;
+}}
+[data-testid="stAppViewContainer"] {{ background: transparent; }}
+[data-testid="stHeader"] {{ background: rgba(16,18,22,.88); }}
+[data-testid="stAlertContainer"] {{
+  background-color: rgba(213,183,126,.14) !important;
+  border: 1px solid rgba(213,183,126,.48) !important;
+}}
+[data-testid^="stAlertContent"] {{ color: #E6D6B6 !important; }}
+[data-testid="stBaseButton-primary"] {{
+  background-color: #D5B77E;
+  border-color: #D5B77E;
+  color: #171717;
+}}
+[data-testid="stBaseButton-primary"]:hover {{
+  background-color: #E4C998;
+  border-color: #E4C998;
+}}
+:focus-visible {{ outline-color: #D5B77E; }}
+</style>
+""",unsafe_allow_html=True)
+
 def run():
     st.set_page_config(page_title='ARC — Analysis Routing Core',layout='wide')
+    apply_brand_theme()
     st.title('ARC — Analysis Routing Core')
+    st.subheader('공대생의 데이터분석 의사결정을 도와주는 아크투러스 분석 엔진')
     st.caption('v'+version()+' · 아크투러스 · 분석 경로 결정 엔진 · 개발 중 (정식 릴리스 전)')
     st.session_state.setdefault('projects',{})
     if 'next_page' in st.session_state:
@@ -61,7 +99,7 @@ def run():
     st.session_state.setdefault('menu','Overview')
     page=st.segmented_control(
         'Workspace',
-        ['Overview','Data Manager','Data Inspection','AI Index','Data Audit','Decision Engine','Knowledge','Reports'],
+        ['Overview','Data Manager','Data Inspection','AI Index','Data Audit','General EDA','Physical Features','Analysis Evidence','Deep Routing','Decision Engine','Knowledge','Reports'],
         key='menu',required=True,width='stretch',wrap=False,
     ) or 'Overview'
     datasets=state['datasets']
@@ -84,6 +122,10 @@ def run():
         a.metric('프로젝트',pid);b.metric('등록 Dataset',len(datasets));c.metric('현재 단계','감사 완료' if profile else 'CSV 등록 / 감사')
         st.write('분석 목적: '+state['purpose'])
         st.write('마지막 감사: '+(profile['created_at'] if profile else '없음'))
+        st.subheader('ARC-EXP-001 실행 결과')
+        exp001_result=Path(__file__).parent.parent/'docs'/'experiments'/'ARC-EXP-001'/'RESULT.md'
+        if exp001_result.is_file():
+            st.markdown(exp001_result.read_text(encoding='utf-8'))
         st.info('다음 작업: '+('관측 단위·변수 의미·라벨 신뢰성을 검토하고 Decision Engine에서 전제를 확인하세요.' if profile else 'Data Manager에서 CSV를 등록하고 Data Audit를 실행하세요.'))
         if profile:
             st.write('해결할 데이터 문제');st.json(profile['quality_issues'],expanded=False)
@@ -132,10 +174,10 @@ def run():
                 st.button('README 연결 및 AI 인덱스 해석',on_click=navigate,args=('AI Index',),key='go_ai_'+did)
                 from data_engine.semantics import role_proposals
                 proposals=role_proposals(df)
-                if data.get('role_inference_version')!='arc-0.1.0':
+                if data.get('role_inference_version')!='arc-0.0.1':
                     st.info('이 Dataset은 이전 분류 규칙으로 등록됐습니다. 최신 자동 후보를 적용한 뒤 역할을 검토하세요.')
                     if st.button('현재 기준의 자동 역할 후보로 갱신',key='refresh_roles_'+did):
-                        data['roles']=infer_roles(df);data['role_confirmations']={};data['role_inference_version']='arc-0.1.0'
+                        data['roles']=infer_roles(df);data['role_confirmations']={};data['role_inference_version']='arc-0.0.1'
                         if data.get('index_spec'): data['index_spec']['status']='stale'
                         ensure_audit(data,pid,did,state['purpose'])
                         st.rerun()
@@ -159,6 +201,24 @@ def run():
     elif page=='Data Audit':
         from app.audit_view import render
         render(data,pid,did,state['purpose'],render_profile)
+    elif page=='General EDA':
+        from app.exp001 import render_general_eda
+        render_general_eda(data,pid,did)
+    elif page=='Physical Features':
+        from app.exp001 import render_physical_features
+        render_physical_features(data)
+    elif page=='Analysis Evidence':
+        st.header('Analysis Evidence')
+        if not data:
+            st.info('Dataset을 먼저 등록하세요.')
+        else:
+            evidence=data.get('evidence_registry',[])
+            st.metric('Evidence',len(evidence))
+            if evidence: st.json(evidence)
+            else: st.info('아직 생성된 Evidence가 없습니다.')
+    elif page=='Deep Routing':
+        from app.exp001 import render_routing
+        render_routing(data,state['purpose'])
     elif page=='Decision Engine':
         if data and data.get('audit_state',{}).get('status') in {'failed','saved_result','source_required'}:
             st.info('최신 입력에 대한 감사가 준비되지 않았습니다. Data Audit에서 설정 또는 원본 연결을 확인하세요.');return
@@ -169,6 +229,9 @@ def run():
         kb=load_registry();st.metric('Methods',len(kb['methods']));st.metric('Conditions',len(kb['conditions']))
         term=st.text_input('지식 검색')
         st.dataframe(pd.DataFrame([{'id':m['id'],'name':m['name']} for m in kb['methods'] if term.lower() in (m['id']+m['name']).lower()]),alt='Knowledge methods')
+        st.divider()
+        from app.expert_system import render
+        render()
     elif page=='Reports':
         if not profile: st.info('감사를 먼저 실행하세요.');return
         st.download_button('JSON 보고서',safe_json(profile),'audit.json','application/json')

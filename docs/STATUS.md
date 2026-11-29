@@ -1,6 +1,6 @@
 # ARC 현재 상태
 
-2026-11-29 · v0.1.0 개발 중 · Data Inspection & Attribute Management.
+2026-11-29 · v0.1.1 개발 중 · Data Inspection & Attribute Management.
 
 | 영역 | 현재 구현 | 남은 범위 |
 |---|---|---|
@@ -12,8 +12,10 @@
 | 복원·보존 | Raw 불변·데이터/속성 Undo·원본 복원·프로젝트 저장/복원 | Undo 개수 제한, 원본 재연결 필요할 수 있음 |
 | 감사 개선 | 상태·검토 목록·역할별 검사·Feature 목록·시간/순서 독립 | P1 센서/물리 추가 검사는 후속 |
 | 후속 연결 | 버전·행/컬럼 ID·Attribute/Audit·검토 사실을 전달하는 계약 | 실제 Evidence/Decision Registry 완전 UI 제외 |
-| General EDA | 기존 기초 그래프와 제한 기술통계 유지 | 핵심 EDA 선택 실행·표준 근거 통합 |
-| Routing | 기존 조건 JS 엔진, 확인된 공통 속성만 조건 전달 | EDA 근거 기반 추천 우선순위·다음 행동 통합 |
+| General EDA | 단변량 통계·히스토그램·Pearson/Spearman 관계·그룹 기술통계 구현 | 표준 Evidence UI 및 실데이터 확정 검증 후속 |
+| Physical Features | 회전동력·온도차·회전 기본주파수 합성 검증 구현 | 속성 기반 자동 컬럼 대응·Derived 저장 후속 |
+| Evidence/Decision/Routing | Evidence/Stale 계약·규칙 기반 Decision·Route 우선순위 초안 구현 | 프로젝트 영속화·완전 Trace UI·실데이터 추천 검증 후속 |
+| Routing | 기존 조건 JS 엔진과 Python 규칙 초안 재사용 | AI4I/KAMP에서 추천 적합성 측정 후속 |
 | 공학 분석/ML | 확장 경계 유지 | 고급 실행·학습은 HOLD/후속 |
 | KPI | 작업·속성 시각/이유/버전 기록 기반 | 수동 비교·추천 품질·시간 절감 미측정 |
 

@@ -2,7 +2,7 @@
 
 **Analysis Routing Core · 아크투러스 · 분석 경로 결정 엔진**
 
-v0.1.0 개발 중 · Engineering Analysis Accelerator · 현재 단계: **Data Inspection & Attribute Management**.
+v0.1.1 개발 중 · Engineering Analysis Accelerator · 현재 단계: **Data Inspection & Attribute Management**.
 
 외부 LLM에서 확보한 데이터 설명과 공학 지식을 구조화하고, 실제 데이터 검사·검토된 속성·분석 전제와 연결해 반복적인 준비와 분석 경로 결정의 비용을 줄인다. 이번 단계는 검사·속성·작업 사본·이력의 기반을 구현했다. 본격 General EDA와 심화 Routing의 완성, 시간 절감 효과 또는 정식 릴리스를 뜻하지 않는다.
 
@@ -47,14 +47,21 @@ Conda 초기화가 적용되지 않은 터미널에서는 기존 환경의 Pytho
 
 ## 문서
 
-| 문서 | 내용 |
-|---|---|
+| 문서                                       | 내용                                       |
+| ------------------------------------------ | ------------------------------------------ |
 | [프로젝트 정의](docs/PROJECT_DEFINITION.md) | 현재 단계의 목적·역할·P0 완료 기준·HOLD |
-| [로드맵](ROADMAP.md) | 기반 검증 이후 EDA·Routing·실증 |
-| [구조와 계약](docs/ARCHITECTURE.md) | Attribute·Working·Audit·후속 엔진 계약 |
-| [AI Profile](docs/AI_INDEX.md) | 외부 JSON·출처·검증·충돌 처리 |
-| [개발 결과](docs/DEVELOPMENT_LOG.md) | 구현/미구현·파일 변경·검증 보고 |
-| [검증](docs/VALIDATION.md) | 실제 데이터 및 재현 명령·한계 |
-| [변경 기록](CHANGELOG.md) | v0.1.0 Unreleased |
+| [로드맵](ROADMAP.md)                        | 기반 검증 이후 EDA·Routing·실증          |
+| [구조와 계약](docs/ARCHITECTURE.md)         | Attribute·Working·Audit·후속 엔진 계약  |
+| [AI Profile](docs/AI_INDEX.md)              | 외부 JSON·출처·검증·충돌 처리           |
+| [개발 결과](docs/DEVELOPMENT_LOG.md)        | 구현/미구현·파일 변경·검증 보고          |
+| [검증](docs/VALIDATION.md)                  | 실제 데이터 및 재현 명령·한계             |
+| [변경 기록](CHANGELOG.md)                   | v0.1.1 Unreleased                          |
 
-현재 코드 경계는 ARC.py, app/, core/, data_engine/, engineering/, machine_learning/, knowledge/, tests/, docs/다. 과거 ALT 계보는 legacy/alt_history/, 이번 단계 전 ARC 사본과 요청 원문은 legacy/arc_history/before_inspection/에 보존했다. 원본 제조데이터·지식 Registry·Git 이력·버전 0.1.0은 유지한다.
+현재 코드 경계는 ARC.py, app/, core/, data_engine/, engineering/, machine_learning/, knowledge/, tests/, docs/다. 과거 ALT 계보는 legacy/alt_history/, 이번 단계 전 ARC 사본과 요청 원문은 legacy/arc_history/before_inspection/에 보존했다. 원본 제조데이터·지식 Registry·Git 이력·버전 0.0.1은 유지한다.
+
+## 브랜드 색상
+
+- 샴페인 골드 기본 포인트: `#D5B77E`
+- 강조/hover: `#E4C998`
+- 어두운 배경: `#101216`
+- 안내 및 상태 박스는 샴페인 골드 계열로 통일한다.

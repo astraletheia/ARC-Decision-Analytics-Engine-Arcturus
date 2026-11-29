@@ -1,14 +1,33 @@
 # ARC Changelog
 
-새 버전 계보는 0.1.0부터 시작한다. 이전 V1/V2 내역은 [레거시 체인지로그](legacy/alt_history/root_documents/CHANGELOG.md)에 보존하며 ARC 릴리스 목록에 포함하지 않는다.
+새 버전 계보는 0.0.1부터 시작한다. 이전 V1/V2 내역은 [레거시 체인지로그](legacy/alt_history/root_documents/CHANGELOG.md)에 보존하며 ARC 릴리스 목록에 포함하지 않는다.
 
-## [0.1.0] — 개발 중 / Unreleased
+## [0.1.1] — 개발 중 / Unreleased
+
+### 2026-11-29 — ARC-EXP-001 판정 보정
+
+- Audit 결측 사실을 D06의 `missing_checked` 조건으로 전달했다.
+- D07을 정적 운전영역 분석과 시간 변화점 분석으로 분리했다.
+- 회전동력 분포, 온도차, 정상·고장 기술 비교, 속도·토크 운전영역을 검증했다.
+- 실제 Evidence JSON과 전체 Decision Trace를 생성했다.
+- Blind Track의 라벨·식별자 격리와 공개 고장 규칙 비사용을 검증했다.
+
+## [0.0.1] — 개발 중 / Unreleased
+
+### 2026-11-29 — EXP-001 초기 파이프라인
+
+- General EDA, Physical Features, Evidence, Decision, Deep Routing 초안을 구현했다.
+- AI4I 독립 기준 분석 문서와 ARC-EXP-001 작업 계획을 추가했다.
+- 전문가 시스템 모듈과 원본 마크다운 보존문서가 포함되어 있다.
+- 전체 127개 회귀 검증과 AI4I 직접 EDA 검증을 수행했다.
+
+## [0.0.1] — 개발 중 / Unreleased
 
 ### 2026-11-29 — 프로젝트 재정립
 
 - 프로젝트를 ARC(아크투러스), Analysis Routing Core, 분석 경로 결정 엔진으로 변경했다.
 - 프로젝트 폴더·진입점을 ARC/ARC.py로 변경하고 화면·보고서·HTML 내보내기·AI 명세 파일 이름과 환경 변수를 통일했다.
-- VERSION을 0.1.0으로 설정했다. 정식 출시·전체 검증 완료 표시는 하지 않는다.
+- VERSION을 0.0.1으로 설정했다. 정식 출시·전체 검증 완료 표시는 하지 않는다.
 - 선행 버전 소스·문서·검증·편집기 복구 기록을 legacy/alt_history/로 이관하고 소스 사본의 SHA-256을 기록했다.
 - 프로젝트 정의·로드맵·제약·구조·실행 안내·검증 기준을 새 계보에 맞게 재작성했다.
 - 기존 감사·매핑·자동 감사·규칙 Registry는 선행 기반으로 유지했다. 실제 데이터와 과거 프로젝트 결과 및 Git 이력은 보존했다.
@@ -24,5 +43,13 @@
 - 외부 AI용 양식/Schema/프롬프트·Import 검증/Preview/승인/Export를 추가했다. 새로운 내부 LLM API는 추가하지 않았다.
 - Raw/Working/View/Derived를 분리하고 승인 전처리·전후 통계·데이터 Undo/복원·이력·프로젝트 복원을 구현했다.
 - 데이터/속성 버전과 stale 방지, 삭제 후 구간 재검사, 역할별 검사·Feature 구분, 확인된 속성의 기존 조건 브리지를 개선했다.
-- 배경 #101216, 강조 #D5B77E를 적용했다. 원본·Registry·이전 소스·Git 이력·버전 0.1.0을 유지했다.
+- 배경 #101216, 강조 #D5B77E를 적용했다. 원본·Registry·이전 소스·Git 이력·버전 0.0.1을 유지했다.
 - 실제 검증 결과와 한계는 docs/VALIDATION.md에 기록한다. P1·본격 EDA/Routing·KPI는 후속 범위다.
+
+### 2026-11-29 — ARC-EXP-001 기준 분석 기반
+
+- General EDA를 단변량·관계·그룹 기술통계 모듈로 분리하고 합성 테스트를 추가했다.
+- 회전동력, 온도차, 회전 기본주파수를 단위 검증 기반 파생변수로 구현했다.
+- Evidence, Decision, Deep Route 초안을 추가하고 Streamlit의 최소 화면을 연동했다.
+- AI4I 독립 기준 분석과 EXP-001 작업 계획을 `docs/experiments/ARC-EXP-001/`에 기록했다.
+- 이 변경은 전체 릴리스 또는 추천 품질 검증 완료를 의미하지 않는다.

@@ -259,7 +259,7 @@ def render(data,pid,did,purpose):
     ensure_workspace(data);ensure_profile(data,did);ensure_audit(data,pid,did,purpose)
     key='inspect_'+pid+'_'+did
     st.header('Data Inspection & Attribute Management')
-    st.caption('ARCTURUS · Raw / Working / Filtered View / Derived Dataset · v0.1.0')
+    st.caption('ARCTURUS · Raw / Working / Filtered View / Derived Dataset · v0.1.1')
     page=st.segmented_control('Inspection workspace',['Data Quality','Data Explorer','Attribute Mapping','AI Profile','Data Preparation','Operation History'],default='Data Quality',key=key+'_page',required=True,width='stretch')
     try:
         if page=='Data Quality': quality(data,key+'_quality')

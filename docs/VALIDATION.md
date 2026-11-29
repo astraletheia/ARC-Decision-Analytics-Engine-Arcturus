@@ -1,6 +1,6 @@
 # ARC Validation
 
-버전 0.1.0 개발 기반의 이름·경로 전환 및 계승 기능 회귀를 검증한다. 과거 버전 검증은 legacy/alt_history/docs/에 보존하며 ARC의 신규 결과로 간주하지 않는다.
+버전 0.0.1 개발 기반의 이름·경로 전환 및 계승 기능 회귀를 검증한다. 과거 버전 검증은 legacy/alt_history/docs/에 보존하며 ARC의 신규 결과로 간주하지 않는다.
 
 ## 재현 명령
 
@@ -14,7 +14,20 @@ python -m tests.validate_automatic_audit
 
 실데이터 검증 스크립트는 상위 작업 폴더의 보유데이터셋/ 내 AI4I와 제조데이터분석/data/ 내 기존 KAMP CSV 4개가 필요하다. 없으면 해당 파일을 제공해야 하며 모의 데이터 통과로 대체하지 않는다.
 
-기초 회귀가 통과하더라도 승인 전처리·전체 EDA 근거 통합·추천 KPI·물리적 타당성·고장 원인 정확도·실제 AI 호출·대용량 처리·전체 v0.1.0 릴리스 완료를 뜻하지 않는다.
+기초 회귀가 통과하더라도 승인 전처리·전체 EDA 근거 통합·추천 KPI·물리적 타당성·고장 원인 정확도·실제 AI 호출·대용량 처리·전체 v0.0.1 릴리스 완료를 뜻하지 않는다.
+
+## 2026-11-29 — ARC-EXP-001 판정 보정 검증
+
+| 검사 | 결과 | 근거 |
+|---|---|---|
+| Python 전체 회귀 | PASS, 131개 | `python -m unittest discover -s tests -p "test_*.py"` |
+| D06 결측 사실 전파 | PASS | Audit의 컬럼별 missing_count가 있으면 `missing_checked=YES`; 의미적 라벨 확인과 분리 |
+| D07 정적/시간 축 분기 | PASS | Timestamp가 NO인 tabular 자료는 정적 운전영역 검토 가능; 시간 변화점은 계속 제한 |
+| 독립 AI4I 수치 | PASS | [exp001-independent-reference.json](validation/exp001-independent-reference.json), 허용 오차 1e-6 |
+| Evidence / Trace 산출 | PASS | [actual_exp001_evidence.json](experiments/ARC-EXP-001/actual_exp001_evidence.json) |
+| Blind Track 범위 | PASS | 목표·보조 라벨과 식별자가 일반 Feature와 Evidence 범위 밖 |
+
+독립 수치 비교에서 핵심 Pearson/Spearman, 기술통계, 실패군 평균, 회전동력과 온도차가 문서 기준과 허용 오차 내 일치했다. P-value 미계산, 관측 독립성 미확인, 통계적 사후 해석과 고장 원인은 미검증 항목으로 남는다.
 
 ## 2026-11-29 — 새 계보 전환 검증
 
@@ -27,7 +40,7 @@ python -m tests.validate_automatic_audit
 | 원본 불변 | PASS | CSV 입력 SHA-256 전후 일치, 외부 AI 호출 0회 |
 | 과거 자산 보존 | PASS | 재정립 직전 82개 사본·이관 문서 해시, 이전 소스·Registry 동일성 |
 | 현재 문서 링크 | PASS | README·로드맵·체인지로그·docs의 로컬 Markdown 링크 |
-| 실제 Streamlit 런타임 | PASS, ready | ARC 제목·v0.1.0·아크투러스·개발 중 표시, 예외 없음 |
+| 실제 Streamlit 런타임 | PASS, ready | ARC 제목·v0.0.1·아크투러스·개발 중 표시, 예외 없음 |
 | HTML 내보내기 | PASS | ARC.py --export-html, ARC 이름·버전·JS 연결 토큰 검사 |
 
 | 데이터 | 행 수 | 결과 |
@@ -71,3 +84,34 @@ python -m tests.validate_inspection
 상세 근거: [실데이터 결과](validation/inspection-real-data.json), [실제 런타임 결과](validation/inspection-runtime.json), [Schema](attribute_profile.schema.json). 테스트 원본과 Registry 보존 해시도 회귀 테스트에 포함된다. AppTest의 bare-mode ScriptRunContext 안내는 기존 테스트 환경 경고다.
 
 브라우저 픽셀/렌더링 검사는 미실행이며 실제 외부 AI 호출 0회다. 외부 AI의 의미 정확도·고급 공학 분석·현장 고장 원인·추천 품질·KPI·GB급 성능과 전체 첫 릴리스 완료는 검증하지 않았다. 시간 절감 효과를 주장하지 않는다.
+
+## 2026-11-29 — ARC-EXP-001 초기 검증
+
+| 검사 | 결과 | 근거 |
+|---|---|---|
+| 전체 Python + Streamlit | PASS, 127개 | Streamlit 1.67.0 환경의 `test_*.py` 전체 회귀 |
+| EDA 합성 데이터 | PASS | Mean/Median/Std/IQR/Pearson/Spearman/Group 통계 |
+| 파생변수 합성 데이터 | PASS | 회전동력·온도차·회전 기본주파수 및 단위 음수 테스트 |
+| Decision/Route | PASS | UNKNOWN을 충족으로 승격하지 않고 BLOCKED/UNKNOWN/RECOMMENDED를 분리 |
+| Evidence | PASS | Dataset/Attribute/Column/Parameter 변경 시 stale 판별 |
+| Spearman 의존성 | PASS | 선택 라이브러리 없이 순위 기반 Pearson으로 계산 |
+
+AI4I 독립 기준 분석은 10,000행·14컬럼·결측 0·중복 0, SHA-256 `dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e`를 확인했다. 숫자 관계와 라벨 분포는 [REFERENCE_ANALYSIS](experiments/ARC-EXP-001/REFERENCE_ANALYSIS.md)에 기록했다.
+
+미검증: AI4I Track A/B 사용자 화면 실행, 속성 기반 자동 파생변수 대응, Evidence 프로젝트 영속화 실사용 검증, 라벨 누수 평가, 추천 Precision/Recall/KPI, 현장 데이터와 고장 원인 검증.
+
+## 2026-11-29 — AI4I 직접 실행
+
+| 검사 | 결과 |
+|---|---|
+| 원본 등록 및 감사 | PASS: 10,000×14, 결측 0, 중복 0, SHA-256 일치 |
+| Track A 라벨 감사 | PASS: 정상 9661, 고장 339, 보조 라벨 불일치 27건 보존 |
+| Track B 라벨 격리 | PASS: 목표·보조 라벨이 일반 Feature에서 제외 |
+| General EDA | PASS: 단변량 및 Pearson/Spearman 관계 계산 |
+| Mechanical Power | PASS: 10,000행 계산; mean 6279.745 W |
+| Temperature Difference | PASS: 10,000행 계산; mean 10.001 K |
+| Shaft Frequency | PASS: 10,000행 계산; mean 25.646 Hz |
+| Project/Evidence 복원 | PASS: 원본 재연결, Profile 및 3 Evidence 복원 |
+| 시간·DSP 차단 | PASS: V06/S14/D07은 실제 시간축 또는 원파형 미확인으로 차단 |
+
+AI4I 직접 실행에서는 추천 Precision/Recall/KPI와 물리적 고장 원인을 검증하지 않았다.
