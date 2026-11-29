@@ -80,6 +80,62 @@ def evaluate_rule_tri(rule, conditions):
     return "UNKNOWN", rule.get("id", op)
 
 
+def evaluate_rule_trace(rule, conditions):
+    """Return aggregate tri-state plus individual leaf/branch trace."""
+    state, condition_ids = evaluate_rule_tri(rule, conditions)
+    op = rule.get("op")
+    children = []
+    if op in {"and", "or"}:
+        children = [evaluate_rule_trace(child, conditions) for child in rule.get("rules", [])]
+    elif op == "not":
+        children = [evaluate_rule_trace(rule["rule"], conditions)]
+    elif op == "if":
+        when = evaluate_rule_trace(rule["when"], conditions)
+        then = evaluate_rule_trace(rule["then"], conditions)
+        otherwise = evaluate_rule_trace(rule["else"], conditions)
+        children = [when, then, otherwise]
+
+    condition_ids_list = sorted(set(condition_ids.split(","))) if isinstance(condition_ids, str) else []
+    leaf_states = {}
+    def exact_leaf_states(node):
+        op = node.get("op")
+        if op in {"and", "or"}:
+            result = {}
+            for child in node.get("rules", []):
+                result.update(exact_leaf_states(child))
+            return result
+        if op == "not":
+            return exact_leaf_states(node["rule"])
+        if op == "if":
+            result = exact_leaf_states(node["when"])
+            result.update(exact_leaf_states(node["then"]))
+            result.update(exact_leaf_states(node["else"]))
+            return result
+        cid = node.get("id")
+        if cid:
+            actual = conditions.get(cid)
+            if actual in (None, "", "UNKNOWN"):
+                result = "UNKNOWN"
+            else:
+                child_state, _ = evaluate_rule_tri(node, conditions)
+                result = child_state
+            return {cid: result}
+        return {}
+    exact = exact_leaf_states(rule)
+    for condition_id in condition_ids_list:
+        if not condition_id:
+            continue
+        leaf_states[condition_id] = exact.get(condition_id, "UNKNOWN")
+    return {
+        "op": op,
+        "state": state,
+        "condition_ids": condition_ids_list,
+        "leaf_states": leaf_states,
+        "children": children,
+        "rule": rule,
+    }
+
+
 def evaluate_rule(rule, conditions):
     op = rule.get("op")
     if op == "is":
@@ -140,6 +196,7 @@ def evaluate_method(method, conditions, evidence_ids=None, rule_version="arc-exp
             "passed_conditions": [],
             "failed_conditions": [],
             "unknown_conditions": [],
+            "rule_traces": {"required": [], "recommended": [], "blocking": []},
             "recommendation_reasons": [],
             "blocking_reasons": [],
             "limitations": method.get("interpretationLimitations", ["현재 데이터셋과 관측 대상에 적용할 수 없습니다."]),
@@ -153,25 +210,42 @@ def evaluate_method(method, conditions, evidence_ids=None, rule_version="arc-exp
     if method["id"] == "D07" and conditions.get("time_series") == "NO":
         required = [rule for rule in required if rule.get("id") != "time_series"]
 
-    def evaluate_rules(rules):
+    def evaluate_rules(rules, role="required"):
         passed = []
         failed = []
         unknown = []
+        rule_traces = []
         for rule in rules:
             state, condition_ids = evaluate_rule_tri(rule, conditions)
-            ids = condition_ids.split(",") if isinstance(condition_ids, str) else [str(condition_ids)]
-            for condition_id in sorted(set(ids)):
-                if state == "TRUE":
+            trace = evaluate_rule_trace(rule, conditions)
+            leaf_states = trace["leaf_states"]
+            rule_traces.append({
+                "role": role,
+                "aggregate_state": trace["state"],
+                "leaf_states": trace["leaf_states"],
+                "children": trace["children"],
+                "rule": rule,
+            })
+            for condition_id in sorted(leaf_states):
+                leaf_state = leaf_states[condition_id]
+                if role == "blocking":
+                    if leaf_state == "TRUE":
+                        failed.append(condition_id)
+                    elif leaf_state == "FALSE":
+                        passed.append(condition_id)
+                    else:
+                        unknown.append(condition_id)
+                elif leaf_state == "TRUE":
                     passed.append(condition_id)
-                elif state == "FALSE":
+                elif leaf_state == "FALSE":
                     failed.append(condition_id)
                 else:
                     unknown.append(condition_id)
-        return {"passed": sorted(set(passed)), "failed": sorted(set(failed)), "unknown": sorted(set(unknown))}
+        return {"passed": sorted(set(passed)), "failed": sorted(set(failed)), "unknown": sorted(set(unknown)), "rule_traces": rule_traces}
 
-    required_result = evaluate_rules(required)
-    recommended_result = evaluate_rules(recommended)
-    blocking_result = evaluate_rules(blocking)
+    required_result = evaluate_rules(required, "required")
+    recommended_result = evaluate_rules(recommended, "recommended")
+    blocking_result = evaluate_rules(blocking, "blocking")
 
     if required_result["failed"] or blocking_result["failed"]:
         status = "BLOCKED"
@@ -198,6 +272,11 @@ def evaluate_method(method, conditions, evidence_ids=None, rule_version="arc-exp
         "passed_conditions": sorted(set(required_result["passed"] + recommended_result["passed"])),
         "failed_conditions": sorted(set(required_result["failed"] + blocking_result["failed"])),
         "unknown_conditions": sorted(set(required_result["unknown"] + recommended_result["unknown"] + blocking_result["unknown"])),
+        "rule_traces": {
+            "required": required_result["rule_traces"],
+            "recommended": recommended_result["rule_traces"],
+            "blocking": blocking_result["rule_traces"],
+        },
         "recommendation_reasons": [] if status != "RECOMMENDED" else ["필수 조건을 충족했으며 확인된 필수 위반이 없습니다."],
         "blocking_reasons": ["필수조건 위반 또는 명시적 차단조건이 있습니다."] if status == "BLOCKED" else [],
         "limitations": method.get("interpretationLimitations", ["추가 독립 검증 전 물리적 해석을 확정하지 않습니다."]),

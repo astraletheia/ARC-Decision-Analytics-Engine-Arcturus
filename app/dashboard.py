@@ -206,7 +206,7 @@ def run():
         render_general_eda(data,pid,did)
     elif page=='Physical Features':
         from app.exp001 import render_physical_features
-        render_physical_features(data)
+        render_physical_features(data,did)
     elif page=='Analysis Evidence':
         st.header('Analysis Evidence')
         if not data:

@@ -19,6 +19,8 @@ def create_evidence(method_id, method_version, dataset_id, dataset_version,
         raise ValueError("Evidence analysis track must be blind or label-assisted")
     if not dataset_id or not source_sha256:
         raise ValueError("Dataset identity and source SHA-256 are required")
+    if not target_column_ids:
+        raise ValueError("Target column IDs are required")
     identity = {
         "method_id": method_id,
         "method_version": method_version,

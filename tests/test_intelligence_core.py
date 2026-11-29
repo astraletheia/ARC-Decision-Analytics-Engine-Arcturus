@@ -6,6 +6,7 @@ from core.intelligence_core import (
     compare_reference_metrics,
     discover_methods,
     engineering_knowledge_matches,
+    load_evidence_match_rules,
     match_evidence_to_methods,
 )
 from core.registry_loader import load_registry
@@ -247,6 +248,33 @@ class IntelligenceCoreTests(unittest.TestCase):
         )
         self.assertFalse(any(item["method_id"] == "D06" for item in result["matches"]))
 
+    def test_missing_target_column_id_is_not_matched(self):
+        evidence = [{
+            "evidence_id": "EV-NO-TARGET",
+            "evidence_type": "descriptive_statistics",
+            "dataset_id": "D",
+            "source_sha256": "sha",
+            "dataset_version": 1,
+            "attribute_profile_version": 1,
+            "analysis_track": "blind",
+            "target_column_ids": [],
+            "execution_status": "computed",
+            "verification_status": "verified",
+            "physical_quantities": ["rotational_speed"],
+        }]
+        result = match_evidence_to_methods(
+            evidence,
+            conditions={
+                "dataset_id": "D",
+                "source_sha256": "sha",
+                "dataset_version": 1,
+                "attribute_profile_version": 1,
+                "target_column_ids": ["id"],
+            },
+            analysis_track="blind",
+        )
+        self.assertFalse(any(item["method_id"] == "D06" for item in result["matches"]))
+
     def test_blind_routing_is_invariant_to_label_value_reordering(self):
         evidence = [{
             "evidence_id": "EV-B",
@@ -292,6 +320,12 @@ class IntelligenceCoreTests(unittest.TestCase):
         result = engineering_knowledge_matches(evidence)
         ids = {item["knowledge_id"] for item in result["matches"]}
         self.assertIn("KN-MECH-POWER", ids)
+
+    def test_declared_match_rules_load_from_json(self):
+        rules = load_evidence_match_rules()
+        self.assertIn("D06", rules)
+        self.assertNotIn("D08", load_evidence_match_rules())
+
 
 
 if __name__ == "__main__":

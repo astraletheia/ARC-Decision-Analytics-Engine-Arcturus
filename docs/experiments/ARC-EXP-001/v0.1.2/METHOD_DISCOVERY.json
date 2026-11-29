@@ -306,10 +306,7 @@
         "torque"
       ],
       "purpose": "공정 입력·출력·작업 단계와 센서 관측 범위를 연결한다.",
-      "supporting_evidence": [
-        "EV-fbaedb87d18b0b07",
-        "EV-716e848b54bb58dc"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "objective",
         "process_known"
@@ -1111,33 +1108,6 @@
       ]
     },
     {
-      "alternatives": [],
-      "discovery_status": "UNKNOWN",
-      "expected_outputs": [
-        "Block Bootstrap·제약 Permutation 결과·적용 범위·출처",
-        "블록 길이별 CI·Lag 구조·효과분포 및 오류/미평가 기록"
-      ],
-      "failed_conditions": [],
-      "method_id": "T07",
-      "method_name": "Block Bootstrap·제약 Permutation",
-      "passed_conditions": [
-        "numeric"
-      ],
-      "physical_quantities": [
-        "rotational_speed",
-        "temperature",
-        "torque"
-      ],
-      "purpose": "시계열·군집 의존성을 보존해 불확실성을 평가한다.",
-      "supporting_evidence": [],
-      "unknown_conditions": [
-        "enough_samples",
-        "groups",
-        "stationary",
-        "time_series"
-      ]
-    },
-    {
       "alternatives": [
         "T07",
         "T01",
@@ -1183,7 +1153,6 @@
       "method_id": "T09",
       "method_name": "카이제곱·비율 검정 · 방법군",
       "passed_conditions": [
-        "counts_defective",
         "labels"
       ],
       "physical_quantities": [
@@ -1194,6 +1163,7 @@
       "purpose": "범주별 빈도·불량률의 차이를 분석한다.",
       "supporting_evidence": [],
       "unknown_conditions": [
+        "counts_defective",
         "effect_report",
         "enough_samples",
         "independence_consistent",
@@ -1215,7 +1185,6 @@
       "method_id": "T09_CHI2",
       "method_name": "카이제곱 독립성 검정",
       "passed_conditions": [
-        "counts_defective",
         "labels"
       ],
       "physical_quantities": [
@@ -1226,6 +1195,7 @@
       "purpose": "카이제곱 독립성 검정: 범주별 빈도·불량률의 차이를 분석한다.",
       "supporting_evidence": [],
       "unknown_conditions": [
+        "counts_defective",
         "effect_report",
         "enough_samples",
         "independence_consistent",
@@ -1248,7 +1218,6 @@
       "method_id": "T09_PROP",
       "method_name": "두 비율 검정",
       "passed_conditions": [
-        "counts_defective",
         "labels"
       ],
       "physical_quantities": [
@@ -2765,6 +2734,34 @@
         "target_defined",
         "target_geometry",
         "target_nyquist"
+      ]
+    },
+    {
+      "alternatives": [],
+      "discovery_status": "BLOCKED",
+      "expected_outputs": [
+        "Block Bootstrap·제약 Permutation 결과·적용 범위·출처",
+        "블록 길이별 CI·Lag 구조·효과분포 및 오류/미평가 기록"
+      ],
+      "failed_conditions": [
+        "time_series"
+      ],
+      "method_id": "T07",
+      "method_name": "Block Bootstrap·제약 Permutation",
+      "passed_conditions": [
+        "numeric"
+      ],
+      "physical_quantities": [
+        "rotational_speed",
+        "temperature",
+        "torque"
+      ],
+      "purpose": "시계열·군집 의존성을 보존해 불확실성을 평가한다.",
+      "supporting_evidence": [],
+      "unknown_conditions": [
+        "enough_samples",
+        "groups",
+        "stationary"
       ]
     }
   ],

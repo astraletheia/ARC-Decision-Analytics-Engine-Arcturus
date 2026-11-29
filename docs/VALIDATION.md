@@ -29,6 +29,12 @@ python -m tests.validate_automatic_audit
 
 실제 추천 정확도와 재현율은 독립 적합 방법론 기준 목록이 없어 미검증이다. 전체 방법론 실행 모듈과 현장 일반화도 미검증이다.
 
+## 2026-11-29 — AUDIT-002 Final Stabilization
+
+복합 규칙 Trace는 AND/OR/NOT/IF의 aggregate/leaf 상태를 분리했고, Evidence 매칭 규칙은 선언형 JSON으로 이동했다. UI의 단변량·관계·그룹·파생변수 계산을 공통 Evidence 계약에 연결했다.
+
+최신 전체 Python 회귀와 AI4I 실증 재실행 결과는 [AUDIT-002 보고서](experiments/ARC-EXP-001/v0.1.2/AUDIT-002.md)에 기록한다. 현재 Blind Working Dataset 전수 재실행과 추천 precision/recall은 미완료다.
+
 ## 2026-11-29 — ARC-EXP-001 판정 보정 검증
 
 | 검사 | 결과 | 근거 |

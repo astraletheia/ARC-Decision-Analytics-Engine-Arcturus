@@ -180,7 +180,10 @@ def main():
     )
     evidence_matching = match_evidence_to_methods(evidence, registry=registry, conditions=route_conditions)
     evidence_by_method = {
-        item["method_id"]: item["supporting_evidence"]
+        item["method_id"]: [
+            evidence_item for evidence_item in evidence
+            if evidence_item["evidence_id"] in item["supporting_evidence"]
+        ]
         for item in evidence_matching["matches"]
     }
     discovered_ids = [
@@ -211,7 +214,11 @@ def main():
         blind_evidence, registry=registry, conditions=blind_conditions, analysis_track="blind"
     )
     blind_evidence_by_method = {
-        item["method_id"]: item["supporting_evidence"] for item in blind_matching["matches"]
+        item["method_id"]: [
+            evidence_item for evidence_item in blind_evidence
+            if evidence_item["evidence_id"] in item["supporting_evidence"]
+        ]
+        for item in blind_matching["matches"]
     }
     blind_method_ids = [
         item["method_id"] for item in blind_discovery["candidates"]
@@ -238,7 +245,11 @@ def main():
         label_evidence, registry=registry, conditions=label_conditions, analysis_track="label-assisted"
     )
     label_evidence_by_method = {
-        item["method_id"]: item["supporting_evidence"] for item in label_matching["matches"]
+        item["method_id"]: [
+            evidence_item for evidence_item in label_evidence
+            if evidence_item["evidence_id"] in item["supporting_evidence"]
+        ]
+        for item in label_matching["matches"]
     }
     label_method_ids = [
         item["method_id"] for item in label_discovery["candidates"]

@@ -60,6 +60,7 @@ class EXP001EDAAndFeatures(unittest.TestCase):
         evidence = create_evidence(
             "EDA-UNIVARIATE", "1", "D", 1, 0, "sha", ["col"], "rows", {}, 4, {},
             evidence_type="descriptive_statistics",
+            target_column_ids=["cid"],
         )
         stale = stale_evidence(evidence, dataset_version=2)
         self.assertEqual(stale["execution_status"], "stale")
@@ -92,6 +93,13 @@ class EXP001EDAAndFeatures(unittest.TestCase):
         )
         self.assertEqual(routes[0]["method_id"], "EDA")
         self.assertEqual(routes[0]["supporting_evidence"], ["EV-1"])
+        evidence_route = build_routes(
+            [{"id": "EDA", "name": "General EDA", "requiredRules": [{"op": "is", "id": "numeric", "value": "YES"}]}],
+            {"numeric": "YES", "related_columns": ["global"]},
+            {"EDA": [{"evidence_id": "EV-2", "target_column_names": ["rpm"], "target_column_ids": ["rpm-id"]}]},
+        )
+        self.assertEqual(evidence_route[0]["target_columns"], ["rpm"])
+        self.assertEqual(evidence_route[0]["target_column_ids"], ["rpm-id"])
 
     def test_effect_comparison_and_operating_area(self):
         frame = pd.DataFrame({
@@ -155,7 +163,7 @@ class EXP001EDAAndFeatures(unittest.TestCase):
         self.assertEqual(unknown["decision_status"], "UNKNOWN")
 
     def test_compound_and_or_unknown_and_false(self):
-        from core.decision import evaluate_rule_tri
+        from core.decision import evaluate_rule_tri, evaluate_rule_trace
         and_rule = {"op": "and", "rules": [
             {"op": "is", "id": "a", "value": "YES"},
             {"op": "is", "id": "b", "value": "YES"},
@@ -168,6 +176,32 @@ class EXP001EDAAndFeatures(unittest.TestCase):
         self.assertEqual(evaluate_rule_tri(and_rule, {"a": "YES", "b": "NO"})[0], "FALSE")
         self.assertEqual(evaluate_rule_tri(or_rule, {"a": "NO", "b": "UNKNOWN"})[0], "UNKNOWN")
         self.assertEqual(evaluate_rule_tri(or_rule, {"a": "YES", "b": "NO"})[0], "TRUE")
+        mixed = evaluate_rule_trace(and_rule, {"a": "YES", "b": "UNKNOWN"})
+        self.assertEqual(mixed["state"], "UNKNOWN")
+        self.assertEqual(mixed["leaf_states"]["a"], "TRUE")
+        self.assertEqual(mixed["leaf_states"]["b"], "UNKNOWN")
+
+    def test_not_if_and_blocking_rule_states(self):
+        from core.decision import evaluate_rule_tri, evaluate_method
+        self.assertEqual(evaluate_rule_tri({"op": "not", "rule": {"op": "is", "id": "a", "value": "YES"}}, {"a": "YES"})[0], "FALSE")
+        self.assertEqual(evaluate_rule_tri({"op": "not", "rule": {"op": "is", "id": "a", "value": "YES"}}, {"a": "UNKNOWN"})[0], "UNKNOWN")
+        if_rule = {"op": "if",
+                    "when": {"op": "is", "id": "mode", "value": "YES"},
+                    "then": {"op": "is", "id": "a", "value": "YES"},
+                    "else": {"op": "is", "id": "b", "value": "YES"}}
+        self.assertEqual(evaluate_rule_tri(if_rule, {"mode": "UNKNOWN", "a": "UNKNOWN", "b": "NO"})[0], "UNKNOWN")
+        method = {
+            "id": "BLOCK-TEST",
+            "requiredRules": [],
+            "recommendedRules": [],
+            "blockingRules": [{"op": "is", "id": "blocked", "value": "YES"}],
+        }
+        active = evaluate_method(method, {"blocked": "YES"})
+        inactive = evaluate_method(method, {"blocked": "NO"})
+        unknown = evaluate_method(method, {"blocked": "UNKNOWN"})
+        self.assertEqual(active["decision_status"], "BLOCKED")
+        self.assertEqual(inactive["decision_status"], "RECOMMENDED")
+        self.assertEqual(unknown["decision_status"], "UNKNOWN")
 
 
 if __name__ == "__main__":

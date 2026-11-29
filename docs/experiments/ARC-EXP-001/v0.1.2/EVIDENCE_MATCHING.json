@@ -1,6 +1,6 @@
 {
   "analysis_track": "both",
-  "matched_method_count": 3,
+  "matched_method_count": 2,
   "matches": [
     {
       "evidence_types": [
@@ -23,19 +23,6 @@
       "match_count": 2,
       "method_id": "D07",
       "method_name": "운전 Regime·변화점 탐색",
-      "supporting_evidence": [
-        "EV-fbaedb87d18b0b07",
-        "EV-716e848b54bb58dc"
-      ]
-    },
-    {
-      "evidence_types": [
-        "operating_area",
-        "relationship"
-      ],
-      "match_count": 2,
-      "method_id": "D08",
-      "method_name": "SIPOC·Process Mapping",
       "supporting_evidence": [
         "EV-fbaedb87d18b0b07",
         "EV-716e848b54bb58dc"
@@ -66,6 +53,11 @@
     {
       "discovery_status": "NO_MATCH",
       "method_id": "D05",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "D08",
       "reason": "No explicit Evidence Matching rule is registered."
     },
     {
@@ -929,6 +921,6 @@
       "reason": "No explicit Evidence Matching rule is registered."
     }
   ],
-  "no_match_method_count": 177,
+  "no_match_method_count": 178,
   "status": "computed"
 }

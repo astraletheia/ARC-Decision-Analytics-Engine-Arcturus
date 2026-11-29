@@ -14,39 +14,20 @@ def infer_physical_quantities(evidence):
     return sorted(set(evidence.get("physical_quantities", [])))
 
 
-EXPLICIT_MATCH_RULES = {
-    "D06": {
-        "evidence_types": {"descriptive_statistics", "effect_comparison", "group_statistics"},
-        "required_physical_quantities": set(),
-        "optional_physical_quantities": {"tool_wear", "rotational_speed", "torque", "temperature"},
-    },
-    "D07": {
-        "evidence_types": {"operating_area", "relationship", "group_statistics"},
-        "required_physical_quantities": set(),
-        "optional_physical_quantities": {"rotational_speed", "torque", "temperature", "tool_wear"},
-    },
-    "D08": {
-        "evidence_types": {"operating_area", "relationship"},
-        "required_physical_quantities": set(),
-        "optional_physical_quantities": {"rotational_speed", "torque"},
-    },
-    "V06": {
-        "evidence_types": {"vibration_raw_segment", "modal_response"},
-        "required_physical_quantities": {"vibration"},
-    },
-    "S14": {
-        "evidence_types": {"uniform_time_series", "raw_waveform_segment"},
-        "required_physical_quantities": {"vibration", "process_signal"},
-    },
-    "S15": {
-        "evidence_types": {"time_series_segment", "descriptive_statistics"},
-        "required_physical_quantities": {"process_signal"},
-    },
-    "Q02": {
-        "evidence_types": {"group_statistics", "descriptive_statistics"},
-        "required_physical_quantities": {"process_quality"},
-    },
-}
+def load_evidence_match_rules(path=None):
+    path = path or Path(__file__).resolve().parents[1] / "knowledge" / "evidence_matching_rules.json"
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    rules = {}
+    for method_id, rule in payload.get("rules", {}).items():
+        rules[method_id] = {
+            "evidence_types": set(rule.get("evidence_types", [])),
+            "required_physical_quantities": set(rule.get("required_physical_quantities", [])),
+            "optional_physical_quantities": set(rule.get("optional_physical_quantities", [])),
+        }
+    return rules
+
+
+EXPLICIT_MATCH_RULES = load_evidence_match_rules()
 
 
 def matching_evidence(method, evidence):
@@ -89,8 +70,11 @@ def matching_evidence(method, evidence):
         if item.get("attribute_profile_version") != method.get("_attribute_profile_version"):
             continue
         target_ids = set(item.get("target_column_ids", []))
-        if method_track in ("blind", "label-assisted") and target_ids and not target_ids.issubset(set(method.get("_target_column_ids", []))):
-            continue
+        if method_track in ("blind", "label-assisted"):
+            if not target_ids:
+                continue
+            if not target_ids.issubset(set(method.get("_target_column_ids", []))):
+                continue
         matches.append(item)
     return matches
 

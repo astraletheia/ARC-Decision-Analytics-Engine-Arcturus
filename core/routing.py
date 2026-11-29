@@ -29,8 +29,25 @@ def build_routes(methods, conditions, evidence_by_method=None, rule_version="arc
     evidence_by_method = evidence_by_method or {}
     routes = []
     for priority, method in enumerate(methods, start=1):
-        evidence_ids = evidence_by_method.get(method["id"], [])
-        decision = evaluate_method(method, conditions, evidence_ids, rule_version)
+        evidence_items = evidence_by_method.get(method["id"], [])
+        evidence_ids = [
+            item if isinstance(item, str) else item.get("evidence_id")
+            for item in evidence_items
+        ]
+        target_columns = sorted({
+            name
+            for item in evidence_items if isinstance(item, dict)
+            for name in item.get("target_column_names", [])
+        }) or conditions.get("related_columns", [])
+        target_column_ids = sorted({
+            cid
+            for item in evidence_items if isinstance(item, dict)
+            for cid in item.get("target_column_ids", [])
+        })
+        route_conditions = dict(conditions)
+        route_conditions["related_columns"] = target_columns
+        route_conditions["target_column_ids"] = target_column_ids
+        decision = evaluate_method(method, route_conditions, evidence_ids, rule_version)
         if decision["decision_status"] == "BLOCKED":
             route_status = "blocked"
         elif decision["decision_status"] == "NOT_APPLICABLE":
@@ -46,7 +63,8 @@ def build_routes(methods, conditions, evidence_by_method=None, rule_version="arc
             "route_name": method.get("name", method["id"]),
             "method_id": method["id"],
             "analysis_objective": method.get("purpose", conditions.get("goal", "explore")),
-            "target_columns": conditions.get("related_columns", []),
+            "target_columns": target_columns,
+            "target_column_ids": target_column_ids,
             "supporting_evidence": evidence_ids,
             "prerequisite_methods": method.get("prerequisites", []),
             "recommended_methods": [method["id"]] if route_status == "recommended" else [],
