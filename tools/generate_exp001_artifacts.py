@@ -13,6 +13,11 @@ from core.audit_bridge import conditions
 from core.evidence import create_evidence
 from core.registry_loader import load_registry
 from core.routing import build_routes
+from core.intelligence_core import (
+    blind_analysis_context,
+    discover_methods,
+    match_evidence_to_methods,
+)
 from data_engine.eda import (
     blind_track_review,
     effect_comparison,
@@ -41,7 +46,7 @@ def main():
     profile = json.loads(PROFILE_PATH.read_text(encoding="utf-8"))
     evidence = []
 
-    def add(method_id, result, columns, parameters, limitations):
+    def add(method_id, result, columns, parameters, limitations, analysis_track="label-assisted"):
         evidence.append(create_evidence(
             method_id,
             "1",
@@ -56,6 +61,8 @@ def main():
             result,
             applicable_scope="AI4I 10,000-row tabular rows",
             limitations=limitations,
+            analysis_track=analysis_track,
+            target_column_names=columns,
         ))
 
     add(
@@ -64,6 +71,7 @@ def main():
         ["Rotational speed [rpm]", "Torque [Nm]", "Tool wear [min]"],
         {"columns": ["Rotational speed [rpm]", "Torque [Nm]", "Tool wear [min]"]},
         ["극단값 후보는 고장 원인으로 해석하지 않습니다."],
+        "blind",
     )
     add(
         "EDA-RELATIONSHIP",
@@ -71,6 +79,7 @@ def main():
         ["Rotational speed [rpm]", "Torque [Nm]", "Air temperature [K]", "Process temperature [K]"],
         {"method": "pairwise-complete Pearson and Spearman"},
         ["상관계수는 인과관계를 의미하지 않습니다."],
+        "blind",
     )
     add(
         "OPERATING-AREA",
@@ -78,6 +87,7 @@ def main():
         ["Rotational speed [rpm]", "Torque [Nm]"],
         {"bins": 10},
         ["Timestamp가 없으므로 시간 기반 운전상태 분석이 아닙니다."],
+        "blind",
     )
     power = mechanical_power(frame["Rotational speed [rpm]"], frame["Torque [Nm]"], "rpm", "Nm")
     add(
@@ -87,6 +97,7 @@ def main():
         ["Rotational speed [rpm]", "Torque [Nm]"],
         {"formula": "P=2*pi*N*T/60", "rpm_unit": "rpm", "torque_unit": "Nm"},
         ["계산된 후보 파생변수이며 고장 증거로 확정하지 않습니다."],
+        "blind",
     )
     temperature_delta = temperature_difference(
         frame["Process temperature [K]"], frame["Air temperature [K]"], "K", "K"
@@ -99,6 +110,7 @@ def main():
         ["Process temperature [K]", "Air temperature [K]"],
         {"formula": "T2-T1", "units": "K-K"},
         ["계산된 후보 파생변수이며 공학적 고장 가설을 증명하지 않습니다."],
+        "blind",
     )
     add(
         "LABEL-EFFECT-TRACK-A",
@@ -114,10 +126,17 @@ def main():
         profile["feature_columns"],
         {"track": "blind", "exclude": ["labels", "auxiliary_labels", "identifiers"]},
         blind["limitations"],
+        "blind",
     )
 
     route_conditions = conditions(profile)
     route_conditions["goal"] = "explore"
+    route_conditions["related_columns"] = [
+        "Rotational speed [rpm]",
+        "Torque [Nm]",
+        "Air temperature [K]",
+        "Process temperature [K]",
+    ]
     registry = load_registry()
     methods = {method["id"]: method for method in registry["methods"]}
     evidence_by_method = {
@@ -130,9 +149,43 @@ def main():
         evidence_by_method,
         "arc-exp001-v1",
     )
-    output = {"evidence": evidence, "conditions": route_conditions, "decision_trace": routes}
+    discovery = discover_methods(
+        profile=profile,
+        conditions=route_conditions,
+        evidence=evidence,
+        goal="explore",
+        data_structure="tabular",
+        physical_quantities=["rotational_speed", "torque", "temperature"],
+        analysis_track="both",
+    )
+    evidence_matching = match_evidence_to_methods(evidence, registry=registry, conditions=route_conditions)
+    blind_context = blind_analysis_context(profile, evidence, route_conditions)
+    output = {
+        "application_version": "0.1.2-dev",
+        "source_sha256": profile["source_sha256"],
+        "dataset_id": "dataset_508d82b59cd0",
+        "evidence": evidence,
+        "conditions": route_conditions,
+        "method_discovery": discovery,
+        "evidence_matching": evidence_matching,
+        "blind_track": blind_context,
+        "decision_trace": routes,
+    }
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(json.dumps(output, ensure_ascii=False, indent=2, sort_keys=True), encoding="utf-8")
+    version_output = ROOT / "docs" / "experiments" / "ARC-EXP-001" / "v0.1.2"
+    version_output.mkdir(parents=True, exist_ok=True)
+    (version_output / "METHOD_DISCOVERY.json").write_text(
+        json.dumps(discovery, ensure_ascii=False, indent=2, sort_keys=True), encoding="utf-8"
+    )
+    (version_output / "EVIDENCE_MATCHING.json").write_text(
+        json.dumps(evidence_matching, ensure_ascii=False, indent=2, sort_keys=True), encoding="utf-8"
+    )
+    (version_output / "DECISION_TRACE.json").write_text(
+        json.dumps({"application_version": "0.1.2-dev", "routes": routes},
+                   ensure_ascii=False, indent=2, sort_keys=True),
+        encoding="utf-8",
+    )
     print(json.dumps({
         "output": str(OUTPUT),
         "evidence_count": len(evidence),

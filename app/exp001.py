@@ -4,6 +4,7 @@ from core.evidence import create_evidence
 from core.routing import build_routes
 from core.registry_loader import load_registry
 from core.audit_bridge import conditions as audit_conditions
+from core.intelligence_core import discover_methods, match_evidence_to_methods
 from data_engine.eda import group_statistics, relationship_analysis, univariate
 from data_engine.workspace import current_frame
 from engineering.features import mechanical_power, shaft_frequency, temperature_difference
@@ -44,6 +45,10 @@ def render_general_eda(data, pid, did):
                     result,
                     applicable_scope="선택된 데이터 컬럼",
                     limitations=["극단값 후보는 이상·고장 또는 데이터 오류로 확정하지 않습니다."],
+                    evidence_type="descriptive_statistics",
+                    analysis_track="label-assisted",
+                    target_column_names=columns,
+                    result_type="univariate_statistics",
                 )
                 _store_evidence(data, evidence)
                 st.caption("Evidence ID: " + evidence["evidence_id"])
@@ -122,6 +127,25 @@ def render_routing(data, purpose):
     conditions.setdefault("sensor_fs", "UNKNOWN")
     evidence_ids = [item["evidence_id"] for item in data.get("evidence_registry", [])]
     evidence_by_method = {method_id: evidence_ids for method_id in selected_ids}
+    auto_discovery = discover_methods(
+        profile=profile,
+        conditions=conditions,
+        evidence=data.get("evidence_registry", []),
+        goal=purpose,
+        data_structure=profile.get("data_structure", {}).get("kind"),
+        analysis_track="both",
+    )
+    with st.expander("전체 Registry 자동 후보 탐색", expanded=True):
+        st.metric("평가한 Registry 방법 수", auto_discovery["registry_method_count"])
+        st.metric("발견 후보 수", auto_discovery["candidate_count"])
+        st.json(auto_discovery["candidates"])
+        if st.checkbox("Registry 후보 제외 근거 표시", key="exp001_discovery_excluded"):
+            st.json(auto_discovery["excluded"])
+        st.json(match_evidence_to_methods(
+            data.get("evidence_registry", []),
+            registry=registry,
+            conditions=conditions,
+        ))
     routes = build_routes(
         [methods[method_id] for method_id in selected_ids if method_id in methods],
         conditions,

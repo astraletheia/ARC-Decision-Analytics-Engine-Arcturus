@@ -1,0 +1,376 @@
+{
+  "application_version": "0.1.2-dev",
+  "routes": [
+    {
+      "alternative_route": [],
+      "analysis_objective": "Mean·Median·SD·IQR·왜도·첨도와 차이의 크기를 요약한다.",
+      "blocking_conditions": [],
+      "decision": {
+        "alternative_methods": [],
+        "analysis_goal": "explore",
+        "blocking_reasons": [],
+        "decision_id": "DEC-f6c9980a-0e73-48fa-b374-824a00eb6fda",
+        "decision_status": "RECOMMENDED",
+        "failed_conditions": [],
+        "limitations": [
+          "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
+        ],
+        "method_id": "D06",
+        "method_name": "기술통계·분포·효과 크기",
+        "next_actions": [],
+        "passed_conditions": [
+          "missing_checked",
+          "numeric"
+        ],
+        "recommendation_reasons": [
+          "필수 조건을 충족했으며 확인된 필수 위반이 없습니다."
+        ],
+        "referenced_evidence_ids": [
+          "EV-73b6b4f8ca2de5b2",
+          "EV-64a7f7a15d4119d3"
+        ],
+        "related_columns": [
+          "Rotational speed [rpm]",
+          "Torque [Nm]",
+          "Air temperature [K]",
+          "Process temperature [K]"
+        ],
+        "rule_version": "arc-exp001-v1",
+        "unknown_conditions": []
+      },
+      "decision_status": "RECOMMENDED",
+      "execution_order": 1,
+      "expected_outputs": [],
+      "limitations": [
+        "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
+      ],
+      "method_id": "D06",
+      "missing_information": [],
+      "next_action": "Rotational speed [rpm], Torque [Nm], Air temperature [K], Process temperature [K]를 사용해 기술통계·분포·효과 크기를 실행하고 Evidence ID와 미수행 한계를 기록한다.",
+      "prerequisite_methods": [],
+      "priority": 1,
+      "recommended_methods": [
+        "D06"
+      ],
+      "route_id": "RT-1",
+      "route_name": "기술통계·분포·효과 크기",
+      "route_status": "recommended",
+      "supporting_evidence": [
+        "EV-73b6b4f8ca2de5b2",
+        "EV-64a7f7a15d4119d3"
+      ],
+      "target_columns": [
+        "Rotational speed [rpm]",
+        "Torque [Nm]",
+        "Air temperature [K]",
+        "Process temperature [K]"
+      ]
+    },
+    {
+      "alternative_route": [],
+      "analysis_objective": "시간·운전조건에 따른 분포·관계의 변화 후보를 찾는다.",
+      "blocking_conditions": [],
+      "decision": {
+        "alternative_methods": [],
+        "analysis_goal": "explore",
+        "blocking_reasons": [],
+        "decision_id": "DEC-66aab685-d623-4cb9-8a43-b177371fbba7",
+        "decision_status": "CONDITIONAL",
+        "failed_conditions": [],
+        "limitations": [
+          "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
+        ],
+        "method_id": "D07",
+        "method_name": "운전 Regime·변화점 탐색",
+        "next_actions": [],
+        "passed_conditions": [
+          "numeric"
+        ],
+        "recommendation_reasons": [],
+        "referenced_evidence_ids": [
+          "EV-7f3e9ad0c557a334"
+        ],
+        "related_columns": [
+          "Rotational speed [rpm]",
+          "Torque [Nm]",
+          "Air temperature [K]",
+          "Process temperature [K]"
+        ],
+        "rule_version": "arc-exp001-v1",
+        "unknown_conditions": [
+          "controls",
+          "segmented"
+        ]
+      },
+      "decision_status": "CONDITIONAL",
+      "execution_order": 2,
+      "expected_outputs": [],
+      "limitations": [
+        "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
+      ],
+      "method_id": "D07",
+      "missing_information": [
+        "controls",
+        "segmented"
+      ],
+      "next_action": "Rotational speed [rpm], Torque [Nm], Air temperature [K], Process temperature [K]의 controls, segmented를 확인한 뒤 조건부 실행을 승인한다.",
+      "prerequisite_methods": [],
+      "priority": 2,
+      "recommended_methods": [],
+      "route_id": "RT-2",
+      "route_name": "운전 Regime·변화점 탐색",
+      "route_status": "conditional",
+      "supporting_evidence": [
+        "EV-7f3e9ad0c557a334"
+      ],
+      "target_columns": [
+        "Rotational speed [rpm]",
+        "Torque [Nm]",
+        "Air temperature [K]",
+        "Process temperature [K]"
+      ]
+    },
+    {
+      "alternative_route": [],
+      "analysis_objective": "추세·단발 잡음과 보존할 변화 구조를 구분한다.",
+      "blocking_conditions": [],
+      "decision": {
+        "alternative_methods": [],
+        "analysis_goal": "explore",
+        "blocking_reasons": [],
+        "decision_id": "DEC-0f98d3fd-434e-4a03-b534-57f4b8c4acf8",
+        "decision_status": "UNKNOWN",
+        "failed_conditions": [],
+        "limitations": [
+          "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
+        ],
+        "method_id": "S15",
+        "method_name": "Detrending·Median·Savitzky–Golay",
+        "next_actions": [],
+        "passed_conditions": [
+          "numeric"
+        ],
+        "recommendation_reasons": [],
+        "referenced_evidence_ids": [],
+        "related_columns": [
+          "Rotational speed [rpm]",
+          "Torque [Nm]",
+          "Air temperature [K]",
+          "Process temperature [K]"
+        ],
+        "rule_version": "arc-exp001-v1",
+        "unknown_conditions": [
+          "filter_valid",
+          "segmented"
+        ]
+      },
+      "decision_status": "UNKNOWN",
+      "execution_order": 5,
+      "expected_outputs": [],
+      "limitations": [
+        "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
+      ],
+      "method_id": "S15",
+      "missing_information": [
+        "filter_valid",
+        "segmented"
+      ],
+      "next_action": "Rotational speed [rpm], Torque [Nm], Air temperature [K], Process temperature [K]에 대해 미확인 조건(filter_valid, segmented)의 출처와 근거를 확인한다.",
+      "prerequisite_methods": [],
+      "priority": 3,
+      "recommended_methods": [],
+      "route_id": "RT-5",
+      "route_name": "Detrending·Median·Savitzky–Golay",
+      "route_status": "unknown",
+      "supporting_evidence": [],
+      "target_columns": [
+        "Rotational speed [rpm]",
+        "Torque [Nm]",
+        "Air temperature [K]",
+        "Process temperature [K]"
+      ]
+    },
+    {
+      "alternative_route": [],
+      "analysis_objective": "가진을 직접 측정하지 않고 운전 응답의 모드를 검토한다.",
+      "blocking_conditions": [
+        "time_series"
+      ],
+      "decision": {
+        "alternative_methods": [],
+        "analysis_goal": "explore",
+        "blocking_reasons": [
+          "필수조건 위반 또는 명시적 차단조건이 있습니다."
+        ],
+        "decision_id": "DEC-267cf6ac-1f2f-48c2-b216-5fee60a987a0",
+        "decision_status": "BLOCKED",
+        "failed_conditions": [
+          "time_series"
+        ],
+        "limitations": [
+          "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
+        ],
+        "method_id": "V06",
+        "method_name": "OMA 주파수·감쇠 후보",
+        "next_actions": [],
+        "passed_conditions": [
+          "n",
+          "numeric"
+        ],
+        "recommendation_reasons": [],
+        "referenced_evidence_ids": [],
+        "related_columns": [
+          "Rotational speed [rpm]",
+          "Torque [Nm]",
+          "Air temperature [K]",
+          "Process temperature [K]"
+        ],
+        "rule_version": "arc-exp001-v1",
+        "unknown_conditions": [
+          "ambient",
+          "excites_modes",
+          "fs",
+          "linear",
+          "raw_waveform",
+          "record_length_consistent",
+          "record_sufficient",
+          "response_vibration",
+          "sampling_consistent",
+          "segmented",
+          "snr",
+          "target_band",
+          "target_defined",
+          "target_geometry",
+          "target_nyquist",
+          "time_invariant",
+          "uniform"
+        ]
+      },
+      "decision_status": "BLOCKED",
+      "execution_order": 3,
+      "expected_outputs": [],
+      "limitations": [
+        "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
+      ],
+      "method_id": "V06",
+      "missing_information": [
+        "ambient",
+        "excites_modes",
+        "fs",
+        "linear",
+        "raw_waveform",
+        "record_length_consistent",
+        "record_sufficient",
+        "response_vibration",
+        "sampling_consistent",
+        "segmented",
+        "snr",
+        "target_band",
+        "target_defined",
+        "target_geometry",
+        "target_nyquist",
+        "time_invariant",
+        "uniform"
+      ],
+      "next_action": "진동 원파형과 실제 취득 샘플링 주파수가 없으므로 물리적 Hz 기반 진단은 보류한다.",
+      "prerequisite_methods": [],
+      "priority": 4,
+      "recommended_methods": [],
+      "route_id": "RT-3",
+      "route_name": "OMA 주파수·감쇠 후보",
+      "route_status": "blocked",
+      "supporting_evidence": [],
+      "target_columns": [
+        "Rotational speed [rpm]",
+        "Torque [Nm]",
+        "Air temperature [K]",
+        "Process temperature [K]"
+      ]
+    },
+    {
+      "alternative_route": [],
+      "analysis_objective": "목적 대역과 위상 요구에 맞는 필터를 설계한다.",
+      "blocking_conditions": [
+        "time_series"
+      ],
+      "decision": {
+        "alternative_methods": [],
+        "analysis_goal": "explore",
+        "blocking_reasons": [
+          "필수조건 위반 또는 명시적 차단조건이 있습니다."
+        ],
+        "decision_id": "DEC-4455e2b8-09e2-48b6-a96a-ceb3b3554e60",
+        "decision_status": "BLOCKED",
+        "failed_conditions": [
+          "time_series"
+        ],
+        "limitations": [
+          "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
+        ],
+        "method_id": "S14",
+        "method_name": "FIR·IIR·Butterworth 필터",
+        "next_actions": [],
+        "passed_conditions": [
+          "n",
+          "numeric"
+        ],
+        "recommendation_reasons": [],
+        "referenced_evidence_ids": [],
+        "related_columns": [
+          "Rotational speed [rpm]",
+          "Torque [Nm]",
+          "Air temperature [K]",
+          "Process temperature [K]"
+        ],
+        "rule_version": "arc-exp001-v1",
+        "unknown_conditions": [
+          "anti_alias",
+          "filter_valid",
+          "fs",
+          "record_length_consistent",
+          "sampling_consistent",
+          "segmented",
+          "target_band",
+          "target_defined",
+          "target_geometry",
+          "target_nyquist",
+          "uniform"
+        ]
+      },
+      "decision_status": "BLOCKED",
+      "execution_order": 4,
+      "expected_outputs": [],
+      "limitations": [
+        "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
+      ],
+      "method_id": "S14",
+      "missing_information": [
+        "anti_alias",
+        "filter_valid",
+        "fs",
+        "record_length_consistent",
+        "sampling_consistent",
+        "segmented",
+        "target_band",
+        "target_defined",
+        "target_geometry",
+        "target_nyquist",
+        "uniform"
+      ],
+      "next_action": "진동 원파형과 실제 취득 샘플링 주파수가 없으므로 물리적 Hz 기반 진단은 보류한다.",
+      "prerequisite_methods": [],
+      "priority": 5,
+      "recommended_methods": [],
+      "route_id": "RT-4",
+      "route_name": "FIR·IIR·Butterworth 필터",
+      "route_status": "blocked",
+      "supporting_evidence": [],
+      "target_columns": [
+        "Rotational speed [rpm]",
+        "Torque [Nm]",
+        "Air temperature [K]",
+        "Process temperature [K]"
+      ]
+    }
+  ]
+}

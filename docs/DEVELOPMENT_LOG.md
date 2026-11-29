@@ -1,5 +1,13 @@
 # ARC Development Log
 
+## 2026-11-29 — v0.1.2-dev Intelligence Core Foundation
+
+`release/0.1.2`에서 기존 180개 Knowledge Registry를 기준으로 Method Discovery와 Evidence Matching을 구현했다. 새로운 결과는 별도 엔진 복제 없이 `core/intelligence_core.py`가 Decision/Evidence 계약을 재사용한다.
+
+Blind Context는 라벨 값·정상/고장 건수·라벨 기반 Evidence를 분리하고, 독립 검증 스크립트는 ARC와 Reference 값을 절대/ 상대 허용 오차로 비교해 불일치 시 종료 코드 2로 실패한다. 구체적인 Next Action과 D06/D07 회귀를 유지했다.
+
+실행 산출물은 [v0.1.2 결과](experiments/ARC-EXP-001/v0.1.2/RESULT.md), [검증 보고서](experiments/ARC-EXP-001/v0.1.2/TEST_REPORT.md), [독립 검증](experiments/ARC-EXP-001/v0.1.2/REFERENCE_VERIFICATION.json)에 기록했다.
+
 ## 2026-11-29 — ARC-EXP-001 판정 보정
 
 Audit에서 직접 계산된 결측 사실이 `missing_checked` 조건으로 전달되도록 수정했다. D06은 숫자형과 결측 검사 완료를 충족하면 RECOMMENDED가 되며, 라벨 의미·신뢰성은 별도 확인 상태로 남는다.

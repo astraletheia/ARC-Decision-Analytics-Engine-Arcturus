@@ -45,6 +45,28 @@ def evaluate_method(method, conditions, evidence_ids=None, rule_version="arc-exp
     required = method.get("requiredRules", [])
     recommended = method.get("recommendedRules", [])
     blocking = method.get("blockingRules", []) or method.get("blockedRules", [])
+    applicability = conditions.get("applicable", "UNKNOWN")
+
+    if applicability in ("NO", "NOT_APPLICABLE"):
+        status = "NOT_APPLICABLE"
+        return {
+            "decision_id": "DEC-" + str(uuid.uuid4()),
+            "method_id": method["id"],
+            "method_name": method.get("name", method["id"]),
+            "decision_status": status,
+            "analysis_goal": conditions.get("goal", "explore"),
+            "related_columns": conditions.get("related_columns", []),
+            "referenced_evidence_ids": evidence_ids,
+            "rule_version": rule_version,
+            "passed_conditions": [],
+            "failed_conditions": [],
+            "unknown_conditions": [],
+            "recommendation_reasons": [],
+            "blocking_reasons": [],
+            "limitations": method.get("interpretationLimitations", ["현재 데이터셋과 관측 대상에 적용할 수 없습니다."]),
+            "alternative_methods": method.get("alternativeMethods", []),
+            "next_actions": [],
+        }
 
     # D07 is two scopes: static operating-regime clustering and temporal change-point
     # analysis.  A confirmed non-time-series dataset may use the former; only the

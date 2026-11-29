@@ -2,6 +2,17 @@
 
 새 버전 계보는 0.0.1부터 시작한다. 이전 V1/V2 내역은 [레거시 체인지로그](legacy/alt_history/root_documents/CHANGELOG.md)에 보존하며 ARC 릴리스 목록에 포함하지 않는다.
 
+## [0.1.2-dev] — 개발 중
+
+### 2026-11-29 — Intelligence Core Foundation
+
+- 전체 180개 Knowledge Registry Method를 대상으로 하는 Method Discovery를 추가했다.
+- Evidence Type과 물리량을 기반으로 한 Evidence Matching 초안을 추가했다.
+- NOT_APPLICABLE 판단과 구체적인 Next Action 생성을 개선했다.
+- Blind와 Label-assisted Evidence 및 조건 격리 검사를 추가했다.
+- 독립 기준값과 ARC Evidence의 허용 오차 비교 및 실패 종료 코드 기능을 추가했다.
+- 최소 회전동력·온도차·회전 주파수·FFT 전제 공학 지식 계약을 추가했다.
+
 ## [0.1.1] — 개발 중 / Unreleased
 
 ### 2026-11-29 — ARC-EXP-001 판정 보정

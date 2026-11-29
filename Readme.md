@@ -2,7 +2,7 @@
 
 **Analysis Routing Core · 아크투러스 · 분석 경로 결정 엔진**
 
-v0.1.1 개발 중 · Engineering Analysis Accelerator · 현재 단계: **Data Inspection & Attribute Management**.
+v0.1.2-dev 개발 중 · Engineering Analysis Accelerator · 현재 단계: **Intelligence Core Foundation**.
 
 외부 LLM에서 확보한 데이터 설명과 공학 지식을 구조화하고, 실제 데이터 검사·검토된 속성·분석 전제와 연결해 반복적인 준비와 분석 경로 결정의 비용을 줄인다. 이번 단계는 검사·속성·작업 사본·이력의 기반을 구현했다. 본격 General EDA와 심화 Routing의 완성, 시간 절감 효과 또는 정식 릴리스를 뜻하지 않는다.
 
