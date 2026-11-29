@@ -19,5 +19,15 @@
     "featureCandidates": 5,
     "kampV2Routes": 10
   },
-  "source_bytes": 2516638
+  "source_bytes": 2516638,
+  "expert_modules": {
+    "rotating_fault_diagnosis": {
+      "source": "legacy/alt_history/sources/아카이브-회전기계 원인진단.md",
+      "source_sha256": "372AA69924208B6848442EEF08495C419DBB23C31ED1E6958846C5A768C2A2F4"
+    },
+    "modal_analysis_checklist": {
+      "source": "legacy/alt_history/sources/아카이브_모드해석 체크리스트.md",
+      "source_sha256": "EEAEFC5DC4809192C8EF445342FABA59C82AEAB9DEED19210E283E85A82D5E31"
+    }
+  }
 }

@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "modules": [
+    {
+      "id": "rotating_fault_diagnosis",
+      "name": "회전기계 원인진단",
+      "description": "회전기계 결함 후보, 물리 메커니즘, 발생 원인과 검증 방법을 제공하는 전문가 지식 모듈",
+      "groups": [
+        {"id": "mechanical", "name": "기계적", "color": "#6495ED"},
+        {"id": "structural", "name": "구조적", "color": "#A78BFA"},
+        {"id": "fluid", "name": "유체역학적", "color": "#2CB9B0"},
+        {"id": "electromagnetic", "name": "전자기적", "color": "#DCA94F"},
+        {"id": "friction", "name": "마찰·접촉", "color": "#D87676"},
+        {"id": "external", "name": "외부 가진", "color": "#9CA3AF"}
+      ],
+      "faults": [
+        {"id":"unbalance","group":"mechanical","name":"질량 불평형","englishName":"Unbalance","mechanism":"질량중심과 회전축 불일치 → 원심력 F=meω²","causes":"이물질, 비대칭 마모, 가공 오차","verification":"반경 진동·위상·밸런싱 확인","signature":{"ratios":["1X"],"direction":"반경 방향"}},
+        {"id":"misalignment","group":"mechanical","name":"축 정렬 불량","englishName":"Misalignment","mechanism":"축 중심선 불일치 → 커플링 반복 하중","causes":"조립 오차, 열팽창","verification":"축·반경 방향 진동, 레이저 정렬","signature":{"ratios":["1X","2X","고조파"],"directions":["축 방향","반경 방향"]}},
+        {"id":"bent_shaft","group":"mechanical","name":"축 휨","englishName":"Bent Shaft","mechanism":"축 변형 → 반복 변위 및 하중","causes":"과부하, 열변형","verification":"런아웃, 위상","signature":{"ratios":["1X","2X 가능"]}},
+        {"id":"eccentricity","group":"mechanical","name":"편심","englishName":"Eccentricity","mechanism":"기하 중심과 회전축 불일치","causes":"가공·조립 오차","verification":"런아웃, 공극","signature":{"ratios":["회전 동기 성분"]}},
+        {"id":"bearing_defect","group":"mechanical","name":"베어링 결함","englishName":"Bearing Defect","mechanism":"손상 부위 통과 → 반복 충격","causes":"피로, 오염, 전식, 윤활","verification":"엔벨로프, 온도, 가속도","signature":{"formula":"BPFI/Z, BPFO/Z, BSF, FTF"}},
+        {"id":"gear_defect","group":"mechanical","name":"기어 결함","englishName":"Gear Defect","mechanism":"맞물림 강성 변동 및 치면 충격","causes":"피팅, 마모, 치형 오차","verification":"GMF 측대역, 윤활유","signature":{"formula":"GMF = teeth × RPM Hz","ratios":["GMF±RPM"]}},
+        {"id":"belt_defect","group":"mechanical","name":"벨트 결함","englishName":"Belt Defect","mechanism":"벨트 순환에 따른 장력·전달력 변화","causes":"마모, 장력 불량","verification":"장력, 풀리, 벨트 상태","signature":{"formula":"벨트 순환 주파수 = π × 풀리직경 × 회전수 / 벨트길이"}},
+        {"id":"mechanical_looseness","group":"structural","name":"기계적 이완","englishName":"Mechanical Looseness","mechanism":"유격 및 비선형 충격","causes":"볼트 풀림, 하우징 마모","verification":"체결 상태, 위상, 고조파","signature":{"ratios":["분수차수 가능","다수 고조파"]}},
+        {"id":"resonance","group":"structural","name":"공진","englishName":"Resonance","mechanism":"가진주파수와 고유진동수 접근 → 응답 증폭","causes":"운전속도, 감쇠, 강성","verification":"충격시험, 승속·감속 시험","signature":{"formula":"fn","ratios":["fn 근방 증폭"]}},
+        {"id":"soft_foot","group":"structural","name":"설치면 불량","englishName":"Soft Foot","mechanism":"불균일 지지 → 체결 변형 및 정렬 변화","causes":"평탄도, 심 조정 불량","verification":"Soft Foot 측정, 정렬, 공극","signature":{"ratios":["정렬 불량 동반 시 1X·2X"]}},
+        {"id":"stiffness_degradation","group":"structural","name":"강성 저하","englishName":"Stiffness Degradation","mechanism":"강성 감소 → 고유진동수 이동","causes":"균열, 체결 손상","verification":"모드해석, FRF 비교","signature":{"formula":"fn/fn0 = sqrt(k/k0)"}},
+        {"id":"cavitation","group":"fluid","name":"공동현상","englishName":"Cavitation","mechanism":"국부 압력 저하 → 기포 생성·붕괴","causes":"흡입압 부족, 온도 상승","verification":"NPSH, 흡입압, 소음","signature":{"bands":[{"lowHz":0,"highHz":500,"hint":"압력 변동"},{"lowHz":0,"highHz":5000,"hint":"광대역 충격"}]}},
+        {"id":"turbulence","group":"fluid","name":"난류","englishName":"Turbulence","mechanism":"불규칙한 유속·압력 변동","causes":"유동 박리, 유로 변화","verification":"유량, 압력, 운전점 비교","signature":{"bands":[{"lowHz":0,"highHz":1000,"hint":"예시 광대역 가진"}]}},
+        {"id":"pressure_pulsation","group":"fluid","name":"압력 맥동","englishName":"Pressure Pulsation","mechanism":"주기적 압력 변화 → 배관·구조 가진","causes":"펌프 토출, 유동 상호작용","verification":"동압 센서, 배관 진동","signature":{"formula":"날개 통과 주파수 및 고조파"}},
+        {"id":"blade_passing","group":"fluid","name":"날개 통과 가진","englishName":"Blade Passing","mechanism":"날개와 고정체의 주기적 상호작용","causes":"임펠러·케이싱 간섭","verification":"날개 수, RPM, 압력","signature":{"formula":"BPF = blades × RPM Hz"}},
+        {"id":"oil_whirl","group":"fluid","name":"유막 불안정","englishName":"Oil Whirl / Whip","mechanism":"유막 교차결합력 → 자려진동","causes":"저널베어링 운전조건","verification":"축 궤적, 승속 시험, 윤활유","signature":{"ratios":["약 0.45X~0.50X"],"formula":"Oil Whip은 구조 고유진동수에 고정 가능"}},
+        {"id":"surge","group":"fluid","name":"서지","englishName":"Surge","mechanism":"압축기와 배관계의 유동 불안정","causes":"저유량, 압력비 증가","verification":"압력·유량 동시 측정","signature":{"peaksHz":[7,21],"scope":"시험장치 보고값; 일반적 절대 기준은 없음"}},
+        {"id":"unbalanced_magnetic_pull","group":"electromagnetic","name":"불균형 자기력","englishName":"Unbalanced Magnetic Pull","mechanism":"공극·자기장 불균형 → 전자기력","causes":"편심, 자기장 비대칭","verification":"공극, 전류, 전원 차단 감속 시험","signature":{"ratios":["1X","2×전원주파수"]}},
+        {"id":"broken_rotor_bar","group":"electromagnetic","name":"회전자 도체봉 파손","englishName":"Broken Rotor Bar","mechanism":"회전자 전류 비대칭 → 토크 변동","causes":"열피로, 반복 기동","verification":"MCSA, 슬립, 부하","signature":{"formula":"fr ± 2sfe / fe ± 2sfe","requires":["rpm","lineFrequency","poles"]}},
+        {"id":"voltage_unbalance","group":"electromagnetic","name":"전원 불평형","englishName":"Voltage Unbalance","mechanism":"삼상 불평형 → 전자기력 변동","causes":"전압·임피던스 불균형","verification":"삼상 전압·전류","signature":{"formula":"2×전원주파수 성분 가능","scope":"단독 고유 지문 아님"}},
+        {"id":"rotor_rub","group":"friction","name":"회전체 접촉","englishName":"Rotor Rub","mechanism":"회전체와 고정체 접촉 → 비선형 마찰","causes":"간극 부족, 열팽창","verification":"축 궤적, 온도, 접촉 흔적","signature":{"ratios":["분수차수","고조파","광대역"]}},
+        {"id":"stick_slip","group":"friction","name":"점착-미끄럼","englishName":"Stick-Slip","mechanism":"마찰 특성 → 반복 점착 및 미끄럼","causes":"윤활 부족, 구동계 탄성","verification":"비틀림·속도 파형","signature":{"scope":"구동계 반복 주기의 비틀림 진동"}},
+        {"id":"poor_lubrication","group":"friction","name":"윤활 불량","englishName":"Poor Lubrication","mechanism":"윤활막 약화 → 미세 충격과 마찰","causes":"윤활유 부족, 점도, 오염","verification":"고주파 가속도, 온도, 윤활유","signature":{"bands":[{"lowHz":0,"highHz":3000,"hint":"예시 대역"},{"lowHz":10000,"highHz":12800,"hint":"예시 대역"}]}},
+        {"id":"transmitted_vibration","group":"external","name":"인접 설비 진동 전달","englishName":"Transmitted Vibration","mechanism":"기초·배관을 통한 외부 진동 전달","causes":"인접 펌프·팬·압축기","verification":"동시 측정, 전달경로","signature":{"scope":"인접 설비 회전수 성분과 동시 발생"}},
+        {"id":"external_excitation","group":"external","name":"외부 충격 및 하중 변동","englishName":"External Excitation","mechanism":"과도 하중 → 구조 모드 응답","causes":"충격, 공정 하중 변화","verification":"시간 파형, 공정 이벤트","signature":{"scope":"과도응답과 구조 모드 대역 비교"}}
+      ],
+      "references": [
+        {"key":"R","name":"Rotordynamic Faults (2013)","url":"https://doi.org/10.1155/2013/856865"},
+        {"key":"V","name":"A review of vibration analysis and its applications (2024)","url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC10909639/"},
+        {"key":"B","name":"Machine Fault Signature Analysis (2008)","url":"https://doi.org/10.1155/2008/583982"},
+        {"key":"D","name":"Machine learning for fault analysis in rotating machinery (2023)","url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC10319205/"},
+        {"key":"T","name":"Experimental vibration data for a belt drive (2023)","url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC10293968/"},
+        {"key":"P","name":"Cavitating flow-induced unsteady pressure pulsations (2018)","url":"https://doi.org/10.1098/rsos.180408"},
+        {"key":"O","name":"Towards Accurate Prediction of Unbalance Response, Oil Whirl and Oil Whip (2016)","url":"https://www.mdpi.com/2075-4442/4/3/33"},
+        {"key":"S","name":"Design and Characterization of a Centrifugal Compressor Surge Test Rig (2011)","url":"https://doi.org/10.1155/2011/738275"},
+        {"key":"E","name":"Induction Motor Vibration – Electrical Problems (2023, 기술자료)","url":"https://irispower.com/wp-content/uploads/2023/07/Induction-Motor-Vibration-Electrical-Problems-Doyle-IRMC-2023.pdf"},
+        {"key":"C","name":"Current Signature Analysis to Detect Induction Motor Faults (2001)","url":"https://doi.org/10.1109/2943.930988"},
+        {"key":"L","name":"A Graph-Data-Based Monitoring Method of Bearing Lubrication (2024)","url":"https://doi.org/10.3390/lubricants12060229"}
+      ]
+    },
+    {
+      "id": "modal_analysis_checklist",
+      "name": "모드해석 체크리스트",
+      "description": "FEM, EMA, OMA 적용 전제와 샘플링 조건을 확인하는 전문가 체크리스트",
+      "groups": [
+        {"name":"물리적 조건","items":[
+          {"id":"linear","name":"시스템의 선형성","criteria":"가진력 2배 증가 시 응답도 약 2배 증가. 중첩 원리가 성립하는 범위에서 분석."},
+          {"id":"stationary","name":"시스템의 시불변성","criteria":"측정 중 질량, 강성, 감쇠 특성이 일정하게 유지되어야 함."},
+          {"id":"boundary","name":"경계조건 유지","criteria":"측정 중 설비의 체결, 고정, 지지 조건이 변하지 않아야 함."}
+        ]},
+        {"name":"구조 모델","items":[
+          {"id":"geometry","name":"설비 형상 및 치수 확보","criteria":"예: CAD, 3D 모델, 구조 도면, 주요 부품 치수."},
+          {"id":"mass","name":"질량 및 재료 물성 확보","criteria":"예: 질량, 밀도, 탄성계수, 포아송비."},
+          {"id":"stiffness","name":"강성 모델 확보 가능","criteria":"재료 물성, 형상, 연결 및 경계조건을 통해 강성 행렬을 구성할 수 있어야 함."}
+        ]},
+        {"name":"가진 조건","items":[
+          {"id":"force","name":"가진력 측정 가능","criteria":"예: 임팩트 해머, 가진기, Force Sensor. 가진력의 크기와 시간정보 확보."},
+          {"id":"excitation","name":"충분한 모드 가진","criteria":"목표 모드가 실제로 활성화되고 해당 응답이 측정 노이즈와 구분되어야 함."},
+          {"id":"broadband","name":"OMA에 적합한 가진 특성","criteria":"관심 주파수 대역에 충분한 가진 성분 존재. 주기적 가진과 구조 모드 구분 필요."}
+        ]},
+        {"name":"측정 조건","items":[
+          {"id":"response","name":"시간영역 진동 응답 확보","criteria":"예: 시간에 따른 변위, 속도, 가속도 파형. 단순 RMS 기록만으로는 제한적."},
+          {"id":"position","name":"센서 위치 및 방향 확인","criteria":"센서의 설치 좌표 및 X/Y/Z 측정 방향 확보."},
+          {"id":"spatial","name":"충분한 공간적 관측 자유도","criteria":"목표 모드들을 구분하고 상대적인 모드 형상을 식별할 수 있는 측정점 확보."},
+          {"id":"sampling","name":"충분한 샘플링 주파수","criteria":"이론적 최소: fs > 2 × fmax. 실무 초기 권장: fs = 5~10 × fmax."},
+          {"id":"duration","name":"충분한 연속 측정시간","criteria":"주파수 격자 간격 Δf = 1/T. 예: 0.1 Hz 격자에 최소 10초. 실제 모드 분리에는 더 긴 측정이 필요할 수 있음."}
+        ]}
+      ],
+      "methods": {
+        "FEM":{"name":"이론적 모드해석","requirements":["linear","stationary","boundary","geometry","mass","stiffness"]},
+        "EMA":{"name":"실험적 모드해석","requirements":["linear","stationary","boundary","force","excitation","response","position","spatial","sampling","duration"]},
+        "OMA":{"name":"운전 중 모드해석","requirements":["linear","stationary","boundary","excitation","broadband","response","position","spatial","sampling","duration"]}
+      }
+    }
+  ]
+}

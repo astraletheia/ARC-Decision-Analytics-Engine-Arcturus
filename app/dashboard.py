@@ -207,6 +207,9 @@ def run():
         kb=load_registry();st.metric('Methods',len(kb['methods']));st.metric('Conditions',len(kb['conditions']))
         term=st.text_input('지식 검색')
         st.dataframe(pd.DataFrame([{'id':m['id'],'name':m['name']} for m in kb['methods'] if term.lower() in (m['id']+m['name']).lower()]),alt='Knowledge methods')
+        st.divider()
+        from app.expert_system import render
+        render()
     elif page=='Reports':
         if not profile: st.info('감사를 먼저 실행하세요.');return
         st.download_button('JSON 보고서',safe_json(profile),'audit.json','application/json')
