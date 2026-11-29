@@ -53,6 +53,16 @@ def invalidate(data,reason):
         data.setdefault(name,{}).update(status='stale',reason=reason,**identity(data))
     if data.get('profile'): data['profile']['result_status']='stale'
     if data.get('index_spec'): data['index_spec']['status']='stale'
+    if data.get('evidence_registry'):
+        from core.evidence import stale_evidence
+        data['evidence_registry']=[
+            stale_evidence(
+                evidence,
+                dataset_version=identity(data)['data_version'],
+                attribute_profile_version=identity(data)['attribute_version'],
+            )
+            for evidence in data['evidence_registry']
+        ]
 
 
 def row_locations(data,positions,raw=False):

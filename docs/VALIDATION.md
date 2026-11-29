@@ -16,6 +16,38 @@ python -m tests.validate_automatic_audit
 
 기초 회귀가 통과하더라도 승인 전처리·전체 EDA 근거 통합·추천 KPI·물리적 타당성·고장 원인 정확도·실제 AI 호출·대용량 처리·전체 v0.0.1 릴리스 완료를 뜻하지 않는다.
 
+## 2026-11-29 — v0.1.2 Release Finalization
+
+| 검사 | 결과 | 근거 |
+|---|---|---|
+| Python 전체 회귀 | PASS, 151개 | `python -m unittest discover -s tests -p "test_*.py"` |
+| JavaScript 엔진 | PASS | `node tests/engine.cjs` |
+| AI4I 독립 수치 | PASS, 10개 지표 | 허용 오차 절대/ 상대 1e-6 |
+| 복합 규칙 | PASS | Aggregate TRUE/FALSE/UNKNOWN과 Leaf Trace 분리 |
+| Evidence Identity | PASS | 모든 Track의 Dataset/SHA/버전/Target Column ID 검증 |
+| Blind 실증 범위 | 한계 명시 | 전체 Approved Working Dataset 재실행은 v0.1.3 이관 |
+
+v0.1.2는 과거 개발 스냅샷이 아니라 최종 검증된 Intelligence Core 개발 릴리스로 기록된다. 추천 precision/recall, LLM 대비 KPI, 현장 일반화는 미측정이다.
+
+## 2026-11-29 — v0.1.2-dev Intelligence Core Foundation
+
+| 검사 | 결과 | 근거 |
+|---|---|---|
+| 전체 180개 Registry Method 탐색 | PASS | 사전 Method ID 지정 없이 후보와 제외 근거 평가 |
+| Evidence Matching | PASS | Evidence Type·Physical Quantity 기반 후보 연결 |
+| Blind 정보 격리 | PASS | 라벨 및 라벨 기반 Evidence가 Blind Context에 유입되지 않음 |
+| 독립 수치 비교 | PASS | 허용 오차 내 10개 핵심 지표 PASS |
+| 불일치 실패 종료 | PASS | 초과 또는 누락 시 검증 실패와 종료 코드 2 |
+| 전체 Python 회귀 | PASS, 136개 | 신규 Intelligence 및 기존 기능 회귀 |
+
+실제 추천 정확도와 재현율은 독립 적합 방법론 기준 목록이 없어 미검증이다. 전체 방법론 실행 모듈과 현장 일반화도 미검증이다.
+
+## 2026-11-29 — AUDIT-002 Final Stabilization
+
+복합 규칙 Trace는 AND/OR/NOT/IF의 aggregate/leaf 상태를 분리했고, Evidence 매칭 규칙은 선언형 JSON으로 이동했다. UI의 단변량·관계·그룹·파생변수 계산을 공통 Evidence 계약에 연결했다.
+
+최신 전체 Python 회귀와 AI4I 실증 재실행 결과는 [AUDIT-002 보고서](experiments/ARC-EXP-001/v0.1.2/AUDIT-002.md)에 기록한다. 현재 Blind Working Dataset 전수 재실행과 추천 precision/recall은 미완료다.
+
 ## 2026-11-29 — ARC-EXP-001 판정 보정 검증
 
 | 검사 | 결과 | 근거 |

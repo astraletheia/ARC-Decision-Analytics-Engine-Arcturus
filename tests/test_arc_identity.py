@@ -10,11 +10,11 @@ from legacy.builder import build_html
 
 class ARCIdentity(unittest.TestCase):
     def test_current_identity_and_html_export(self):
-        self.assertEqual(version(), '0.1.1')
+        self.assertEqual(version(), '0.1.2')
         self.assertTrue((ROOT/'ARC.py').is_file())
         self.assertFalse((ROOT/'ALT.py').exists())
         html=build_html()
-        for marker in ['ARC', 'v0.1.1', 'ANALYSIS ROUTING CORE', 'arcHost', 'arcDashboard']:
+        for marker in ['ARC', 'v0.1.2', 'ANALYSIS ROUTING CORE', 'arcHost', 'arcDashboard']:
             self.assertIn(marker, html)
         for marker in ['__ARC_VERSION__', '/*__ARC_PAYLOAD__*/', 'ALT Engineering System', 'altDashboard']:
             self.assertNotIn(marker, html)
@@ -42,6 +42,10 @@ class ARCIdentity(unittest.TestCase):
                 self.assertTrue((path.parent/target.split('#')[0]).exists(), f'{path}: {target}')
 
     def test_release_goal_is_not_marked_complete(self):
-        self.assertIn('Unreleased', (ROOT/'CHANGELOG.md').read_text(encoding='utf-8'))
+        changelog=(ROOT/'CHANGELOG.md').read_text(encoding='utf-8')
+        self.assertIn('[0.1.2]', changelog)
+        self.assertIn('Stable Development Release', changelog)
         self.assertIn('- [ ]', (ROOT/'docs/STATUS.md').read_text(encoding='utf-8'))
-        self.assertIn('개발 중', (ROOT/'Readme.md').read_text(encoding='utf-8'))
+        readme=(ROOT/'Readme.md').read_text(encoding='utf-8')
+        self.assertIn('v0.1.2', readme)
+        self.assertNotIn('개발 중', readme)

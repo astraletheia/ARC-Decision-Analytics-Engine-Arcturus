@@ -1,0 +1,215 @@
+{
+  "column_count": 14,
+  "duplicate_rows": 0,
+  "execution": "independent_reference",
+  "failure_descriptive": {
+    "rpm_failure_mean": 1496.486725663717,
+    "rpm_normal_mean": 1540.2600144912535,
+    "tool_wear_failure_mean": 143.78171091445427,
+    "tool_wear_normal_mean": 106.69371700652107,
+    "torque_failure_mean": 50.16814159292036,
+    "torque_normal_mean": 39.62965531518476
+  },
+  "label_distribution": {
+    "0": 9661,
+    "1": 339
+  },
+  "mechanical_power": {
+    "mean": 6279.74495325343,
+    "median": 6271.027343610193
+  },
+  "missing_cells": 0,
+  "relationships": {
+    "Air temperature [K] / Process temperature [K]": {
+      "pearson": 0.8761071581166637,
+      "spearman": 0.8642172381038954,
+      "valid_count": 10000
+    },
+    "Rotational speed [rpm] / Torque [Nm]": {
+      "pearson": -0.8750270862996065,
+      "spearman": -0.9164741739092674,
+      "valid_count": 10000
+    }
+  },
+  "row_count": 10000,
+  "source_bytes": 522048,
+  "source_sha256": "dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e",
+  "temperature_difference_k": {
+    "mean": 10.000630000000001
+  },
+  "tolerance": 1e-06,
+  "variables": {
+    "Air temperature [K]": {
+      "mean": 300.00493,
+      "median": 300.1,
+      "q1": 298.3,
+      "q3": 301.5,
+      "std": 2.0002586829157516
+    },
+    "Process temperature [K]": {
+      "mean": 310.00555999999995,
+      "median": 310.1,
+      "q1": 308.8,
+      "q3": 311.1,
+      "std": 1.4837342191657208
+    },
+    "Rotational speed [rpm]": {
+      "mean": 1538.7761,
+      "median": 1503.0,
+      "q1": 1423.0,
+      "q3": 1612.0,
+      "std": 179.2840959134266
+    },
+    "Tool wear [min]": {
+      "mean": 107.951,
+      "median": 108.0,
+      "q1": 53.0,
+      "q3": 162.0,
+      "std": 63.65414663663636
+    },
+    "Torque [Nm]": {
+      "mean": 39.986909999999995,
+      "median": 40.1,
+      "q1": 33.2,
+      "q3": 46.8,
+      "std": 9.968933725121337
+    }
+  },
+  "verification": {
+    "comparisons": [
+      {
+        "absolute_error": 0.0,
+        "applied_tolerance": {
+          "absolute": 1e-06,
+          "relative": 1e-06
+        },
+        "arc_value": 1538.7761,
+        "failure_reason": "",
+        "metric_id": "rotational_speed_mean",
+        "reference_value": 1538.7761,
+        "relative_error": 0.0,
+        "validation_status": "PASS"
+      },
+      {
+        "absolute_error": 0.0,
+        "applied_tolerance": {
+          "absolute": 1e-06,
+          "relative": 1e-06
+        },
+        "arc_value": 1503.0,
+        "failure_reason": "",
+        "metric_id": "rotational_speed_median",
+        "reference_value": 1503.0,
+        "relative_error": 0.0,
+        "validation_status": "PASS"
+      },
+      {
+        "absolute_error": 0.0,
+        "applied_tolerance": {
+          "absolute": 1e-06,
+          "relative": 1e-06
+        },
+        "arc_value": 39.986909999999995,
+        "failure_reason": "",
+        "metric_id": "torque_mean",
+        "reference_value": 39.986909999999995,
+        "relative_error": 0.0,
+        "validation_status": "PASS"
+      },
+      {
+        "absolute_error": 0.0,
+        "applied_tolerance": {
+          "absolute": 1e-06,
+          "relative": 1e-06
+        },
+        "arc_value": 0.8761071581166637,
+        "failure_reason": "",
+        "metric_id": "temperature_pair_pearson",
+        "reference_value": 0.8761071581166637,
+        "relative_error": 0.0,
+        "validation_status": "PASS"
+      },
+      {
+        "absolute_error": 0.0,
+        "applied_tolerance": {
+          "absolute": 1e-06,
+          "relative": 1e-06
+        },
+        "arc_value": 0.8642172381038954,
+        "failure_reason": "",
+        "metric_id": "temperature_pair_spearman",
+        "reference_value": 0.8642172381038954,
+        "relative_error": 0.0,
+        "validation_status": "PASS"
+      },
+      {
+        "absolute_error": 0.0,
+        "applied_tolerance": {
+          "absolute": 1e-06,
+          "relative": 1e-06
+        },
+        "arc_value": -0.8750270862996065,
+        "failure_reason": "",
+        "metric_id": "rpm_torque_pearson",
+        "reference_value": -0.8750270862996065,
+        "relative_error": 0.0,
+        "validation_status": "PASS"
+      },
+      {
+        "absolute_error": 0.0,
+        "applied_tolerance": {
+          "absolute": 1e-06,
+          "relative": 1e-06
+        },
+        "arc_value": -0.9164741739092674,
+        "failure_reason": "",
+        "metric_id": "rpm_torque_spearman",
+        "reference_value": -0.9164741739092674,
+        "relative_error": 0.0,
+        "validation_status": "PASS"
+      },
+      {
+        "absolute_error": 0.0,
+        "applied_tolerance": {
+          "absolute": 1e-06,
+          "relative": 1e-06
+        },
+        "arc_value": 6279.74495325343,
+        "failure_reason": "",
+        "metric_id": "mechanical_power_mean",
+        "reference_value": 6279.74495325343,
+        "relative_error": 0.0,
+        "validation_status": "PASS"
+      },
+      {
+        "absolute_error": 0.0,
+        "applied_tolerance": {
+          "absolute": 1e-06,
+          "relative": 1e-06
+        },
+        "arc_value": 6271.027343610193,
+        "failure_reason": "",
+        "metric_id": "mechanical_power_median",
+        "reference_value": 6271.027343610193,
+        "relative_error": 0.0,
+        "validation_status": "PASS"
+      },
+      {
+        "absolute_error": 0.0,
+        "applied_tolerance": {
+          "absolute": 1e-06,
+          "relative": 1e-06
+        },
+        "arc_value": 10.000630000000001,
+        "failure_reason": "",
+        "metric_id": "temperature_difference_mean",
+        "reference_value": 10.000630000000001,
+        "relative_error": 0.0,
+        "validation_status": "PASS"
+      }
+    ],
+    "failed_metrics": [],
+    "source_sha256_status": "PASS",
+    "status": "PASS"
+  }
+}

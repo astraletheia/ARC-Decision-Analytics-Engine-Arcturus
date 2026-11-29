@@ -1,6 +1,6 @@
 # ARC 현재 상태
 
-2026-11-29 · v0.1.1 개발 중 · Data Inspection & Attribute Management.
+2026-11-29 · v0.1.2 확정 완료 · Intelligence Core Foundation.
 
 | 영역 | 현재 구현 | 남은 범위 |
 |---|---|---|
@@ -18,6 +18,9 @@
 | Routing | 기존 조건 JS 엔진과 Python 규칙 초안 재사용 | AI4I/KAMP에서 추천 적합성 측정 후속 |
 | 공학 분석/ML | 확장 경계 유지 | 고급 실행·학습은 HOLD/후속 |
 | KPI | 작업·속성 시각/이유/버전 기록 기반 | 수동 비교·추천 품질·시간 절감 미측정 |
+
+AUDIT-002에서 복합 규칙 Trace, Evidence Identity, 선언형 매칭 규칙, UI Evidence 연동을 보강했다. Blind Working Dataset 전수 재실행과 추천 precision/recall은 미완료다.
+AUDIT-003에서 복합 규칙의 Aggregate/Leaf 판단을 분리하고 모든 Evidence Track의 대상 컬럼 ID 검사를 적용했다.
 
 이번 P0 기반 기능의 구현·검증과 전체 첫 릴리스의 완료를 구분한다. 결과는 [VALIDATION](VALIDATION.md)에 기록한다.
 

@@ -1,0 +1,35 @@
+{
+  "rule_version": "1.0.0",
+  "rules": {
+    "D06": {
+      "evidence_types": ["descriptive_statistics", "effect_comparison", "group_statistics"],
+      "required_physical_quantities": [],
+      "optional_physical_quantities": ["tool_wear", "rotational_speed", "torque", "temperature"]
+    },
+    "D07": {
+      "evidence_types": ["operating_area", "relationship", "group_statistics"],
+      "required_physical_quantities": [],
+      "optional_physical_quantities": ["rotational_speed", "torque", "temperature", "tool_wear"]
+    },
+    "V06": {
+      "evidence_types": ["vibration_raw_segment", "modal_response"],
+      "required_physical_quantities": ["vibration"],
+      "optional_physical_quantities": []
+    },
+    "S14": {
+      "evidence_types": ["uniform_time_series", "raw_waveform_segment"],
+      "required_physical_quantities": ["vibration", "process_signal"],
+      "optional_physical_quantities": []
+    },
+    "S15": {
+      "evidence_types": ["time_series_segment", "descriptive_statistics"],
+      "required_physical_quantities": ["process_signal"],
+      "optional_physical_quantities": []
+    },
+    "Q02": {
+      "evidence_types": ["group_statistics", "descriptive_statistics"],
+      "required_physical_quantities": ["process_quality"],
+      "optional_physical_quantities": []
+    }
+  }
+}

@@ -1,0 +1,926 @@
+{
+  "analysis_track": "both",
+  "matched_method_count": 2,
+  "matches": [
+    {
+      "evidence_types": [
+        "descriptive_statistics",
+        "effect_comparison"
+      ],
+      "match_count": 2,
+      "method_id": "D06",
+      "method_name": "기술통계·분포·효과 크기",
+      "supporting_evidence": [
+        "EV-4c826966a8d71794",
+        "EV-4ccdf7a42544a291"
+      ]
+    },
+    {
+      "evidence_types": [
+        "operating_area",
+        "relationship"
+      ],
+      "match_count": 2,
+      "method_id": "D07",
+      "method_name": "운전 Regime·변화점 탐색",
+      "supporting_evidence": [
+        "EV-fbaedb87d18b0b07",
+        "EV-716e848b54bb58dc"
+      ]
+    }
+  ],
+  "no_match": [
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "D01",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "D02",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "D03",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "D04",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "D05",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "D08",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "D09",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S01",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S02",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S03",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S04",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S05",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S06",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S07",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S08",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S09",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S10",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S11",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S12",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S13",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S14",
+      "reason": "No Evidence satisfied the explicit match rule and identity checks."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S15",
+      "reason": "No Evidence satisfied the explicit match rule and identity checks."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S16",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S17",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S18",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S19",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V01",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V02",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V03",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V04",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V05",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V06",
+      "reason": "No Evidence satisfied the explicit match rule and identity checks."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V07",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V08",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V09",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V10",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V11",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V12",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V13",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V14",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V15",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T01",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T02",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T03",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T04",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T05",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T06",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T07",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T08",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T09",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T10",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T11",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T12",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T13",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T14",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T15",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T16",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T17",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T18",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T19",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q01",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q02",
+      "reason": "No Evidence satisfied the explicit match rule and identity checks."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q03",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q04",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q05",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q06",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q07",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q08",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q09",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q10",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q11",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q12",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q13",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "I01",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "I02",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "I03",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "I04",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "I05",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "I06",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "I07",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "I08",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "I09",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M01",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M02",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M03",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M04",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M05",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M06",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M07",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M08",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M09",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M10",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M11",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M12",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M13",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "E01",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "E02",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "E03",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "E04",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "E05",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "E06",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "E07",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "E08",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "K01",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "K02",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "K03",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "K04",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "K05",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "K06",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "K07",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "K08",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "K09",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "K10",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "K11",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "K12",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T04_TT",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T04_WX",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T06_CLASSIC",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T06_WELCH",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T06_KRUSKAL",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T09_CHI2",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T09_PROP",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T10_PEARSON",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T10_SPEARMAN",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T10_KENDALL",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T11_PARTIAL",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T11_INTERACTION",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T12_SIMPLE",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T12_MULTI",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T12_POLY",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T13_HUBER",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T13_RANSAC",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T13_DIAG",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T17_KMEANS",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T17_GMM",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T17_HIER",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q02_I",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q02_MR",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q03_R",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q03_S",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q04_P",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q04_NP",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q05_C",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q05_U",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q06_EWMA",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q06_CUSUM",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q07_T2",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q07_SPE",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q08_RESID",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q08_REGIME",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q09_CP",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q09_CPK",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q09_CPU",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q09_CPL",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q10_PP",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q10_PPK",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V07_EMA",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V07_OMA",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V11_UNBALANCE",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V11_BENT",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V12_ALIGN",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V12_LOOSE",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V12_RUB",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V13_DIRECT",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V13_ENV",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M04_LOF",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M04_KNN",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M06_LOGIT",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M06_TREE",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M06_RF",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M07_GB",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M07_XGB",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M07_SVM",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M09_AR",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M09_LSTM",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S12_CWT",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S12_DWT",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S12_WPT",
+      "reason": "No explicit Evidence Matching rule is registered."
+    }
+  ],
+  "no_match_method_count": 178,
+  "status": "computed"
+}
