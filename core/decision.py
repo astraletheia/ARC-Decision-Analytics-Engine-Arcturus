@@ -214,14 +214,17 @@ def evaluate_method(method, conditions, evidence_ids=None, rule_version="arc-exp
         passed = []
         failed = []
         unknown = []
+        aggregate_states = []
         rule_traces = []
         for rule in rules:
             state, condition_ids = evaluate_rule_tri(rule, conditions)
             trace = evaluate_rule_trace(rule, conditions)
             leaf_states = trace["leaf_states"]
+            aggregate_state = trace["state"]
+            aggregate_states.append(aggregate_state)
             rule_traces.append({
                 "role": role,
-                "aggregate_state": trace["state"],
+                "aggregate_state": aggregate_state,
                 "leaf_states": trace["leaf_states"],
                 "children": trace["children"],
                 "rule": rule,
@@ -230,33 +233,45 @@ def evaluate_method(method, conditions, evidence_ids=None, rule_version="arc-exp
                 leaf_state = leaf_states[condition_id]
                 if role == "blocking":
                     if leaf_state == "TRUE":
-                        failed.append(condition_id)
+                        if aggregate_state == "TRUE":
+                            failed.append(condition_id)
                     elif leaf_state == "FALSE":
                         passed.append(condition_id)
                     else:
                         unknown.append(condition_id)
                 elif leaf_state == "TRUE":
-                    passed.append(condition_id)
+                    if aggregate_state == "TRUE":
+                        passed.append(condition_id)
                 elif leaf_state == "FALSE":
-                    failed.append(condition_id)
+                    if aggregate_state == "FALSE":
+                        failed.append(condition_id)
                 else:
                     unknown.append(condition_id)
-        return {"passed": sorted(set(passed)), "failed": sorted(set(failed)), "unknown": sorted(set(unknown)), "rule_traces": rule_traces}
+        return {
+            "passed": sorted(set(passed)),
+            "failed": sorted(set(failed)),
+            "unknown": sorted(set(unknown)),
+            "aggregate_states": aggregate_states,
+            "rule_traces": rule_traces,
+        }
 
     required_result = evaluate_rules(required, "required")
     recommended_result = evaluate_rules(recommended, "recommended")
     blocking_result = evaluate_rules(blocking, "blocking")
 
-    if required_result["failed"] or blocking_result["failed"]:
+    required_failed = "FALSE" in required_result["aggregate_states"]
+    required_unknown = "UNKNOWN" in required_result["aggregate_states"]
+    blocking_active = "TRUE" in blocking_result["aggregate_states"]
+    blocking_unknown = "UNKNOWN" in blocking_result["aggregate_states"]
+    recommended_failed = "FALSE" in recommended_result["aggregate_states"]
+    recommended_unknown = "UNKNOWN" in recommended_result["aggregate_states"]
+
+    if required_failed or blocking_active:
         status = "BLOCKED"
-    elif required_result["unknown"] or blocking_result["unknown"]:
+    elif required_unknown or blocking_unknown:
         status = "UNKNOWN"
-    elif recommended_result["unknown"] or recommended_result["failed"]:
+    elif recommended_failed or recommended_unknown:
         status = "CONDITIONAL"
-    elif required_result["unknown"]:
-        status = "UNKNOWN"
-    elif not required_result["passed"] and required:
-        status = "UNKNOWN"
     else:
         status = "RECOMMENDED"
 

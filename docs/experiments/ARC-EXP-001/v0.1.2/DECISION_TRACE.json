@@ -9,7 +9,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-4c943ed1-0f3e-4a46-9e31-5e1795fb935c",
+        "decision_id": "DEC-1d8c5379-0e8d-47e7-a487-3c7ed3e8be82",
         "decision_status": "RECOMMENDED",
         "failed_conditions": [],
         "limitations": [
@@ -71,7 +71,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-c40ffdc9-4c96-4278-8f21-4a81a2956896",
+        "decision_id": "DEC-f4ee63d9-b733-40cf-b93a-d02196f4f626",
         "decision_status": "RECOMMENDED",
         "failed_conditions": [],
         "limitations": [
@@ -149,7 +149,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-85359066-04d6-45fa-86a3-f289870c659c",
+        "decision_id": "DEC-0b212865-f99a-41cc-ae72-a63051a848c7",
         "decision_status": "RECOMMENDED",
         "failed_conditions": [],
         "limitations": [
@@ -241,7 +241,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-ea0ff21d-0f3f-4977-a58b-ee2e4e1a24fe",
+        "decision_id": "DEC-44a9672b-5bc8-41ab-a338-8dd482771aef",
         "decision_status": "RECOMMENDED",
         "failed_conditions": [],
         "limitations": [
@@ -319,7 +319,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-4660bf8d-7d2b-4691-8192-5138015b1200",
+        "decision_id": "DEC-0c9e3c17-d655-4447-8107-28b3127de8a3",
         "decision_status": "RECOMMENDED",
         "failed_conditions": [],
         "limitations": [
@@ -423,7 +423,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-724d4df8-be6c-4546-9885-e65031f7e276",
+        "decision_id": "DEC-d3ee733d-774c-4556-93eb-dc7ca7921863",
         "decision_status": "CONDITIONAL",
         "failed_conditions": [],
         "limitations": [
@@ -541,7 +541,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-117f440e-63ec-4ab5-bb37-a4090fcae152",
+        "decision_id": "DEC-680a5892-5da6-4a20-bc17-eb5295115fc3",
         "decision_status": "CONDITIONAL",
         "failed_conditions": [],
         "limitations": [
@@ -648,7 +648,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-639c7d33-a598-412a-ac0e-61f2125297eb",
+        "decision_id": "DEC-7b813e92-0db7-4079-9337-d460cd386558",
         "decision_status": "CONDITIONAL",
         "failed_conditions": [],
         "limitations": [
@@ -740,7 +740,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-c9d5b30f-697b-4f87-8f7f-4768940f36dc",
+        "decision_id": "DEC-000c1e4a-6ea6-45a7-8dfd-3384a4179a99",
         "decision_status": "CONDITIONAL",
         "failed_conditions": [],
         "limitations": [
@@ -832,7 +832,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-86b2d4e1-cab8-4703-9222-c634b70aa422",
+        "decision_id": "DEC-a22791c8-aa94-4a61-9686-2ff613ffde07",
         "decision_status": "CONDITIONAL",
         "failed_conditions": [],
         "limitations": [
@@ -939,7 +939,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-6ad5dd2c-a4b7-4855-80f0-8ee0d30c8ffc",
+        "decision_id": "DEC-6b4f9dd7-15c6-4f43-848f-43a844a71248",
         "decision_status": "CONDITIONAL",
         "failed_conditions": [],
         "limitations": [
@@ -1031,7 +1031,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-ac12e846-5171-46e9-b605-a18bd16a452c",
+        "decision_id": "DEC-bdcd506d-f03a-4813-a885-0e601cca2de2",
         "decision_status": "CONDITIONAL",
         "failed_conditions": [],
         "limitations": [
@@ -1123,7 +1123,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-b3c468a0-da26-4bbd-8997-44a0afdea451",
+        "decision_id": "DEC-eb1787b7-7d91-4f76-b056-40f3e6284291",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -1215,7 +1215,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-62ac7733-27fd-4135-8d64-dc3f80636df1",
+        "decision_id": "DEC-f2bb60d2-282f-48b2-b167-f29e66c417f5",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -1337,7 +1337,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-97387f6d-60f7-48d8-b8d2-1800fa16b840",
+        "decision_id": "DEC-7c1f4375-4e64-4031-9622-45858cf7543f",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -1533,7 +1533,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-4c00d596-44b5-4b1a-a2a8-02cb932233ad",
+        "decision_id": "DEC-090dddc1-cf19-458e-82f9-192656ebaec6",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -1640,7 +1640,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-a9459f8a-dcb3-4bae-8d18-fb797b11656d",
+        "decision_id": "DEC-6dc64cac-4bd1-4059-9e45-f4137bdb1c31",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -1762,7 +1762,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-1d243ee8-70fd-451e-9862-e7b1b5f3d82b",
+        "decision_id": "DEC-e4586147-a178-47e8-8331-781779ee6ff7",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -1884,7 +1884,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-2dac74e1-6a23-4985-942f-0ccf610e8d75",
+        "decision_id": "DEC-77bbc5ef-98fa-4df5-b666-d90aad2f74ea",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -2006,7 +2006,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-94f1d04b-0d98-437a-b3f7-7b32dce104e4",
+        "decision_id": "DEC-938116b9-f9db-403a-817c-e42f8d9b7a94",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -2113,7 +2113,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-bf729955-4681-4b41-ba56-61a6ff3a3d4a",
+        "decision_id": "DEC-c6b96c96-0da6-4199-8547-ecab46646186",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -2235,7 +2235,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-4f2a0d6c-954b-4ad7-8d64-004d8686d645",
+        "decision_id": "DEC-d66173f8-6e42-4389-888a-4fe650f5c037",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -2357,7 +2357,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-50b1fbb6-4fa1-4f84-b0dd-67e166b60c0d",
+        "decision_id": "DEC-57f89cee-8a88-466c-83e9-88f2074a1df2",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -2539,7 +2539,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-e7337a45-da9b-442e-af92-30afab5db4ae",
+        "decision_id": "DEC-9898ce92-f5e0-4fd3-ae0f-b5e9b9867d32",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -2691,7 +2691,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-906066a5-f982-4bd9-818f-4e615108c9d4",
+        "decision_id": "DEC-591e2737-97d4-4bfc-8de9-01b8d1f2186d",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -2798,7 +2798,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-ad71257c-bd19-45a9-9c3f-343f406dc44b",
+        "decision_id": "DEC-27cf49c5-8525-4f6f-a97f-8d4bcf013b46",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -2933,7 +2933,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-aebcc9f8-bf6a-483c-9489-d53219e241aa",
+        "decision_id": "DEC-c71339a5-2dc1-4d69-b9f1-d36e634351b5",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -3100,7 +3100,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-6e01b3ee-c7b5-491f-88a7-1885a5084d27",
+        "decision_id": "DEC-0ab28a24-821f-48e3-9bf3-826c1faaa8ff",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -3237,7 +3237,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-70baa739-13fd-42b6-b15f-bec5e1010be8",
+        "decision_id": "DEC-c1241479-a25a-4f30-a8a9-0bb4558584f1",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -3344,7 +3344,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-8a4fdc0a-1186-4143-bb88-51a94461faef",
+        "decision_id": "DEC-f4b443af-81db-4d76-9aef-04815ce9f7c9",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -3466,7 +3466,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-37d40a1b-56e4-4913-aa18-8865f0cd09ff",
+        "decision_id": "DEC-9099a289-4076-42de-9fd6-d9a91163249e",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -3633,7 +3633,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-98c5a34e-30ce-41c6-a62d-3cb55bf384f8",
+        "decision_id": "DEC-b11ed783-5cf3-43f2-88b6-d43ff6bc6f01",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -3815,7 +3815,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-45f8cd6a-0b92-4339-8b6d-9da105e22bc5",
+        "decision_id": "DEC-3d4c0171-21cf-48e6-97a6-c7a4e51d2a95",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -3922,7 +3922,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-001ffbed-1290-4b52-af89-54486b5de52a",
+        "decision_id": "DEC-d2fcfece-22e1-423b-8f23-06e840d2a42d",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -4074,7 +4074,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-1af35fd0-f733-4ee3-a5c4-4f2edd68498d",
+        "decision_id": "DEC-6a413bd3-b7c7-43e2-bf3f-a795224e02db",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -4226,7 +4226,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-50bfd402-74bb-4975-9683-cfae87e0fd35",
+        "decision_id": "DEC-a59001d8-0b48-4c65-ac8e-bfe74d6eb832",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -4378,7 +4378,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-68decc59-3943-4a51-9466-45d5db4a7269",
+        "decision_id": "DEC-6a5acd05-0052-44e3-8605-a8017a1d08b0",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -4530,7 +4530,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-35ebd3a2-3509-4e62-ad8b-2c9e6cd00c89",
+        "decision_id": "DEC-b6a5aaf5-cae6-41f7-b8b6-3615f38e0f44",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -4712,7 +4712,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-1d46e6d8-7b2b-473a-a087-f0b3aef2ca2a",
+        "decision_id": "DEC-2108d2a3-3038-4dee-b19f-b76c7a9e57a8",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -4879,7 +4879,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-f2cf18f6-75e9-4490-9276-565dec89c6f3",
+        "decision_id": "DEC-efb69581-89c5-4a2c-a3f7-2233613f67fb",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -5040,13 +5040,179 @@
     },
     {
       "alternative_route": [],
+      "analysis_objective": "시계열·군집 의존성을 보존해 불확실성을 평가한다.",
+      "blocking_conditions": [],
+      "decision": {
+        "alternative_methods": [],
+        "analysis_goal": "explore",
+        "blocking_reasons": [],
+        "decision_id": "DEC-bc311e1e-1204-4e87-983d-b0749a561c20",
+        "decision_status": "UNKNOWN",
+        "failed_conditions": [],
+        "limitations": [
+          "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
+        ],
+        "method_id": "T07",
+        "method_name": "Block Bootstrap·제약 Permutation",
+        "next_actions": [],
+        "passed_conditions": [
+          "numeric"
+        ],
+        "recommendation_reasons": [],
+        "referenced_evidence_ids": [],
+        "related_columns": [
+          "Rotational speed [rpm]",
+          "Torque [Nm]",
+          "Air temperature [K]",
+          "Process temperature [K]"
+        ],
+        "rule_traces": {
+          "blocking": [],
+          "recommended": [
+            {
+              "aggregate_state": "UNKNOWN",
+              "children": [],
+              "leaf_states": {
+                "stationary": "UNKNOWN"
+              },
+              "role": "recommended",
+              "rule": {
+                "id": "stationary",
+                "op": "is",
+                "value": "YES"
+              }
+            }
+          ],
+          "required": [
+            {
+              "aggregate_state": "TRUE",
+              "children": [],
+              "leaf_states": {
+                "numeric": "TRUE"
+              },
+              "role": "required",
+              "rule": {
+                "id": "numeric",
+                "op": "is",
+                "value": "YES"
+              }
+            },
+            {
+              "aggregate_state": "UNKNOWN",
+              "children": [
+                {
+                  "children": [],
+                  "condition_ids": [
+                    "time_series"
+                  ],
+                  "leaf_states": {
+                    "time_series": "FALSE"
+                  },
+                  "op": "is",
+                  "rule": {
+                    "id": "time_series",
+                    "op": "is",
+                    "value": "YES"
+                  },
+                  "state": "FALSE"
+                },
+                {
+                  "children": [],
+                  "condition_ids": [
+                    "groups"
+                  ],
+                  "leaf_states": {
+                    "groups": "UNKNOWN"
+                  },
+                  "op": "is",
+                  "rule": {
+                    "id": "groups",
+                    "op": "is",
+                    "value": "YES"
+                  },
+                  "state": "UNKNOWN"
+                }
+              ],
+              "leaf_states": {
+                "groups": "UNKNOWN",
+                "time_series": "FALSE"
+              },
+              "role": "required",
+              "rule": {
+                "op": "or",
+                "rules": [
+                  {
+                    "id": "time_series",
+                    "op": "is",
+                    "value": "YES"
+                  },
+                  {
+                    "id": "groups",
+                    "op": "is",
+                    "value": "YES"
+                  }
+                ]
+              }
+            },
+            {
+              "aggregate_state": "UNKNOWN",
+              "children": [],
+              "leaf_states": {
+                "enough_samples": "UNKNOWN"
+              },
+              "role": "required",
+              "rule": {
+                "id": "enough_samples",
+                "op": "is",
+                "value": "YES"
+              }
+            }
+          ]
+        },
+        "rule_version": "arc-exp001-v1",
+        "unknown_conditions": [
+          "enough_samples",
+          "groups",
+          "stationary"
+        ]
+      },
+      "decision_status": "UNKNOWN",
+      "execution_order": 41,
+      "expected_outputs": [],
+      "limitations": [
+        "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
+      ],
+      "method_id": "T07",
+      "missing_information": [
+        "enough_samples",
+        "groups",
+        "stationary"
+      ],
+      "next_action": "Rotational speed [rpm], Torque [Nm], Air temperature [K], Process temperature [K]에 대해 미확인 조건(enough_samples, groups, stationary)의 출처와 근거를 확인한다.",
+      "prerequisite_methods": [],
+      "priority": 41,
+      "recommended_methods": [],
+      "route_id": "RT-41",
+      "route_name": "Block Bootstrap·제약 Permutation",
+      "route_status": "unknown",
+      "supporting_evidence": [],
+      "target_column_ids": [],
+      "target_columns": [
+        "Rotational speed [rpm]",
+        "Torque [Nm]",
+        "Air temperature [K]",
+        "Process temperature [K]"
+      ]
+    },
+    {
+      "alternative_route": [],
       "analysis_objective": "독립 분석단위의 통계량 신뢰구간을 추정한다.",
       "blocking_conditions": [],
       "decision": {
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-cf3e502b-488a-43ff-bd1a-58dd6389760d",
+        "decision_id": "DEC-d89881ed-3145-439c-95f4-0a9e662a8e7b",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -5147,7 +5313,7 @@
         ]
       },
       "decision_status": "UNKNOWN",
-      "execution_order": 41,
+      "execution_order": 42,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -5161,9 +5327,9 @@
       ],
       "next_action": "Rotational speed [rpm], Torque [Nm], Air temperature [K], Process temperature [K]에 대해 미확인 조건(enough_samples, independence_consistent, independent, representative)의 출처와 근거를 확인한다.",
       "prerequisite_methods": [],
-      "priority": 41,
+      "priority": 42,
       "recommended_methods": [],
-      "route_id": "RT-41",
+      "route_id": "RT-42",
       "route_name": "독립 Bootstrap·신뢰구간",
       "route_status": "unknown",
       "supporting_evidence": [],
@@ -5183,7 +5349,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-cff1965f-c6fb-4abb-86d5-2a8e427815ae",
+        "decision_id": "DEC-8b768796-af6e-4d21-a022-17cbbe0decdb",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -5329,7 +5495,7 @@
         ]
       },
       "decision_status": "UNKNOWN",
-      "execution_order": 42,
+      "execution_order": 43,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -5344,9 +5510,9 @@
       ],
       "next_action": "Rotational speed [rpm], Torque [Nm], Air temperature [K], Process temperature [K]에 대해 미확인 조건(counts_defective, effect_report, enough_samples, independence_consistent, independent)의 출처와 근거를 확인한다.",
       "prerequisite_methods": [],
-      "priority": 42,
+      "priority": 43,
       "recommended_methods": [],
-      "route_id": "RT-42",
+      "route_id": "RT-43",
       "route_name": "카이제곱·비율 검정 · 방법군",
       "route_status": "unknown",
       "supporting_evidence": [],
@@ -5366,7 +5532,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-421bc569-0f0d-49c5-bd04-7123aeb5f83c",
+        "decision_id": "DEC-d78caf55-ae84-43ee-8806-d3a9e29ae94f",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -5526,7 +5692,7 @@
         ]
       },
       "decision_status": "UNKNOWN",
-      "execution_order": 43,
+      "execution_order": 44,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -5542,9 +5708,9 @@
       ],
       "next_action": "Rotational speed [rpm], Torque [Nm], Air temperature [K], Process temperature [K]에 대해 미확인 조건(counts_defective, effect_report, enough_samples, independence_consistent, independent, inference_assumptions)의 출처와 근거를 확인한다.",
       "prerequisite_methods": [],
-      "priority": 43,
+      "priority": 44,
       "recommended_methods": [],
-      "route_id": "RT-43",
+      "route_id": "RT-44",
       "route_name": "카이제곱 독립성 검정",
       "route_status": "unknown",
       "supporting_evidence": [],
@@ -5564,7 +5730,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-02e43f54-e2a9-4ff5-b849-4de2561bac30",
+        "decision_id": "DEC-4c7e10c5-c42e-4af0-82cd-c41bf641bb4b",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -5737,7 +5903,7 @@
         ]
       },
       "decision_status": "UNKNOWN",
-      "execution_order": 44,
+      "execution_order": 45,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -5753,9 +5919,9 @@
       ],
       "next_action": "Rotational speed [rpm], Torque [Nm], Air temperature [K], Process temperature [K]에 대해 미확인 조건(binomial_ok, counts_defective, effect_report, enough_samples, independence_consistent, independent)의 출처와 근거를 확인한다.",
       "prerequisite_methods": [],
-      "priority": 44,
+      "priority": 45,
       "recommended_methods": [],
-      "route_id": "RT-44",
+      "route_id": "RT-45",
       "route_name": "두 비율 검정",
       "route_status": "unknown",
       "supporting_evidence": [],
@@ -5775,7 +5941,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-e4530832-1862-46eb-9c46-e96a97c391f8",
+        "decision_id": "DEC-b493d375-1eed-40cc-8492-c50acfbb41e2",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -5862,7 +6028,7 @@
         ]
       },
       "decision_status": "UNKNOWN",
-      "execution_order": 45,
+      "execution_order": 46,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -5875,9 +6041,9 @@
       ],
       "next_action": "Rotational speed [rpm], Torque [Nm], Air temperature [K], Process temperature [K]에 대해 미확인 조건(confounders, multivariate, outliers_robust)의 출처와 근거를 확인한다.",
       "prerequisite_methods": [],
-      "priority": 45,
+      "priority": 46,
       "recommended_methods": [],
-      "route_id": "RT-45",
+      "route_id": "RT-46",
       "route_name": "Pearson·Spearman·Kendall · 방법군",
       "route_status": "unknown",
       "supporting_evidence": [],
@@ -5897,7 +6063,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-01d556b3-53a8-49ba-857a-1b3379f387d3",
+        "decision_id": "DEC-e61c7b7d-728d-4873-8fe5-fec662085941",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -5998,7 +6164,7 @@
         ]
       },
       "decision_status": "UNKNOWN",
-      "execution_order": 46,
+      "execution_order": 47,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -6012,9 +6178,9 @@
       ],
       "next_action": "Rotational speed [rpm], Torque [Nm], Air temperature [K], Process temperature [K]에 대해 미확인 조건(confounders, monotonic, multivariate, outliers_robust)의 출처와 근거를 확인한다.",
       "prerequisite_methods": [],
-      "priority": 46,
+      "priority": 47,
       "recommended_methods": [],
-      "route_id": "RT-46",
+      "route_id": "RT-47",
       "route_name": "Kendall tau",
       "route_status": "unknown",
       "supporting_evidence": [],
@@ -6034,7 +6200,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-8fa8ce45-f060-4e44-a8e8-6c48e37ccb2c",
+        "decision_id": "DEC-27235818-7e49-43ca-95ef-885ea270ee73",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -6134,7 +6300,7 @@
         ]
       },
       "decision_status": "UNKNOWN",
-      "execution_order": 47,
+      "execution_order": 48,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -6147,9 +6313,9 @@
       ],
       "next_action": "Rotational speed [rpm], Torque [Nm], Air temperature [K], Process temperature [K]에 대해 미확인 조건(confounders, multivariate, outliers_robust)의 출처와 근거를 확인한다.",
       "prerequisite_methods": [],
-      "priority": 47,
+      "priority": 48,
       "recommended_methods": [],
-      "route_id": "RT-47",
+      "route_id": "RT-48",
       "route_name": "Pearson 상관계수",
       "route_status": "unknown",
       "supporting_evidence": [],
@@ -6169,7 +6335,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-d4eb7600-3454-4351-bfcc-016c743cd764",
+        "decision_id": "DEC-983ed70d-0204-4ab8-a795-09e12a5cd794",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -6270,7 +6436,7 @@
         ]
       },
       "decision_status": "UNKNOWN",
-      "execution_order": 48,
+      "execution_order": 49,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -6284,9 +6450,9 @@
       ],
       "next_action": "Rotational speed [rpm], Torque [Nm], Air temperature [K], Process temperature [K]에 대해 미확인 조건(confounders, monotonic, multivariate, outliers_robust)의 출처와 근거를 확인한다.",
       "prerequisite_methods": [],
-      "priority": 48,
+      "priority": 49,
       "recommended_methods": [],
-      "route_id": "RT-48",
+      "route_id": "RT-49",
       "route_name": "Spearman 순위상관",
       "route_status": "unknown",
       "supporting_evidence": [],
@@ -6306,7 +6472,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-1c64ea58-565e-4dca-8732-3146ce85932c",
+        "decision_id": "DEC-9dad4996-c54c-4c36-b695-d4b669619dad",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -6407,7 +6573,7 @@
         ]
       },
       "decision_status": "UNKNOWN",
-      "execution_order": 49,
+      "execution_order": 50,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -6421,9 +6587,9 @@
       ],
       "next_action": "Rotational speed [rpm], Torque [Nm], Air temperature [K], Process temperature [K]에 대해 미확인 조건(confounders, controls, enough_samples, multivariate)의 출처와 근거를 확인한다.",
       "prerequisite_methods": [],
-      "priority": 49,
+      "priority": 50,
       "recommended_methods": [],
-      "route_id": "RT-49",
+      "route_id": "RT-50",
       "route_name": "부분상관·교란·교호작용 · 방법군",
       "route_status": "unknown",
       "supporting_evidence": [],
@@ -6443,7 +6609,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-f293f0e1-a419-4051-a5ca-f3a24b800b52",
+        "decision_id": "DEC-573aeb41-29e5-45e1-a47a-e0077bc622d1",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -6571,7 +6737,7 @@
         ]
       },
       "decision_status": "UNKNOWN",
-      "execution_order": 50,
+      "execution_order": 51,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -6586,9 +6752,9 @@
       ],
       "next_action": "Rotational speed [rpm], Torque [Nm], Air temperature [K], Process temperature [K]에 대해 미확인 조건(confounders, controls, design_full_rank, enough_samples, multivariate)의 출처와 근거를 확인한다.",
       "prerequisite_methods": [],
-      "priority": 50,
+      "priority": 51,
       "recommended_methods": [],
-      "route_id": "RT-50",
+      "route_id": "RT-51",
       "route_name": "교호작용 회귀",
       "route_status": "unknown",
       "supporting_evidence": [],
@@ -6608,7 +6774,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-88c7292b-19b6-4889-b5ea-073e9448e182",
+        "decision_id": "DEC-c0ef027c-7d7c-4780-b564-720af4b75831",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -6736,7 +6902,7 @@
         ]
       },
       "decision_status": "UNKNOWN",
-      "execution_order": 51,
+      "execution_order": 52,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -6751,9 +6917,9 @@
       ],
       "next_action": "Rotational speed [rpm], Torque [Nm], Air temperature [K], Process temperature [K]에 대해 미확인 조건(confounders, controls, design_full_rank, enough_samples, multivariate)의 출처와 근거를 확인한다.",
       "prerequisite_methods": [],
-      "priority": 51,
+      "priority": 52,
       "recommended_methods": [],
-      "route_id": "RT-51",
+      "route_id": "RT-52",
       "route_name": "부분상관",
       "route_status": "unknown",
       "supporting_evidence": [],
@@ -6773,7 +6939,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-322467f2-0d4f-400e-bb67-0593324c76f9",
+        "decision_id": "DEC-0792a9b4-34b8-4d2e-94f8-c5005536a064",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -6888,7 +7054,7 @@
         ]
       },
       "decision_status": "UNKNOWN",
-      "execution_order": 52,
+      "execution_order": 53,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -6903,9 +7069,9 @@
       ],
       "next_action": "Rotational speed [rpm], Torque [Nm], Air temperature [K], Process temperature [K]에 대해 미확인 조건(confounders, enough_samples, features_ready, multivariate, relation_linear)의 출처와 근거를 확인한다.",
       "prerequisite_methods": [],
-      "priority": 52,
+      "priority": 53,
       "recommended_methods": [],
-      "route_id": "RT-52",
+      "route_id": "RT-53",
       "route_name": "선형·다중·Polynomial 회귀 · 방법군",
       "route_status": "unknown",
       "supporting_evidence": [],
@@ -6925,7 +7091,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-c8cd4495-2351-44fa-b0ec-dfbdc8116057",
+        "decision_id": "DEC-bc342263-6a30-4379-9377-1edebe2c092a",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -7081,7 +7247,7 @@
         ]
       },
       "decision_status": "UNKNOWN",
-      "execution_order": 53,
+      "execution_order": 54,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -7098,9 +7264,9 @@
       ],
       "next_action": "Rotational speed [rpm], Torque [Nm], Air temperature [K], Process temperature [K]에 대해 미확인 조건(confounders, design_full_rank, enough_samples, features_ready, multivariate, outliers_robust, relation_linear)의 출처와 근거를 확인한다.",
       "prerequisite_methods": [],
-      "priority": 53,
+      "priority": 54,
       "recommended_methods": [],
-      "route_id": "RT-53",
+      "route_id": "RT-54",
       "route_name": "다중 선형 회귀",
       "route_status": "unknown",
       "supporting_evidence": [],
@@ -7120,7 +7286,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-f7b21a9e-1ec4-4144-ba01-0e2ed9affe82",
+        "decision_id": "DEC-e6c0d5cd-1826-41ca-9bb1-e04d7c39347e",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -7291,7 +7457,7 @@
         ]
       },
       "decision_status": "UNKNOWN",
-      "execution_order": 54,
+      "execution_order": 55,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -7310,9 +7476,9 @@
       ],
       "next_action": "Rotational speed [rpm], Torque [Nm], Air temperature [K], Process temperature [K]에 대해 미확인 조건(confounders, design_full_rank, enough_samples, features_ready, model_shape_valid, multivariate, polynomial_degree, polynomial_valid, relation_linear)의 출처와 근거를 확인한다.",
       "prerequisite_methods": [],
-      "priority": 54,
+      "priority": 55,
       "recommended_methods": [],
-      "route_id": "RT-54",
+      "route_id": "RT-55",
       "route_name": "다항 회귀",
       "route_status": "unknown",
       "supporting_evidence": [],
@@ -7332,7 +7498,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-aca7c49e-103b-4b5a-8d24-26ecd017944d",
+        "decision_id": "DEC-d9cf9779-b10d-4c7c-b20b-ae3192e2c3a1",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -7474,7 +7640,7 @@
         ]
       },
       "decision_status": "UNKNOWN",
-      "execution_order": 55,
+      "execution_order": 56,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -7490,9 +7656,9 @@
       ],
       "next_action": "Rotational speed [rpm], Torque [Nm], Air temperature [K], Process temperature [K]에 대해 미확인 조건(confounders, design_full_rank, enough_samples, features_ready, multivariate, relation_linear)의 출처와 근거를 확인한다.",
       "prerequisite_methods": [],
-      "priority": 55,
+      "priority": 56,
       "recommended_methods": [],
-      "route_id": "RT-55",
+      "route_id": "RT-56",
       "route_name": "단순 선형 회귀",
       "route_status": "unknown",
       "supporting_evidence": [],
@@ -7512,7 +7678,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-2cd25b04-c2f8-4e70-8bd6-24cc34dc9dc4",
+        "decision_id": "DEC-e5076ba4-d1d8-4793-907c-af764791bb3f",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -7585,7 +7751,7 @@
         ]
       },
       "decision_status": "UNKNOWN",
-      "execution_order": 56,
+      "execution_order": 57,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -7597,9 +7763,9 @@
       ],
       "next_action": "Rotational speed [rpm], Torque [Nm], Air temperature [K], Process temperature [K]에 대해 미확인 조건(confounders, multivariate)의 출처와 근거를 확인한다.",
       "prerequisite_methods": [],
-      "priority": 56,
+      "priority": 57,
       "recommended_methods": [],
-      "route_id": "RT-56",
+      "route_id": "RT-57",
       "route_name": "Robust Regression·잔차 진단 · 방법군",
       "route_status": "unknown",
       "supporting_evidence": [],
@@ -7619,7 +7785,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-f206e527-0a1c-4a76-abc0-9a714b01009f",
+        "decision_id": "DEC-d368f135-129b-436c-8d0d-463c4555e982",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -7706,7 +7872,7 @@
         ]
       },
       "decision_status": "UNKNOWN",
-      "execution_order": 57,
+      "execution_order": 58,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -7719,9 +7885,9 @@
       ],
       "next_action": "Rotational speed [rpm], Torque [Nm], Air temperature [K], Process temperature [K]에 대해 미확인 조건(confounders, features_ready, multivariate)의 출처와 근거를 확인한다.",
       "prerequisite_methods": [],
-      "priority": 57,
+      "priority": 58,
       "recommended_methods": [],
-      "route_id": "RT-57",
+      "route_id": "RT-58",
       "route_name": "잔차 진단",
       "route_status": "unknown",
       "supporting_evidence": [],
@@ -7741,7 +7907,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-2f487d7c-add0-4b93-98c4-d78a30638a37",
+        "decision_id": "DEC-46dd51e9-fe6a-472b-9aa5-a15f6da8f5dd",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -7842,7 +8008,7 @@
         ]
       },
       "decision_status": "UNKNOWN",
-      "execution_order": 58,
+      "execution_order": 59,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -7856,9 +8022,9 @@
       ],
       "next_action": "Rotational speed [rpm], Torque [Nm], Air temperature [K], Process temperature [K]에 대해 미확인 조건(confounders, feature_scaling, features_ready, multivariate)의 출처와 근거를 확인한다.",
       "prerequisite_methods": [],
-      "priority": 58,
+      "priority": 59,
       "recommended_methods": [],
-      "route_id": "RT-58",
+      "route_id": "RT-59",
       "route_name": "Huber 강건 회귀",
       "route_status": "unknown",
       "supporting_evidence": [],
@@ -7878,7 +8044,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-b5bc2880-b0ce-435c-b05e-a6f590d2501f",
+        "decision_id": "DEC-1c5d58f0-8160-44a6-b845-51b744c6dab5",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -7979,7 +8145,7 @@
         ]
       },
       "decision_status": "UNKNOWN",
-      "execution_order": 59,
+      "execution_order": 60,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -7993,9 +8159,9 @@
       ],
       "next_action": "Rotational speed [rpm], Torque [Nm], Air temperature [K], Process temperature [K]에 대해 미확인 조건(confounders, features_ready, multivariate, outliers_robust)의 출처와 근거를 확인한다.",
       "prerequisite_methods": [],
-      "priority": 59,
+      "priority": 60,
       "recommended_methods": [],
-      "route_id": "RT-59",
+      "route_id": "RT-60",
       "route_name": "RANSAC 강건 회귀",
       "route_status": "unknown",
       "supporting_evidence": [],
@@ -8015,7 +8181,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-60e108b6-97f1-4002-bb05-64535770d514",
+        "decision_id": "DEC-98c37e54-d606-4e6e-af91-7d4f007c9737",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -8087,7 +8253,7 @@
         ]
       },
       "decision_status": "UNKNOWN",
-      "execution_order": 60,
+      "execution_order": 61,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -8100,9 +8266,9 @@
       ],
       "next_action": "Rotational speed [rpm], Torque [Nm], Air temperature [K], Process temperature [K]에 대해 미확인 조건(enough_samples, features_ready, multivariate)의 출처와 근거를 확인한다.",
       "prerequisite_methods": [],
-      "priority": 60,
+      "priority": 61,
       "recommended_methods": [],
-      "route_id": "RT-60",
+      "route_id": "RT-61",
       "route_name": "VIF·특징 중복·공선성",
       "route_status": "unknown",
       "supporting_evidence": [],
@@ -8122,7 +8288,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-3165b44d-f2cb-41a7-90cd-8e095c765446",
+        "decision_id": "DEC-7be22a1c-4185-4fbd-85cb-968e2f4efd48",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -8223,7 +8389,7 @@
         ]
       },
       "decision_status": "UNKNOWN",
-      "execution_order": 61,
+      "execution_order": 62,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -8237,9 +8403,9 @@
       ],
       "next_action": "Rotational speed [rpm], Torque [Nm], Air temperature [K], Process temperature [K]에 대해 미확인 조건(enough_samples, features_ready, model_shape_valid, multivariate)의 출처와 근거를 확인한다.",
       "prerequisite_methods": [],
-      "priority": 61,
+      "priority": 62,
       "recommended_methods": [],
-      "route_id": "RT-61",
+      "route_id": "RT-62",
       "route_name": "PCA·SVD 특징 추출",
       "route_status": "unknown",
       "supporting_evidence": [],
@@ -8259,7 +8425,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-7c272c78-cfec-459e-ad91-6af1206be2d2",
+        "decision_id": "DEC-f0def364-df6b-48e9-b74e-4ccd7206d4b1",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -8359,7 +8525,7 @@
         ]
       },
       "decision_status": "UNKNOWN",
-      "execution_order": 62,
+      "execution_order": 63,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -8374,9 +8540,9 @@
       ],
       "next_action": "Rotational speed [rpm], Torque [Nm], Air temperature [K], Process temperature [K]에 대해 미확인 조건(cov_invertible, features_ready, multivariate, normal_train, regime_known)의 출처와 근거를 확인한다.",
       "prerequisite_methods": [],
-      "priority": 62,
+      "priority": 63,
       "recommended_methods": [],
-      "route_id": "RT-62",
+      "route_id": "RT-63",
       "route_name": "Mahalanobis Distance",
       "route_status": "unknown",
       "supporting_evidence": [],
@@ -8396,7 +8562,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-793e5a91-8177-4a57-b319-8744fd7000e5",
+        "decision_id": "DEC-b01f7528-97ba-4ad8-9217-0e6a14dad567",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -8483,7 +8649,7 @@
         ]
       },
       "decision_status": "UNKNOWN",
-      "execution_order": 63,
+      "execution_order": 64,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -8496,9 +8662,9 @@
       ],
       "next_action": "Rotational speed [rpm], Torque [Nm], Air temperature [K], Process temperature [K]에 대해 미확인 조건(enough_samples, features_ready, multivariate)의 출처와 근거를 확인한다.",
       "prerequisite_methods": [],
-      "priority": 63,
+      "priority": 64,
       "recommended_methods": [],
-      "route_id": "RT-63",
+      "route_id": "RT-64",
       "route_name": "K-means·GMM·계층 군집 · 방법군",
       "route_status": "unknown",
       "supporting_evidence": [],
@@ -8518,7 +8684,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-b52354a0-5fec-4834-a738-2ea402c7327a",
+        "decision_id": "DEC-d4fa0204-a0f0-4fd3-8444-a511285bafdb",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -8619,7 +8785,7 @@
         ]
       },
       "decision_status": "UNKNOWN",
-      "execution_order": 64,
+      "execution_order": 65,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -8633,9 +8799,9 @@
       ],
       "next_action": "Rotational speed [rpm], Torque [Nm], Air temperature [K], Process temperature [K]에 대해 미확인 조건(cov_invertible, enough_samples, features_ready, multivariate)의 출처와 근거를 확인한다.",
       "prerequisite_methods": [],
-      "priority": 64,
+      "priority": 65,
       "recommended_methods": [],
-      "route_id": "RT-64",
+      "route_id": "RT-65",
       "route_name": "Gaussian Mixture",
       "route_status": "unknown",
       "supporting_evidence": [],
@@ -8655,7 +8821,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-42c63049-e434-4992-a9a3-0e033127ccc3",
+        "decision_id": "DEC-18c4613d-50e0-4cae-90f3-cd03f538d123",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -8756,7 +8922,7 @@
         ]
       },
       "decision_status": "UNKNOWN",
-      "execution_order": 65,
+      "execution_order": 66,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -8770,9 +8936,9 @@
       ],
       "next_action": "Rotational speed [rpm], Torque [Nm], Air temperature [K], Process temperature [K]에 대해 미확인 조건(distance_metric_valid, enough_samples, features_ready, multivariate)의 출처와 근거를 확인한다.",
       "prerequisite_methods": [],
-      "priority": 65,
+      "priority": 66,
       "recommended_methods": [],
-      "route_id": "RT-65",
+      "route_id": "RT-66",
       "route_name": "계층 군집",
       "route_status": "unknown",
       "supporting_evidence": [],
@@ -8792,7 +8958,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-219bca87-9bbd-4f37-819b-c1f9c24ae483",
+        "decision_id": "DEC-da595c3d-9f97-4626-ad00-3d3adeb20d6b",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -8907,7 +9073,7 @@
         ]
       },
       "decision_status": "UNKNOWN",
-      "execution_order": 66,
+      "execution_order": 67,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -8922,9 +9088,9 @@
       ],
       "next_action": "Rotational speed [rpm], Torque [Nm], Air temperature [K], Process temperature [K]에 대해 미확인 조건(distance_metric_valid, enough_samples, feature_scaling, features_ready, multivariate)의 출처와 근거를 확인한다.",
       "prerequisite_methods": [],
-      "priority": 66,
+      "priority": 67,
       "recommended_methods": [],
-      "route_id": "RT-66",
+      "route_id": "RT-67",
       "route_name": "K-means",
       "route_status": "unknown",
       "supporting_evidence": [],
@@ -8944,7 +9110,7 @@
         "alternative_methods": [],
         "analysis_goal": "explore",
         "blocking_reasons": [],
-        "decision_id": "DEC-89f02689-8ce9-40bf-9d9e-957e069c428a",
+        "decision_id": "DEC-4bdc19f7-2221-4ffd-b20b-685c8c3c84b1",
         "decision_status": "UNKNOWN",
         "failed_conditions": [],
         "limitations": [
@@ -9016,7 +9182,7 @@
         ]
       },
       "decision_status": "UNKNOWN",
-      "execution_order": 67,
+      "execution_order": 68,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -9029,9 +9195,9 @@
       ],
       "next_action": "Rotational speed [rpm], Torque [Nm], Air temperature [K], Process temperature [K]에 대해 미확인 조건(enough_samples, features_ready, multivariate)의 출처와 근거를 확인한다.",
       "prerequisite_methods": [],
-      "priority": 67,
+      "priority": 68,
       "recommended_methods": [],
-      "route_id": "RT-67",
+      "route_id": "RT-68",
       "route_name": "DBSCAN·밀도 군집",
       "route_status": "unknown",
       "supporting_evidence": [],
@@ -9055,7 +9221,7 @@
         "blocking_reasons": [
           "필수조건 위반 또는 명시적 차단조건이 있습니다."
         ],
-        "decision_id": "DEC-5af60884-5d82-4f21-bba1-bce8905e6c6e",
+        "decision_id": "DEC-86ee13f6-d5fb-4e21-b4e1-04dc5aef9746",
         "decision_status": "BLOCKED",
         "failed_conditions": [
           "time_series"
@@ -9113,7 +9279,7 @@
         "unknown_conditions": []
       },
       "decision_status": "BLOCKED",
-      "execution_order": 68,
+      "execution_order": 69,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -9122,9 +9288,9 @@
       "missing_information": [],
       "next_action": "진동 원파형과 실제 취득 샘플링 주파수가 없으므로 물리적 Hz 기반 진단은 보류한다.",
       "prerequisite_methods": [],
-      "priority": 68,
+      "priority": 69,
       "recommended_methods": [],
-      "route_id": "RT-68",
+      "route_id": "RT-69",
       "route_name": "Timestamp·Gap·Segment 감사",
       "route_status": "blocked",
       "supporting_evidence": [],
@@ -9148,7 +9314,7 @@
         "blocking_reasons": [
           "필수조건 위반 또는 명시적 차단조건이 있습니다."
         ],
-        "decision_id": "DEC-1af23e4c-a529-4e47-89af-46d292506c68",
+        "decision_id": "DEC-c0ff48e3-81be-4d45-9192-55fbb281498a",
         "decision_status": "BLOCKED",
         "failed_conditions": [
           "time_series"
@@ -9250,7 +9416,7 @@
         ]
       },
       "decision_status": "BLOCKED",
-      "execution_order": 69,
+      "execution_order": 70,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -9263,9 +9429,9 @@
       ],
       "next_action": "진동 원파형과 실제 취득 샘플링 주파수가 없으므로 물리적 Hz 기반 진단은 보류한다.",
       "prerequisite_methods": [],
-      "priority": 69,
+      "priority": 70,
       "recommended_methods": [],
-      "route_id": "RT-69",
+      "route_id": "RT-70",
       "route_name": "KAMP Rolling RMS-IQR·Missed",
       "route_status": "blocked",
       "supporting_evidence": [],
@@ -9289,7 +9455,7 @@
         "blocking_reasons": [
           "필수조건 위반 또는 명시적 차단조건이 있습니다."
         ],
-        "decision_id": "DEC-7f76aa6b-0ad0-4694-9602-1862fa9add23",
+        "decision_id": "DEC-f2a82bc3-e0c0-418f-b6e9-bea71d00e725",
         "decision_status": "BLOCKED",
         "failed_conditions": [
           "time_series"
@@ -9377,7 +9543,7 @@
         ]
       },
       "decision_status": "BLOCKED",
-      "execution_order": 70,
+      "execution_order": 71,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -9389,9 +9555,9 @@
       ],
       "next_action": "진동 원파형과 실제 취득 샘플링 주파수가 없으므로 물리적 Hz 기반 진단은 보류한다.",
       "prerequisite_methods": [],
-      "priority": 70,
+      "priority": 71,
       "recommended_methods": [],
-      "route_id": "RT-70",
+      "route_id": "RT-71",
       "route_name": "Low-RMS Regime·Coupling",
       "route_status": "blocked",
       "supporting_evidence": [],
@@ -9415,7 +9581,7 @@
         "blocking_reasons": [
           "필수조건 위반 또는 명시적 차단조건이 있습니다."
         ],
-        "decision_id": "DEC-69280150-1323-49b0-8e6f-7b1f70fe250c",
+        "decision_id": "DEC-2172179c-3332-488e-8944-885932dab8b2",
         "decision_status": "BLOCKED",
         "failed_conditions": [
           "time_series"
@@ -9502,7 +9668,7 @@
         ]
       },
       "decision_status": "BLOCKED",
-      "execution_order": 71,
+      "execution_order": 72,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -9515,9 +9681,9 @@
       ],
       "next_action": "진동 원파형과 실제 취득 샘플링 주파수가 없으므로 물리적 Hz 기반 진단은 보류한다.",
       "prerequisite_methods": [],
-      "priority": 71,
+      "priority": 72,
       "recommended_methods": [],
-      "route_id": "RT-71",
+      "route_id": "RT-72",
       "route_name": "Full Cycle·Gap Coverage 감사",
       "route_status": "blocked",
       "supporting_evidence": [],
@@ -9541,7 +9707,7 @@
         "blocking_reasons": [
           "필수조건 위반 또는 명시적 차단조건이 있습니다."
         ],
-        "decision_id": "DEC-f8aee4c4-34c4-4bdd-aba5-d92d55b3e588",
+        "decision_id": "DEC-7c780f10-6843-4cc4-af9c-a06d11d642c5",
         "decision_status": "BLOCKED",
         "failed_conditions": [
           "time_series"
@@ -9629,7 +9795,7 @@
         ]
       },
       "decision_status": "BLOCKED",
-      "execution_order": 72,
+      "execution_order": 73,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -9641,9 +9807,9 @@
       ],
       "next_action": "진동 원파형과 실제 취득 샘플링 주파수가 없으므로 물리적 Hz 기반 진단은 보류한다.",
       "prerequisite_methods": [],
-      "priority": 72,
+      "priority": 73,
       "recommended_methods": [],
-      "route_id": "RT-72",
+      "route_id": "RT-73",
       "route_name": "Rolling Statistics·RMS",
       "route_status": "blocked",
       "supporting_evidence": [],
@@ -9667,7 +9833,7 @@
         "blocking_reasons": [
           "필수조건 위반 또는 명시적 차단조건이 있습니다."
         ],
-        "decision_id": "DEC-5247eedc-515e-4845-a244-6a93769513b9",
+        "decision_id": "DEC-b09cdf2f-aae9-4522-81ba-2bcb58a0eea7",
         "decision_status": "BLOCKED",
         "failed_conditions": [
           "time_series"
@@ -9839,7 +10005,7 @@
         ]
       },
       "decision_status": "BLOCKED",
-      "execution_order": 73,
+      "execution_order": 74,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -9856,9 +10022,9 @@
       ],
       "next_action": "진동 원파형과 실제 취득 샘플링 주파수가 없으므로 물리적 Hz 기반 진단은 보류한다.",
       "prerequisite_methods": [],
-      "priority": 73,
+      "priority": 74,
       "recommended_methods": [],
-      "route_id": "RT-73",
+      "route_id": "RT-74",
       "route_name": "ACF·PACF 반복구조",
       "route_status": "blocked",
       "supporting_evidence": [],
@@ -9882,7 +10048,7 @@
         "blocking_reasons": [
           "필수조건 위반 또는 명시적 차단조건이 있습니다."
         ],
-        "decision_id": "DEC-e093cd90-c118-4f8b-a6fe-f86ba4244840",
+        "decision_id": "DEC-0e4f8f09-2c58-4c7e-a055-f741766a0dee",
         "decision_status": "BLOCKED",
         "failed_conditions": [
           "time_series"
@@ -9984,7 +10150,7 @@
         ]
       },
       "decision_status": "BLOCKED",
-      "execution_order": 74,
+      "execution_order": 75,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -9997,9 +10163,9 @@
       ],
       "next_action": "진동 원파형과 실제 취득 샘플링 주파수가 없으므로 물리적 Hz 기반 진단은 보류한다.",
       "prerequisite_methods": [],
-      "priority": 74,
+      "priority": 75,
       "recommended_methods": [],
-      "route_id": "RT-74",
+      "route_id": "RT-75",
       "route_name": "Peak-to-Peak 반복 경계",
       "route_status": "blocked",
       "supporting_evidence": [],
@@ -10023,7 +10189,7 @@
         "blocking_reasons": [
           "필수조건 위반 또는 명시적 차단조건이 있습니다."
         ],
-        "decision_id": "DEC-08e9e5bd-dd70-41f2-b779-85c2388a3e3f",
+        "decision_id": "DEC-80c806d0-6e8c-48dc-8401-458900d06bd6",
         "decision_status": "BLOCKED",
         "failed_conditions": [
           "time_series"
@@ -10265,7 +10431,7 @@
         ]
       },
       "decision_status": "BLOCKED",
-      "execution_order": 75,
+      "execution_order": 76,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -10287,9 +10453,9 @@
       ],
       "next_action": "진동 원파형과 실제 취득 샘플링 주파수가 없으므로 물리적 Hz 기반 진단은 보류한다.",
       "prerequisite_methods": [],
-      "priority": 75,
+      "priority": 76,
       "recommended_methods": [],
-      "route_id": "RT-75",
+      "route_id": "RT-76",
       "route_name": "저장 신호 FFT·Periodogram",
       "route_status": "blocked",
       "supporting_evidence": [],
@@ -10313,7 +10479,7 @@
         "blocking_reasons": [
           "필수조건 위반 또는 명시적 차단조건이 있습니다."
         ],
-        "decision_id": "DEC-0698829a-41de-4409-80db-616383969eb7",
+        "decision_id": "DEC-13526140-c11d-4e88-8cc2-4670015c2ac6",
         "decision_status": "BLOCKED",
         "failed_conditions": [
           "time_series"
@@ -10597,7 +10763,7 @@
         ]
       },
       "decision_status": "BLOCKED",
-      "execution_order": 76,
+      "execution_order": 77,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -10622,9 +10788,9 @@
       ],
       "next_action": "진동 원파형과 실제 취득 샘플링 주파수가 없으므로 물리적 Hz 기반 진단은 보류한다.",
       "prerequisite_methods": [],
-      "priority": 76,
+      "priority": 77,
       "recommended_methods": [],
-      "route_id": "RT-76",
+      "route_id": "RT-77",
       "route_name": "물리 파형 FFT·대역 해석",
       "route_status": "blocked",
       "supporting_evidence": [],
@@ -10648,7 +10814,7 @@
         "blocking_reasons": [
           "필수조건 위반 또는 명시적 차단조건이 있습니다."
         ],
-        "decision_id": "DEC-c951c193-4d7f-40f5-a39d-4ba0c345050a",
+        "decision_id": "DEC-f35e1748-68ce-4568-b390-294ce9c55cd9",
         "decision_status": "BLOCKED",
         "failed_conditions": [
           "time_series"
@@ -10918,7 +11084,7 @@
         ]
       },
       "decision_status": "BLOCKED",
-      "execution_order": 77,
+      "execution_order": 78,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -10942,9 +11108,9 @@
       ],
       "next_action": "진동 원파형과 실제 취득 샘플링 주파수가 없으므로 물리적 Hz 기반 진단은 보류한다.",
       "prerequisite_methods": [],
-      "priority": 77,
+      "priority": 78,
       "recommended_methods": [],
-      "route_id": "RT-77",
+      "route_id": "RT-78",
       "route_name": "Welch PSD",
       "route_status": "blocked",
       "supporting_evidence": [],
@@ -10968,7 +11134,7 @@
         "blocking_reasons": [
           "필수조건 위반 또는 명시적 차단조건이 있습니다."
         ],
-        "decision_id": "DEC-0d4e8148-df25-471c-832f-c70be93b4e99",
+        "decision_id": "DEC-ac3e6391-3e73-4219-8a9a-971b00daf399",
         "decision_status": "BLOCKED",
         "failed_conditions": [
           "time_series"
@@ -11210,7 +11376,7 @@
         ]
       },
       "decision_status": "BLOCKED",
-      "execution_order": 78,
+      "execution_order": 79,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -11232,9 +11398,9 @@
       ],
       "next_action": "진동 원파형과 실제 취득 샘플링 주파수가 없으므로 물리적 Hz 기반 진단은 보류한다.",
       "prerequisite_methods": [],
-      "priority": 78,
+      "priority": 79,
       "recommended_methods": [],
-      "route_id": "RT-78",
+      "route_id": "RT-79",
       "route_name": "저차 Harmonic·대역 에너지",
       "route_status": "blocked",
       "supporting_evidence": [],
@@ -11258,7 +11424,7 @@
         "blocking_reasons": [
           "필수조건 위반 또는 명시적 차단조건이 있습니다."
         ],
-        "decision_id": "DEC-1b2048aa-02e1-4a32-92db-d1bda013c04a",
+        "decision_id": "DEC-bbad68bc-d0a9-4e2a-95b2-1f1fd5e41a5e",
         "decision_status": "BLOCKED",
         "failed_conditions": [
           "time_series"
@@ -11458,7 +11624,7 @@
         ]
       },
       "decision_status": "BLOCKED",
-      "execution_order": 79,
+      "execution_order": 80,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -11477,9 +11643,9 @@
       ],
       "next_action": "진동 원파형과 실제 취득 샘플링 주파수가 없으므로 물리적 Hz 기반 진단은 보류한다.",
       "prerequisite_methods": [],
-      "priority": 79,
+      "priority": 80,
       "recommended_methods": [],
-      "route_id": "RT-79",
+      "route_id": "RT-80",
       "route_name": "Cross-correlation·지연 탐색",
       "route_status": "blocked",
       "supporting_evidence": [],
@@ -11503,7 +11669,7 @@
         "blocking_reasons": [
           "필수조건 위반 또는 명시적 차단조건이 있습니다."
         ],
-        "decision_id": "DEC-9f6eed34-0454-428d-a926-d8e29303db3e",
+        "decision_id": "DEC-9826dbb4-3eff-4f6d-8e9a-0fa7eff077b6",
         "decision_status": "BLOCKED",
         "failed_conditions": [
           "time_series"
@@ -11815,7 +11981,7 @@
         ]
       },
       "decision_status": "BLOCKED",
-      "execution_order": 80,
+      "execution_order": 81,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -11842,9 +12008,9 @@
       ],
       "next_action": "진동 원파형과 실제 취득 샘플링 주파수가 없으므로 물리적 Hz 기반 진단은 보류한다.",
       "prerequisite_methods": [],
-      "priority": 80,
+      "priority": 81,
       "recommended_methods": [],
-      "route_id": "RT-80",
+      "route_id": "RT-81",
       "route_name": "Cross PSD·Coherence·Phase",
       "route_status": "blocked",
       "supporting_evidence": [],
@@ -11868,7 +12034,7 @@
         "blocking_reasons": [
           "필수조건 위반 또는 명시적 차단조건이 있습니다."
         ],
-        "decision_id": "DEC-48a002cb-397e-4c14-8c64-ae5f1eda2b0f",
+        "decision_id": "DEC-daec1aaf-2538-430d-9a5a-0264555a6db5",
         "decision_status": "BLOCKED",
         "failed_conditions": [
           "time_series"
@@ -12152,7 +12318,7 @@
         ]
       },
       "decision_status": "BLOCKED",
-      "execution_order": 81,
+      "execution_order": 82,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -12177,9 +12343,9 @@
       ],
       "next_action": "진동 원파형과 실제 취득 샘플링 주파수가 없으므로 물리적 Hz 기반 진단은 보류한다.",
       "prerequisite_methods": [],
-      "priority": 81,
+      "priority": 82,
       "recommended_methods": [],
-      "route_id": "RT-81",
+      "route_id": "RT-82",
       "route_name": "STFT·Spectrogram",
       "route_status": "blocked",
       "supporting_evidence": [],
@@ -12203,7 +12369,7 @@
         "blocking_reasons": [
           "필수조건 위반 또는 명시적 차단조건이 있습니다."
         ],
-        "decision_id": "DEC-6efb9ba3-a51b-43dc-b690-ab41121f8d0c",
+        "decision_id": "DEC-f49df995-cd1a-4130-b66a-94ed32e59f90",
         "decision_status": "BLOCKED",
         "failed_conditions": [
           "time_series"
@@ -12431,7 +12597,7 @@
         ]
       },
       "decision_status": "BLOCKED",
-      "execution_order": 82,
+      "execution_order": 83,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -12452,9 +12618,9 @@
       ],
       "next_action": "진동 원파형과 실제 취득 샘플링 주파수가 없으므로 물리적 Hz 기반 진단은 보류한다.",
       "prerequisite_methods": [],
-      "priority": 82,
+      "priority": 83,
       "recommended_methods": [],
-      "route_id": "RT-82",
+      "route_id": "RT-83",
       "route_name": "CWT·DWT·Wavelet Packet · 방법군",
       "route_status": "blocked",
       "supporting_evidence": [],
@@ -12478,7 +12644,7 @@
         "blocking_reasons": [
           "필수조건 위반 또는 명시적 차단조건이 있습니다."
         ],
-        "decision_id": "DEC-e7b8cbbe-6811-4223-99d3-f05580672adc",
+        "decision_id": "DEC-4fc0e639-de48-4b92-8481-73eed2f70805",
         "decision_status": "BLOCKED",
         "failed_conditions": [
           "time_series"
@@ -12706,7 +12872,7 @@
         ]
       },
       "decision_status": "BLOCKED",
-      "execution_order": 83,
+      "execution_order": 84,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -12727,9 +12893,9 @@
       ],
       "next_action": "진동 원파형과 실제 취득 샘플링 주파수가 없으므로 물리적 Hz 기반 진단은 보류한다.",
       "prerequisite_methods": [],
-      "priority": 83,
+      "priority": 84,
       "recommended_methods": [],
-      "route_id": "RT-83",
+      "route_id": "RT-84",
       "route_name": "CWT 시간-Scale 분석",
       "route_status": "blocked",
       "supporting_evidence": [],
@@ -12753,7 +12919,7 @@
         "blocking_reasons": [
           "필수조건 위반 또는 명시적 차단조건이 있습니다."
         ],
-        "decision_id": "DEC-ff069be0-f196-4aae-a951-73705d37f9af",
+        "decision_id": "DEC-6fff5dc5-af67-4465-ad7f-a38cf3d03441",
         "decision_status": "BLOCKED",
         "failed_conditions": [
           "time_series"
@@ -12981,7 +13147,7 @@
         ]
       },
       "decision_status": "BLOCKED",
-      "execution_order": 84,
+      "execution_order": 85,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -13002,9 +13168,9 @@
       ],
       "next_action": "진동 원파형과 실제 취득 샘플링 주파수가 없으므로 물리적 Hz 기반 진단은 보류한다.",
       "prerequisite_methods": [],
-      "priority": 84,
+      "priority": 85,
       "recommended_methods": [],
-      "route_id": "RT-84",
+      "route_id": "RT-85",
       "route_name": "DWT 다중해상도 분석",
       "route_status": "blocked",
       "supporting_evidence": [],
@@ -13028,7 +13194,7 @@
         "blocking_reasons": [
           "필수조건 위반 또는 명시적 차단조건이 있습니다."
         ],
-        "decision_id": "DEC-94e37c59-8afd-406a-9d14-314d69dde131",
+        "decision_id": "DEC-b1a58220-0c82-4494-8c91-ca905c0e0600",
         "decision_status": "BLOCKED",
         "failed_conditions": [
           "time_series"
@@ -13256,7 +13422,7 @@
         ]
       },
       "decision_status": "BLOCKED",
-      "execution_order": 85,
+      "execution_order": 86,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -13277,9 +13443,9 @@
       ],
       "next_action": "진동 원파형과 실제 취득 샘플링 주파수가 없으므로 물리적 Hz 기반 진단은 보류한다.",
       "prerequisite_methods": [],
-      "priority": 85,
+      "priority": 86,
       "recommended_methods": [],
-      "route_id": "RT-85",
+      "route_id": "RT-86",
       "route_name": "Wavelet Packet 에너지",
       "route_status": "blocked",
       "supporting_evidence": [],
@@ -13303,7 +13469,7 @@
         "blocking_reasons": [
           "필수조건 위반 또는 명시적 차단조건이 있습니다."
         ],
-        "decision_id": "DEC-67adfdce-0432-4e2e-8032-2d62d64d6aa2",
+        "decision_id": "DEC-909ff581-568a-46e0-8395-9ac6a5ec83a0",
         "decision_status": "BLOCKED",
         "failed_conditions": [
           "time_series"
@@ -13573,7 +13739,7 @@
         ]
       },
       "decision_status": "BLOCKED",
-      "execution_order": 86,
+      "execution_order": 87,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -13597,9 +13763,9 @@
       ],
       "next_action": "진동 원파형과 실제 취득 샘플링 주파수가 없으므로 물리적 Hz 기반 진단은 보류한다.",
       "prerequisite_methods": [],
-      "priority": 86,
+      "priority": 87,
       "recommended_methods": [],
-      "route_id": "RT-86",
+      "route_id": "RT-87",
       "route_name": "Hilbert Envelope Analysis",
       "route_status": "blocked",
       "supporting_evidence": [],
@@ -13623,7 +13789,7 @@
         "blocking_reasons": [
           "필수조건 위반 또는 명시적 차단조건이 있습니다."
         ],
-        "decision_id": "DEC-ee36abb2-cb2d-4bec-b181-3d02cf08710f",
+        "decision_id": "DEC-a1ea66ef-cf6a-477a-90aa-9aeb370d1a99",
         "decision_status": "BLOCKED",
         "failed_conditions": [
           "time_series"
@@ -13851,7 +14017,7 @@
         ]
       },
       "decision_status": "BLOCKED",
-      "execution_order": 87,
+      "execution_order": 88,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -13872,9 +14038,9 @@
       ],
       "next_action": "진동 원파형과 실제 취득 샘플링 주파수가 없으므로 물리적 Hz 기반 진단은 보류한다.",
       "prerequisite_methods": [],
-      "priority": 87,
+      "priority": 88,
       "recommended_methods": [],
-      "route_id": "RT-87",
+      "route_id": "RT-88",
       "route_name": "FIR·IIR·Butterworth 필터",
       "route_status": "blocked",
       "supporting_evidence": [],
@@ -13898,7 +14064,7 @@
         "blocking_reasons": [
           "필수조건 위반 또는 명시적 차단조건이 있습니다."
         ],
-        "decision_id": "DEC-8cb26a55-6da9-4f3d-8dc7-59198716104b",
+        "decision_id": "DEC-c452f790-4539-4805-bc63-c5d57e8affda",
         "decision_status": "BLOCKED",
         "failed_conditions": [
           "time_series"
@@ -13972,7 +14138,7 @@
         ]
       },
       "decision_status": "BLOCKED",
-      "execution_order": 88,
+      "execution_order": 89,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -13983,9 +14149,9 @@
       ],
       "next_action": "진동 원파형과 실제 취득 샘플링 주파수가 없으므로 물리적 Hz 기반 진단은 보류한다.",
       "prerequisite_methods": [],
-      "priority": 88,
+      "priority": 89,
       "recommended_methods": [],
-      "route_id": "RT-88",
+      "route_id": "RT-89",
       "route_name": "Zero-phase·온라인 지연 검토",
       "route_status": "blocked",
       "supporting_evidence": [],
@@ -14009,7 +14175,7 @@
         "blocking_reasons": [
           "필수조건 위반 또는 명시적 차단조건이 있습니다."
         ],
-        "decision_id": "DEC-d43c39e6-a9fd-4125-990e-c2105bd5644f",
+        "decision_id": "DEC-cec1a107-df76-4417-a041-f8890098d25f",
         "decision_status": "BLOCKED",
         "failed_conditions": [
           "time_series"
@@ -14097,7 +14263,7 @@
         ]
       },
       "decision_status": "BLOCKED",
-      "execution_order": 89,
+      "execution_order": 90,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -14109,9 +14275,9 @@
       ],
       "next_action": "진동 원파형과 실제 취득 샘플링 주파수가 없으므로 물리적 Hz 기반 진단은 보류한다.",
       "prerequisite_methods": [],
-      "priority": 89,
+      "priority": 90,
       "recommended_methods": [],
-      "route_id": "RT-89",
+      "route_id": "RT-90",
       "route_name": "DTW·Motif Discovery",
       "route_status": "blocked",
       "supporting_evidence": [],
@@ -14136,7 +14302,7 @@
         "blocking_reasons": [
           "필수조건 위반 또는 명시적 차단조건이 있습니다."
         ],
-        "decision_id": "DEC-ac716782-3693-4069-8795-bcfe9a4dcbd3",
+        "decision_id": "DEC-fd227ff1-cc6f-419b-8e3c-3e4c76170cc7",
         "decision_status": "BLOCKED",
         "failed_conditions": [
           "time_series",
@@ -14266,7 +14432,7 @@
         ]
       },
       "decision_status": "BLOCKED",
-      "execution_order": 90,
+      "execution_order": 91,
       "expected_outputs": [],
       "limitations": [
         "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
@@ -14280,182 +14446,10 @@
       ],
       "next_action": "진동 원파형과 실제 취득 샘플링 주파수가 없으므로 물리적 Hz 기반 진단은 보류한다.",
       "prerequisite_methods": [],
-      "priority": 90,
-      "recommended_methods": [],
-      "route_id": "RT-90",
-      "route_name": "불규칙 샘플 Lomb–Scargle",
-      "route_status": "blocked",
-      "supporting_evidence": [],
-      "target_column_ids": [],
-      "target_columns": [
-        "Rotational speed [rpm]",
-        "Torque [Nm]",
-        "Air temperature [K]",
-        "Process temperature [K]"
-      ]
-    },
-    {
-      "alternative_route": [],
-      "analysis_objective": "시계열·군집 의존성을 보존해 불확실성을 평가한다.",
-      "blocking_conditions": [
-        "time_series"
-      ],
-      "decision": {
-        "alternative_methods": [],
-        "analysis_goal": "explore",
-        "blocking_reasons": [
-          "필수조건 위반 또는 명시적 차단조건이 있습니다."
-        ],
-        "decision_id": "DEC-369053fb-cfec-42d3-97bf-aaffc5598e3c",
-        "decision_status": "BLOCKED",
-        "failed_conditions": [
-          "time_series"
-        ],
-        "limitations": [
-          "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
-        ],
-        "method_id": "T07",
-        "method_name": "Block Bootstrap·제약 Permutation",
-        "next_actions": [],
-        "passed_conditions": [
-          "numeric"
-        ],
-        "recommendation_reasons": [],
-        "referenced_evidence_ids": [],
-        "related_columns": [
-          "Rotational speed [rpm]",
-          "Torque [Nm]",
-          "Air temperature [K]",
-          "Process temperature [K]"
-        ],
-        "rule_traces": {
-          "blocking": [],
-          "recommended": [
-            {
-              "aggregate_state": "UNKNOWN",
-              "children": [],
-              "leaf_states": {
-                "stationary": "UNKNOWN"
-              },
-              "role": "recommended",
-              "rule": {
-                "id": "stationary",
-                "op": "is",
-                "value": "YES"
-              }
-            }
-          ],
-          "required": [
-            {
-              "aggregate_state": "TRUE",
-              "children": [],
-              "leaf_states": {
-                "numeric": "TRUE"
-              },
-              "role": "required",
-              "rule": {
-                "id": "numeric",
-                "op": "is",
-                "value": "YES"
-              }
-            },
-            {
-              "aggregate_state": "UNKNOWN",
-              "children": [
-                {
-                  "children": [],
-                  "condition_ids": [
-                    "time_series"
-                  ],
-                  "leaf_states": {
-                    "time_series": "FALSE"
-                  },
-                  "op": "is",
-                  "rule": {
-                    "id": "time_series",
-                    "op": "is",
-                    "value": "YES"
-                  },
-                  "state": "FALSE"
-                },
-                {
-                  "children": [],
-                  "condition_ids": [
-                    "groups"
-                  ],
-                  "leaf_states": {
-                    "groups": "UNKNOWN"
-                  },
-                  "op": "is",
-                  "rule": {
-                    "id": "groups",
-                    "op": "is",
-                    "value": "YES"
-                  },
-                  "state": "UNKNOWN"
-                }
-              ],
-              "leaf_states": {
-                "groups": "UNKNOWN",
-                "time_series": "FALSE"
-              },
-              "role": "required",
-              "rule": {
-                "op": "or",
-                "rules": [
-                  {
-                    "id": "time_series",
-                    "op": "is",
-                    "value": "YES"
-                  },
-                  {
-                    "id": "groups",
-                    "op": "is",
-                    "value": "YES"
-                  }
-                ]
-              }
-            },
-            {
-              "aggregate_state": "UNKNOWN",
-              "children": [],
-              "leaf_states": {
-                "enough_samples": "UNKNOWN"
-              },
-              "role": "required",
-              "rule": {
-                "id": "enough_samples",
-                "op": "is",
-                "value": "YES"
-              }
-            }
-          ]
-        },
-        "rule_version": "arc-exp001-v1",
-        "unknown_conditions": [
-          "enough_samples",
-          "groups",
-          "stationary"
-        ]
-      },
-      "decision_status": "BLOCKED",
-      "execution_order": 91,
-      "expected_outputs": [],
-      "limitations": [
-        "추가 독립 검증 전 물리적 해석을 확정하지 않습니다."
-      ],
-      "method_id": "T07",
-      "missing_information": [
-        "enough_samples",
-        "groups",
-        "stationary"
-      ],
-      "next_action": "진동 원파형과 실제 취득 샘플링 주파수가 없으므로 물리적 Hz 기반 진단은 보류한다.",
-      "prerequisite_methods": [],
       "priority": 91,
       "recommended_methods": [],
       "route_id": "RT-91",
-      "route_name": "Block Bootstrap·제약 Permutation",
+      "route_name": "불규칙 샘플 Lomb–Scargle",
       "route_status": "blocked",
       "supporting_evidence": [],
       "target_column_ids": [],

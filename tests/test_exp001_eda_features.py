@@ -203,6 +203,69 @@ class EXP001EDAAndFeatures(unittest.TestCase):
         self.assertEqual(inactive["decision_status"], "RECOMMENDED")
         self.assertEqual(unknown["decision_status"], "UNKNOWN")
 
+    def test_method_aggregate_or_status(self):
+        from core.decision import evaluate_method
+        method = {
+            "id": "OR-TEST",
+            "requiredRules": [{
+                "op": "or",
+                "rules": [
+                    {"op": "is", "id": "a", "value": "YES"},
+                    {"op": "is", "id": "b", "value": "YES"},
+                ],
+            }],
+        }
+        true_false = evaluate_method(method, {"a": "YES", "b": "NO"})
+        true_unknown = evaluate_method(method, {"a": "YES", "b": "UNKNOWN"})
+        false_false = evaluate_method(method, {"a": "NO", "b": "NO"})
+        false_unknown = evaluate_method(method, {"a": "NO", "b": "UNKNOWN"})
+        self.assertEqual(true_false["decision_status"], "RECOMMENDED")
+        self.assertEqual(true_unknown["decision_status"], "RECOMMENDED")
+        self.assertEqual(false_false["decision_status"], "BLOCKED")
+        self.assertEqual(false_unknown["decision_status"], "UNKNOWN")
+        self.assertNotIn("b", true_false["failed_conditions"] if true_false["failed_conditions"] else [])
+
+    def test_method_aggregate_and_not_if_status(self):
+        from core.decision import evaluate_method
+        and_method = {
+            "id": "AND-TEST",
+            "requiredRules": [{"op": "and", "rules": [
+                {"op": "is", "id": "a", "value": "YES"},
+                {"op": "is", "id": "b", "value": "YES"},
+            ]}],
+        }
+        self.assertEqual(evaluate_method(and_method, {"a": "YES", "b": "UNKNOWN"})["decision_status"], "UNKNOWN")
+        self.assertEqual(evaluate_method(and_method, {"a": "YES", "b": "NO"})["decision_status"], "BLOCKED")
+        not_method = {
+            "id": "NOT-TEST",
+            "requiredRules": [{"op": "not", "rule": {"op": "is", "id": "a", "value": "YES"}}],
+        }
+        self.assertEqual(evaluate_method(not_method, {"a": "NO"})["decision_status"], "RECOMMENDED")
+        self.assertEqual(evaluate_method(not_method, {"a": "YES"})["decision_status"], "BLOCKED")
+        if_method = {
+            "id": "IF-TEST",
+            "requiredRules": [{"op": "if",
+                               "when": {"op": "is", "id": "mode", "value": "YES"},
+                               "then": {"op": "is", "id": "a", "value": "YES"},
+                               "else": {"op": "is", "id": "b", "value": "YES"}}],
+        }
+        self.assertEqual(evaluate_method(if_method, {"mode": "UNKNOWN", "a": "NO", "b": "NO"})["decision_status"], "BLOCKED")
+        self.assertEqual(evaluate_method(if_method, {"mode": "UNKNOWN", "a": "UNKNOWN", "b": "NO"})["decision_status"], "UNKNOWN")
+
+    def test_aggregate_blocking_rule_status(self):
+        from core.decision import evaluate_method
+        method = {
+            "id": "BLOCK-OR",
+            "requiredRules": [],
+            "blockingRules": [{"op": "or", "rules": [
+                {"op": "is", "id": "x", "value": "YES"},
+                {"op": "is", "id": "y", "value": "YES"},
+            ]}],
+        }
+        self.assertEqual(evaluate_method(method, {"x": "YES", "y": "NO"})["decision_status"], "BLOCKED")
+        self.assertEqual(evaluate_method(method, {"x": "NO", "y": "NO"})["decision_status"], "RECOMMENDED")
+        self.assertEqual(evaluate_method(method, {"x": "NO", "y": "UNKNOWN"})["decision_status"], "UNKNOWN")
+
 
 if __name__ == "__main__":
     unittest.main()

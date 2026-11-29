@@ -161,6 +161,11 @@ def main():
         "Air temperature [K]",
         "Process temperature [K]",
     ])
+    route_conditions["target_column_ids"] = sorted({
+        target_id
+        for evidence_item in evidence
+        for target_id in evidence_item.get("target_column_ids", [])
+    })
     route_conditions["related_columns"] = [
         "Rotational speed [rpm]",
         "Torque [Nm]",

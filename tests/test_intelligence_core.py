@@ -1,5 +1,6 @@
 import copy
 import unittest
+import pandas as pd
 
 from core.intelligence_core import (
     blind_analysis_context,
@@ -275,6 +276,48 @@ class IntelligenceCoreTests(unittest.TestCase):
         )
         self.assertFalse(any(item["method_id"] == "D06" for item in result["matches"]))
 
+    def test_both_track_requires_target_column_id(self):
+        evidence = [{
+            "evidence_id": "EV-BOTH",
+            "evidence_type": "relationship",
+            "dataset_id": "D",
+            "source_sha256": "sha",
+            "dataset_version": 1,
+            "attribute_profile_version": 1,
+            "analysis_track": "blind",
+            "target_column_ids": ["id"],
+            "execution_status": "computed",
+            "verification_status": "verified",
+            "physical_quantities": ["rotational_speed", "torque"],
+        }]
+        result = match_evidence_to_methods(
+            evidence,
+            conditions={
+                "dataset_id": "D",
+                "source_sha256": "sha",
+                "dataset_version": 1,
+                "attribute_profile_version": 1,
+                "target_column_ids": ["id"],
+            },
+            analysis_track="both",
+        )
+        self.assertTrue(any(item["method_id"] == "D07" for item in result["matches"]))
+
+        missing = copy.deepcopy(evidence)
+        missing[0]["target_column_ids"] = []
+        blocked = match_evidence_to_methods(
+            missing,
+            conditions={
+                "dataset_id": "D",
+                "source_sha256": "sha",
+                "dataset_version": 1,
+                "attribute_profile_version": 1,
+                "target_column_ids": ["id"],
+            },
+            analysis_track="both",
+        )
+        self.assertFalse(any(item["method_id"] == "D07" for item in blocked["matches"]))
+
     def test_blind_routing_is_invariant_to_label_value_reordering(self):
         evidence = [{
             "evidence_id": "EV-B",
@@ -309,6 +352,16 @@ class IntelligenceCoreTests(unittest.TestCase):
         original_ids = {(x["method_id"], x["discovery_status"]) for x in original["candidates"]}
         reordered_ids = {(x["method_id"], x["discovery_status"]) for x in reordered["candidates"]}
         self.assertEqual(original_ids, reordered_ids)
+
+        frame_a = pd.DataFrame({"rpm": [1000, 1200], "torque": [40, 30], "Machine failure": [0, 1]})
+        frame_b = frame_a.copy(deep=True)
+        frame_b["Machine failure"] = frame_b["Machine failure"].map({0: 1, 1: 0})
+        profile_a = {"label_audit": {"distributions": [{"column": "Machine failure"}]}, "excluded_features": ["Machine failure"]}
+        profile_b = copy.deepcopy(profile_a)
+        context_a = blind_analysis_context(profile_a, evidence, conditions)
+        context_b = blind_analysis_context(profile_b, evidence, conditions)
+        self.assertEqual(context_a["evidence"], context_b["evidence"])
+        self.assertNotIn("Machine failure", context_b["evidence"][0].get("target_column_names", []))
 
     def test_engineering_knowledge_matches_real_evidence(self):
         evidence = [{

@@ -70,11 +70,10 @@ def matching_evidence(method, evidence):
         if item.get("attribute_profile_version") != method.get("_attribute_profile_version"):
             continue
         target_ids = set(item.get("target_column_ids", []))
-        if method_track in ("blind", "label-assisted"):
-            if not target_ids:
-                continue
-            if not target_ids.issubset(set(method.get("_target_column_ids", []))):
-                continue
+        if not target_ids:
+            continue
+        if not target_ids.issubset(set(method.get("_target_column_ids", []))):
+            continue
         matches.append(item)
     return matches
 
@@ -99,7 +98,7 @@ def discover_methods(profile=None, conditions=None, evidence=None, goal=None,
     attribute_profile_version = conditions.get("attribute_profile_version")
     if attribute_profile_version is None:
         attribute_profile_version = (profile or {}).get("attribute_profile_version", (profile or {}).get("attribute_profile", {}).get("version"))
-    target_column_ids = set((profile or {}).get("target_column_ids", []))
+    target_column_ids = set(conditions.get("target_column_ids", []))
     if not target_column_ids:
         target_column_ids = set((profile or {}).get("target_column_ids", []))
 
