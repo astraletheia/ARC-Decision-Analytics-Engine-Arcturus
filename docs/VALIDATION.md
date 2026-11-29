@@ -16,6 +16,19 @@ python -m tests.validate_automatic_audit
 
 기초 회귀가 통과하더라도 승인 전처리·전체 EDA 근거 통합·추천 KPI·물리적 타당성·고장 원인 정확도·실제 AI 호출·대용량 처리·전체 v0.0.1 릴리스 완료를 뜻하지 않는다.
 
+## 2026-11-29 — ARC-EXP-001 판정 보정 검증
+
+| 검사 | 결과 | 근거 |
+|---|---|---|
+| Python 전체 회귀 | PASS, 131개 | `python -m unittest discover -s tests -p "test_*.py"` |
+| D06 결측 사실 전파 | PASS | Audit의 컬럼별 missing_count가 있으면 `missing_checked=YES`; 의미적 라벨 확인과 분리 |
+| D07 정적/시간 축 분기 | PASS | Timestamp가 NO인 tabular 자료는 정적 운전영역 검토 가능; 시간 변화점은 계속 제한 |
+| 독립 AI4I 수치 | PASS | [exp001-independent-reference.json](validation/exp001-independent-reference.json), 허용 오차 1e-6 |
+| Evidence / Trace 산출 | PASS | [actual_exp001_evidence.json](experiments/ARC-EXP-001/actual_exp001_evidence.json) |
+| Blind Track 범위 | PASS | 목표·보조 라벨과 식별자가 일반 Feature와 Evidence 범위 밖 |
+
+독립 수치 비교에서 핵심 Pearson/Spearman, 기술통계, 실패군 평균, 회전동력과 온도차가 문서 기준과 허용 오차 내 일치했다. P-value 미계산, 관측 독립성 미확인, 통계적 사후 해석과 고장 원인은 미검증 항목으로 남는다.
+
 ## 2026-11-29 — 새 계보 전환 검증
 
 | 검사 | 결과 | 근거·범위 |
@@ -86,3 +99,19 @@ python -m tests.validate_inspection
 AI4I 독립 기준 분석은 10,000행·14컬럼·결측 0·중복 0, SHA-256 `dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e`를 확인했다. 숫자 관계와 라벨 분포는 [REFERENCE_ANALYSIS](experiments/ARC-EXP-001/REFERENCE_ANALYSIS.md)에 기록했다.
 
 미검증: AI4I Track A/B 사용자 화면 실행, 속성 기반 자동 파생변수 대응, Evidence 프로젝트 영속화 실사용 검증, 라벨 누수 평가, 추천 Precision/Recall/KPI, 현장 데이터와 고장 원인 검증.
+
+## 2026-11-29 — AI4I 직접 실행
+
+| 검사 | 결과 |
+|---|---|
+| 원본 등록 및 감사 | PASS: 10,000×14, 결측 0, 중복 0, SHA-256 일치 |
+| Track A 라벨 감사 | PASS: 정상 9661, 고장 339, 보조 라벨 불일치 27건 보존 |
+| Track B 라벨 격리 | PASS: 목표·보조 라벨이 일반 Feature에서 제외 |
+| General EDA | PASS: 단변량 및 Pearson/Spearman 관계 계산 |
+| Mechanical Power | PASS: 10,000행 계산; mean 6279.745 W |
+| Temperature Difference | PASS: 10,000행 계산; mean 10.001 K |
+| Shaft Frequency | PASS: 10,000행 계산; mean 25.646 Hz |
+| Project/Evidence 복원 | PASS: 원본 재연결, Profile 및 3 Evidence 복원 |
+| 시간·DSP 차단 | PASS: V06/S14/D07은 실제 시간축 또는 원파형 미확인으로 차단 |
+
+AI4I 직접 실행에서는 추천 Precision/Recall/KPI와 물리적 고장 원인을 검증하지 않았다.

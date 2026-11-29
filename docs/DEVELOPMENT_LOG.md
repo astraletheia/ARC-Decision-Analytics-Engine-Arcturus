@@ -1,5 +1,13 @@
 # ARC Development Log
 
+## 2026-11-29 — ARC-EXP-001 판정 보정
+
+Audit에서 직접 계산된 결측 사실이 `missing_checked` 조건으로 전달되도록 수정했다. D06은 숫자형과 결측 검사 완료를 충족하면 RECOMMENDED가 되며, 라벨 의미·신뢰성은 별도 확인 상태로 남는다.
+
+D07은 NO로 확인된 비시간축 자료에서 정적 운전영역/군집분석을 허용하고, Timestamp가 UNKNOWN/YES인 시간 변화점 분기는 계속 별도 검토한다. 회전동력, 온도차, 정상·고장 효과 크기 초안, 속도·토크 운전영역, 제품 유형별 그룹 통계, Blind Track 범위 검사를 추가했다.
+
+실제 Evidence와 Decision Trace는 [actual_exp001_evidence.json](experiments/ARC-EXP-001/actual_exp001_evidence.json)에, 독립 수치 기준은 [exp001-independent-reference.json](validation/exp001-independent-reference.json)에 저장했다. 전체 Python 회귀 131개와 2026-11-29 실제 AI4I 실행을 검증했으며 P-value, 관측 독립성, 물리적 고장 원인은 미검증으로 명시한다.
+
 ## 2026-11-29 — v0.0.1 계보 재정립
 
 사용자 요청에 따라 외부 프로젝트 정의서를 읽고 새 프로젝트 정체성을 ARC(아크투러스), Analysis Routing Core로 정했다. 정의서의 계획은 개발 기준으로 반영하고 모든 기능의 즉시 구현·릴리스·외부 공개 지시로 해석하지 않았다.
@@ -57,3 +65,13 @@ AI4I 로컬 CSV의 독립 기준 분석을 수행해 10,000행·14컬럼·결측
 새로 구현한 범위는 `data_engine/eda.py`의 단변량·관계·그룹 기술통계, `engineering/features.py`의 회전동력·온도차·회전 기본주파수, `core/evidence.py`의 Evidence/Stale 계약, `core/decision.py`와 `core/routing.py`의 규칙 초안이다. Streamlit에는 General EDA, Physical Features, Analysis Evidence, Deep Routing 최소 화면을 추가했다.
 
 현재 미검증 범위는 독립 Reference의 AI4I 실제 화면 실행, 사용자 검토 기반 추천 적합성, 실데이터 피처의 자동 속성 대응, Evidence 영속화 완전 검증, KAMP 범용성, KPI 측정이다. 이 범위가 검증되기 전 추천 품질을 성공으로 보고하지 않는다.
+
+### 2026-11-29 — AI4I 실제 데이터 투입 결론
+
+AI4I 10,000×14 CSV를 ARC `register_csv`와 `ensure_audit`로 직접 등록했다. 원본 SHA-256은 `dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e`이며 결측과 중복은 0이었다.
+
+Track A에서는 목표 라벨 9661 정상·339 고장과 보조 라벨 불일치 27건을 보존했다. 고장 행은 평균 회전속도 1496.49 rpm, 평균 토크 50.17 Nm, 평균 공구마모 143.78 min을 보였다. Track B에서는 목표·보조 라벨을 모두 일반 Feature에서 제외했다.
+
+계산된 주요 관계는 회전속도-토크 Pearson -0.875027, Spearman -0.916474 및 대기-공정 온도 Pearson 0.876107, Spearman 0.864217였다. Mechanical Power는 평균 6279.745 W, 온도차는 평균 10.001 K, 회전 기본주파수는 평균 25.646 Hz였다.
+
+D07 운전 Regime, V06 OMA, S14 필터 경로는 실제 시간축·원파형·센서 취득주파수 미확인으로 차단하거나 보류했다. 프로젝트 재복원에서 원본 CSV, Profile과 3 Evidence가 유지됨을 확인했다.

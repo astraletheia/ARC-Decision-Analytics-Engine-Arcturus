@@ -60,3 +60,63 @@ These correlations are observational and do not establish causality. Row indepen
 - Label-assisted and blind tracks must be evaluated separately.
 - No analysis result here establishes a fault mechanism.
 - KPIs for lead time and recommendation quality are not measured until independent expected paths and user time records are available.
+
+## Direct ARC Execution — 2026-11-29
+
+The supplied AI4I CSV was registered through `register_csv` and audited through `ensure_audit` with the original 522048-byte file.
+
+| Result | ARC value |
+|---|---:|
+| Source SHA-256 | `dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e` |
+| Rows / columns | 10000 / 14 |
+| Missing / duplicate rows | 0 / 0 |
+| Dataset role | Mixed |
+| Target label | 9661 normal / 339 failure |
+| Auxiliary label 1s | TWF 46, HDF 115, PWF 95, OSF 98, RNF 19 |
+| Target-vs-auxiliary OR mismatch | 27 rows |
+
+### Label-assisted Track A
+
+- The target and auxiliary label meanings were marked as user-confirmed for this track.
+- The profile retained identifier, target, and auxiliary columns outside the general Feature set.
+- Failure rows had lower mean rotational speed (1496.49 rpm versus 1540.26 rpm), higher mean torque (50.17 Nm versus 39.63 Nm), and higher mean tool wear (143.78 min versus 106.69 min).
+- These differences are descriptive and do not establish a failure mechanism or a threshold.
+
+### Blind Track B
+
+- The target and all auxiliary labels were excluded from the Feature set.
+- Blind Feature candidates remained Type, air temperature, process temperature, rotational speed, torque, and tool wear.
+- Identifiers and label columns remained excluded.
+- The blind track did not use public AI4I fault-generation rules.
+
+### Physical and routing conclusion
+
+- Rotational speed and torque were strongly negatively associated (Pearson -0.875027, Spearman -0.916474).
+- Air and process temperature were strongly positively associated (Pearson 0.876107, Spearman 0.864217).
+- Mechanical power was calculated for all 10,000 rows as `P = 2πNT/60`; mean 6279.745 W and median 6271.027 W.
+- Process-minus-air temperature difference had mean 10.001 K.
+- Shaft frequency had mean 25.646 Hz.
+- D06 descriptive statistics was CONDITIONAL because missing-data inspection was not explicitly confirmed.
+- D07 operating-regime and V06/S14 frequency routes were blocked or unknown because a real Timestamp, raw waveform, sensor sampling, segment, and acquisition bandwidth were not established.
+- D07, V06, and S14 were not converted into defect diagnoses.
+
+### Final conclusion
+
+ARC successfully completed the direct CSV input, Audit, Attribute, EDA, Physical Feature, Evidence, and Routing pipeline for AI4I.
+
+The strongest supported result is that numerical process relationships and label-associated distributions differ, especially rotational speed/torque and the normal/failure groups. Mechanical power and temperature difference are valid calculated candidates, but not validated fault evidence.
+
+Track A and Track B were separated and 27 target-vs-auxiliary OR mismatches were preserved. No label inconsistency was automatically corrected.
+
+FFT, PSD, bearing frequencies, envelope analysis, order tracking, Cp/Cpk, and actual fault-cause conclusions remain blocked or unverified because required physical evidence is absent. Recommendation precision, recall, KPI, and field generalization were not measured.
+
+## D06 / D07 Correction and Artifact Verification
+
+- Missing inspection was promoted to `missing_checked=YES` only because every audited column has a directly computed missing count. Missing 0 is a computed fact, while label trust and semantic meanings remain separately confirmed states.
+- D06 is now `RECOMMENDED` for AI4I because numeric data and completed missing inspection satisfy both required and recommended audit conditions.
+- D07 remains distinct from Timestamp-only change-point methods. The D07 temporal branch still requires `time_series=YES`; for a confirmed tabular dataset the static operating-regime/cluster route may be recommended or conditional without claiming time transitions.
+- In the actual AI4I trace D07 is `CONDITIONAL` because control and segment information is unknown. It is not blocked solely by the absence of Timestamp.
+- V06, S14, and S15 remain blocked or unknown where time series, waveform, sampling, or acquisition evidence is absent.
+- The blind track passes column-scope review: target and auxiliary labels and identifiers are outside `feature_columns`; public AI4I fault-generation rules are not used by blind routing.
+
+Actual Evidence and Decision Trace JSON: [actual_exp001_evidence.json](actual_exp001_evidence.json).

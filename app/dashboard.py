@@ -122,6 +122,10 @@ def run():
         a.metric('프로젝트',pid);b.metric('등록 Dataset',len(datasets));c.metric('현재 단계','감사 완료' if profile else 'CSV 등록 / 감사')
         st.write('분석 목적: '+state['purpose'])
         st.write('마지막 감사: '+(profile['created_at'] if profile else '없음'))
+        st.subheader('ARC-EXP-001 실행 결과')
+        exp001_result=Path(__file__).parent.parent/'docs'/'experiments'/'ARC-EXP-001'/'RESULT.md'
+        if exp001_result.is_file():
+            st.markdown(exp001_result.read_text(encoding='utf-8'))
         st.info('다음 작업: '+('관측 단위·변수 의미·라벨 신뢰성을 검토하고 Decision Engine에서 전제를 확인하세요.' if profile else 'Data Manager에서 CSV를 등록하고 Data Audit를 실행하세요.'))
         if profile:
             st.write('해결할 데이터 문제');st.json(profile['quality_issues'],expanded=False)

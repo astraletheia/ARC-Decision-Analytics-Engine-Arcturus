@@ -3,6 +3,7 @@ import streamlit as st
 from core.evidence import create_evidence
 from core.routing import build_routes
 from core.registry_loader import load_registry
+from core.audit_bridge import conditions as audit_conditions
 from data_engine.eda import group_statistics, relationship_analysis, univariate
 from data_engine.workspace import current_frame
 from engineering.features import mechanical_power, shaft_frequency, temperature_difference
@@ -115,18 +116,12 @@ def render_routing(data, purpose):
         default=["D06", "D07", "S14", "V06"],
     )
     methods = {method["id"]: method for method in registry["methods"]}
-    conditions = {
-        "goal": purpose,
-        "numeric": "YES" if profile["signal_columns"] else "NO",
-        "time_series": "YES" if profile["timestamp_column"] else "NO",
-        "raw_waveform": "UNKNOWN",
-        "sensor_fs": "UNKNOWN",
-        "labels": "YES" if profile["label_column"] else "UNKNOWN",
-        "uniform": "YES" if profile.get("sampling_consistent") else "UNKNOWN",
-        "segmented": "YES" if profile.get("segment_count") else "UNKNOWN",
-    }
+    conditions = audit_conditions(profile)
+    conditions["goal"] = purpose
+    conditions.setdefault("raw_waveform", "UNKNOWN")
+    conditions.setdefault("sensor_fs", "UNKNOWN")
     evidence_ids = [item["evidence_id"] for item in data.get("evidence_registry", [])]
-    evidence_by_method = {"D06": evidence_ids}
+    evidence_by_method = {method_id: evidence_ids for method_id in selected_ids}
     routes = build_routes(
         [methods[method_id] for method_id in selected_ids if method_id in methods],
         conditions,
@@ -141,3 +136,7 @@ def render_routing(data, purpose):
             st.write("미확인 조건:", route["missing_information"])
             st.write("제한사항:", route["limitations"])
             st.write("다음 행동:", route["next_action"])
+    st.subheader("Evidence JSON")
+    st.json(data.get("evidence_registry", []))
+    st.subheader("전체 Decision Trace")
+    st.json(routes)

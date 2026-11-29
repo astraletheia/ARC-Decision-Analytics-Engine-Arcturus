@@ -1,7 +1,7 @@
 from core.registry_loader import load_registry
 def conditions(p):
     if p.get('result_status')=='stale': raise ValueError('Stale audit cannot be reused by the decision engine')
-    c={'rows':p['row_count'],'labels':'YES' if p['label_column'] else 'UNKNOWN','label_trusted':'UNKNOWN','timestamps':'YES' if p['timestamp_column'] else 'NO','gaps':'UNKNOWN' if p['gaps_exist'] is None else 'YES' if p['gaps_exist'] else 'NO','segmented':'YES' if p['segment_count'] else 'UNKNOWN','fs':p['stored_sampling_hz'],'sensor_fs':None,'sampling_consistent':'UNKNOWN' if p['sampling_consistent'] is None else 'YES' if p['sampling_consistent'] else 'NO','n':p['median_segment_samples'],'n_max':p['max_segment_samples'],'data_present':'YES','numeric':'YES' if p['signal_columns'] else 'NO','time_series':'YES' if p['timestamp_column'] else 'UNKNOWN'}
+    c={'rows':p['row_count'],'labels':'YES' if p['label_column'] else 'UNKNOWN','label_trusted':'UNKNOWN','timestamps':'YES' if p['timestamp_column'] else 'NO','gaps':'UNKNOWN' if p['gaps_exist'] is None else 'YES' if p['gaps_exist'] else 'NO','segmented':'YES' if p['segment_count'] else 'UNKNOWN','fs':p['stored_sampling_hz'],'sensor_fs':None,'sampling_consistent':'UNKNOWN' if p['sampling_consistent'] is None else 'YES' if p['sampling_consistent'] else 'NO','n':p['median_segment_samples'],'n_max':p['max_segment_samples'],'data_present':'YES','numeric':'YES' if p['signal_columns'] else 'NO','time_series':'YES' if p['timestamp_column'] else 'NO','missing_checked':'YES' if p.get('columns') and all('missing_count' in column for column in p['columns']) else 'UNKNOWN'}
     registry={x['id']:x for x in load_registry()['conditions']}
     structure=p.get('data_structure',{})
     if structure:

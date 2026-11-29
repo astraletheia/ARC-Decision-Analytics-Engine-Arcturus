@@ -2,6 +2,16 @@
 
 새 버전 계보는 0.0.1부터 시작한다. 이전 V1/V2 내역은 [레거시 체인지로그](legacy/alt_history/root_documents/CHANGELOG.md)에 보존하며 ARC 릴리스 목록에 포함하지 않는다.
 
+## [0.1.1] — 개발 중 / Unreleased
+
+### 2026-11-29 — ARC-EXP-001 판정 보정
+
+- Audit 결측 사실을 D06의 `missing_checked` 조건으로 전달했다.
+- D07을 정적 운전영역 분석과 시간 변화점 분석으로 분리했다.
+- 회전동력 분포, 온도차, 정상·고장 기술 비교, 속도·토크 운전영역을 검증했다.
+- 실제 Evidence JSON과 전체 Decision Trace를 생성했다.
+- Blind Track의 라벨·식별자 격리와 공개 고장 규칙 비사용을 검증했다.
+
 ## [0.0.1] — 개발 중 / Unreleased
 
 ### 2026-11-29 — EXP-001 초기 파이프라인

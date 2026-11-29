@@ -10,11 +10,11 @@ from legacy.builder import build_html
 
 class ARCIdentity(unittest.TestCase):
     def test_current_identity_and_html_export(self):
-        self.assertEqual(version(), '0.0.1')
+        self.assertEqual(version(), '0.1.1')
         self.assertTrue((ROOT/'ARC.py').is_file())
         self.assertFalse((ROOT/'ALT.py').exists())
         html=build_html()
-        for marker in ['ARC', 'v0.0.1', 'ANALYSIS ROUTING CORE', 'arcHost', 'arcDashboard']:
+        for marker in ['ARC', 'v0.1.1', 'ANALYSIS ROUTING CORE', 'arcHost', 'arcDashboard']:
             self.assertIn(marker, html)
         for marker in ['__ARC_VERSION__', '/*__ARC_PAYLOAD__*/', 'ALT Engineering System', 'altDashboard']:
             self.assertNotIn(marker, html)

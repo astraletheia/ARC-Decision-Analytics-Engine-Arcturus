@@ -6,7 +6,14 @@ import pandas as pd
 from core.evidence import create_evidence, stale_evidence
 from core.decision import evaluate_method
 from core.routing import build_routes
-from data_engine.eda import group_statistics, relationship_analysis, univariate
+from data_engine.eda import (
+    blind_track_review,
+    effect_comparison,
+    group_statistics,
+    operating_area_analysis,
+    relationship_analysis,
+    univariate,
+)
 from engineering.features import mechanical_power, shaft_frequency, temperature_difference
 
 
@@ -82,6 +89,67 @@ class EXP001EDAAndFeatures(unittest.TestCase):
         )
         self.assertEqual(routes[0]["method_id"], "EDA")
         self.assertEqual(routes[0]["supporting_evidence"], ["EV-1"])
+
+    def test_effect_comparison_and_operating_area(self):
+        frame = pd.DataFrame({
+            "rpm": [1000, 1100, 1200, 1300, 1400, 1500],
+            "torque": [50, 45, 40, 35, 30, 25],
+            "state": ["normal", "normal", "normal", "failure", "failure", "failure"],
+        })
+        effect = effect_comparison(frame, "torque", "state")
+        self.assertEqual(effect["groups"]["normal"]["count"], 3)
+        self.assertEqual(effect["groups"]["failure"]["count"], 3)
+        self.assertGreater(abs(effect["cohens_d_b_minus_a"]), 1.0)
+        self.assertIsNone(effect["p_value"])
+
+        area = operating_area_analysis(frame, "rpm", "torque", bins=3)
+        self.assertEqual(area["status"], "computed")
+        self.assertEqual(area["valid_count"], 6)
+        self.assertTrue(area["occupied_bins"])
+
+    def test_blind_track_review_rejects_label_features(self):
+        frame = pd.DataFrame({"rpm": [1, 2], "Machine failure": [0, 1]})
+        profile = {
+            "columns": [
+                {"column": "rpm", "role": "Numeric Signal"},
+                {"column": "Machine failure", "role": "Target Label"},
+            ],
+            "feature_columns": ["rpm", "Machine failure"],
+            "excluded_features": ["Machine failure"],
+            "label_audit": {"distributions": [{"column": "Machine failure"}]},
+        }
+        result = blind_track_review(frame, profile)
+        self.assertEqual(result["status"], "failed")
+        self.assertIn("Machine failure", result["invalid_blind_features"])
+
+    def test_audit_bridge_missing_checked_from_direct_audit(self):
+        from core.audit_bridge import conditions
+        profile = {
+            "row_count": 10,
+            "label_column": None,
+            "timestamp_column": None,
+            "gaps_exist": None,
+            "segment_count": None,
+            "stored_sampling_hz": None,
+            "sampling_consistent": None,
+            "median_segment_samples": None,
+            "max_segment_samples": None,
+            "signal_columns": ["x"],
+            "columns": [{"missing_count": 0}, {"missing_count": 0}],
+            "audit_config": {},
+        }
+        result = conditions(profile)
+        self.assertEqual(result["missing_checked"], "YES")
+        self.assertEqual(result["time_series"], "NO")
+
+    def test_d07_allows_static_regime_but_not_unknown_timestamp(self):
+        from core.registry_loader import load_registry
+        methods = {item["id"]: item for item in load_registry()["methods"]}
+        d07 = methods["D07"]
+        static = evaluate_method(d07, {"numeric": "YES", "time_series": "NO", "controls": "UNKNOWN"})
+        unknown = evaluate_method(d07, {"numeric": "YES", "time_series": "UNKNOWN", "controls": "UNKNOWN"})
+        self.assertIn(static["decision_status"], {"RECOMMENDED", "CONDITIONAL"})
+        self.assertEqual(unknown["decision_status"], "UNKNOWN")
 
 
 if __name__ == "__main__":

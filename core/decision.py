@@ -46,6 +46,12 @@ def evaluate_method(method, conditions, evidence_ids=None, rule_version="arc-exp
     recommended = method.get("recommendedRules", [])
     blocking = method.get("blockingRules", []) or method.get("blockedRules", [])
 
+    # D07 is two scopes: static operating-regime clustering and temporal change-point
+    # analysis.  A confirmed non-time-series dataset may use the former; only the
+    # temporal branch requires time_series=YES.
+    if method["id"] == "D07" and conditions.get("time_series") == "NO":
+        required = [rule for rule in required if rule.get("id") != "time_series"]
+
     def evaluate_rules(rules):
         passed = []
         failed = []
