@@ -1,6 +1,6 @@
 # ARC 현재 상태
 
-2026-11-29 · v0.1.3-dev 개발 시작 · Engine Independence & KAMP Engineering Validation.
+2026-11-29 · v0.2.0 확정 · Engineering Intelligence.
 
 | 영역 | 현재 구현 | 남은 범위 |
 |---|---|---|
@@ -21,6 +21,12 @@
 
 AUDIT-002에서 복합 규칙 Trace, Evidence Identity, 선언형 매칭 규칙, UI Evidence 연동을 보강했다. Blind Working Dataset 전수 재실행과 추천 precision/recall은 미완료다.
 AUDIT-003에서 복합 규칙의 Aggregate/Leaf 판단을 분리하고 모든 Evidence Track의 대상 컬럼 ID 검사를 적용했다.
+
+## v0.2.0 LAW 원시 데이터 경계
+
+`practice_data/`는 본격 실증용 LAW 원시 데이터이다. 현재 릴리스에서 원본 파일을 수정·등록·전처리하거나 Git에 추적하지 않는다.
+
+실제 실증은 v0.2.1 이후 원시 데이터 파이프라인과 Approved Working Dataset을 통해 시작한다.
 
 이번 P0 기반 기능의 구현·검증과 전체 첫 릴리스의 완료를 구분한다. 결과는 [VALIDATION](VALIDATION.md)에 기록한다.
 

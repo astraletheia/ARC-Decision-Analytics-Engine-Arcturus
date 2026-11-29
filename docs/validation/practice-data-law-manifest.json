@@ -1,0 +1,20 @@
+{
+  "data_class": "LAW_RAW_PRACTICE_DATA",
+  "modification_status": "prohibited",
+  "git_tracking_status": "ignored_by_csv_extension",
+  "files": [
+    {
+      "path": "practice_data/ai4i+2020+predictive+maintenance+dataset/ai4i2020.csv",
+      "sha256": "dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e",
+      "bytes": 522048
+    },
+    {
+      "path": "practice_data/KAMP_raw data/outlier_data.csv",
+      "sha256": "9FAD8C238E63DBA3257D8BE32A32362548955C772171A95C0D2AF61B0435ED2E"
+    },
+    {
+      "path": "practice_data/KAMP_raw data/press_data_normal.csv",
+      "sha256": "F2D61CB3B3108F49A3305D2966B3A31F26942AC8AF8FFC9EB531B432B945B0A7"
+    }
+  ]
+}

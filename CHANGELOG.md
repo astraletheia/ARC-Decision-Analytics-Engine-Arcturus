@@ -2,6 +2,17 @@
 
 새 버전 계보는 0.0.1부터 시작한다. 이전 V1/V2 내역은 [레거시 체인지로그](legacy/alt_history/root_documents/CHANGELOG.md)에 보존하며 ARC 릴리스 목록에 포함하지 않는다.
 
+## [0.2.0] — Stable Intelligence Core Foundation
+
+### 2026-11-29 — 전체 시스템 버전 확정
+
+- 0.2.0은 ARC의 Intelligence Core Foundation 릴리스로 명명한다.
+- 전체 Knowledge Registry 기반 Method Discovery를 확정한다.
+- Evidence Matching, Aggregate Decision, Dynamic Routing과 독립 수치 검증을 통합한다.
+- Engine First, Validation Driven을 공식 개발 전략으로 유지한다.
+- 신규 GUI 고도화는 HOLD로 전환한다.
+- `practice_data/`는 본격 실증용 LAW 원시 데이터로만 보존하며 수정하거나 Git 추적하지 않는다.
+
 ## [0.1.3-dev] — Development
 
 ### 다음 개발 단계

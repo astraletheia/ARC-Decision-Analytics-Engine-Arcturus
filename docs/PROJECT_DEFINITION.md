@@ -3,7 +3,7 @@
 - Full Name: **Analysis Routing Core — 분석 경로 결정 엔진**
 - Classification: Engineering Analysis Accelerator
 - Current Phase: **Data Inspection & Attribute Management**
-- Version: **0.0.1, 개발 중 / Unreleased**
+- Version: **0.2.0, Intelligence Core Foundation / Stable Development Release**
 - 기준일: 2026-11-29
 
 ## 목적
