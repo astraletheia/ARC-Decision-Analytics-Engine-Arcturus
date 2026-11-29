@@ -1,3 +1,6 @@
+import base64
+from pathlib import Path
+
 import streamlit as st
 import hashlib
 import json
@@ -36,9 +39,44 @@ def apply_roles(data, edited):
 def compute(raw,metadata,roles,config,project_id,dataset_id,code_version):
     return compute_profile(raw,metadata,roles,config,project_id,dataset_id)
 
+def apply_brand_theme():
+    logo_path=Path(__file__).parent.parent/'brand'/'ARC_Brand.svg'
+    logo=base64.b64encode(logo_path.read_bytes()).decode('ascii')
+    st.markdown(f"""
+<style>
+.stApp {{
+  background-color: #101216;
+  background-image: linear-gradient(rgba(16,18,22,.80),rgba(16,18,22,.80)), url("data:image/svg+xml;base64,{logo}");
+  background-repeat: no-repeat;
+  background-position: calc(50% + 9.5vw) calc(50% + 157px);
+  background-size: cover;
+  background-attachment: fixed;
+}}
+[data-testid="stAppViewContainer"] {{ background: transparent; }}
+[data-testid="stHeader"] {{ background: rgba(16,18,22,.88); }}
+[data-testid="stAlertContainer"] {{
+  background-color: rgba(213,183,126,.14) !important;
+  border: 1px solid rgba(213,183,126,.48) !important;
+}}
+[data-testid^="stAlertContent"] {{ color: #E6D6B6 !important; }}
+[data-testid="stBaseButton-primary"] {{
+  background-color: #D5B77E;
+  border-color: #D5B77E;
+  color: #171717;
+}}
+[data-testid="stBaseButton-primary"]:hover {{
+  background-color: #E4C998;
+  border-color: #E4C998;
+}}
+:focus-visible {{ outline-color: #D5B77E; }}
+</style>
+""",unsafe_allow_html=True)
+
 def run():
     st.set_page_config(page_title='ARC — Analysis Routing Core',layout='wide')
+    apply_brand_theme()
     st.title('ARC — Analysis Routing Core')
+    st.subheader('공대생의 데이터분석 의사결정을 도와주는 아크투러스 분석 엔진')
     st.caption('v'+version()+' · 아크투러스 · 분석 경로 결정 엔진 · 개발 중 (정식 릴리스 전)')
     st.session_state.setdefault('projects',{})
     if 'next_page' in st.session_state:

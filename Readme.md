@@ -58,3 +58,10 @@ Conda 초기화가 적용되지 않은 터미널에서는 기존 환경의 Pytho
 | [변경 기록](CHANGELOG.md) | v0.1.0 Unreleased |
 
 현재 코드 경계는 ARC.py, app/, core/, data_engine/, engineering/, machine_learning/, knowledge/, tests/, docs/다. 과거 ALT 계보는 legacy/alt_history/, 이번 단계 전 ARC 사본과 요청 원문은 legacy/arc_history/before_inspection/에 보존했다. 원본 제조데이터·지식 Registry·Git 이력·버전 0.1.0은 유지한다.
+
+## 브랜드 색상
+
+- 샴페인 골드 기본 포인트: `#D5B77E`
+- 강조/hover: `#E4C998`
+- 어두운 배경: `#101216`
+- 안내 및 상태 박스는 샴페인 골드 계열로 통일한다.
