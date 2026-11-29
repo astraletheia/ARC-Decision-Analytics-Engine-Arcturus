@@ -47,3 +47,13 @@ P1의 물리 허용범위/MAD/포화·복제 컬럼·다중 CSV 비교/병합은
 ### 후속 준비
 
 analysis_contract는 데이터/속성 버전·행/컬럼 ID·Feature 집합·검사·관측 구조·Attribute Profile·Evidence/Decision 필드 계약을 제공한다. 현재 Audit와 검토된 공통 센서 사실은 기존 조건 브리지에 전달한다. Knowledge Registry의 내용을 바꾸지 않았다. 완전한 Evidence Registry 및 Decision History UI·추천 엔진 확장은 이 계약을 기준으로 이어간다. 버전은 0.1.0을 유지하며 릴리스·원격 Push·Git 이력 삭제를 하지 않았다.
+
+## 2026-11-29 — ARC-EXP-001 TASK 001~초기 구현
+
+기존 저장소 감사 결과는 Data Inspection/Attribute/Preparation과 119개 기본 회귀를 재사용 가능한 기반으로 확인했다. Streamlit 환경의 전체 회귀는 EXP-001 모듈 추가 후 127개 모두 통과했다.
+
+AI4I 로컬 CSV의 독립 기준 분석을 수행해 10,000행·14컬럼·결측 0·중복 0을 확인했다. 목표 라벨 339건과 보조 라벨 분포를 별도 기록했으며, 기존 감사 결과나 공개 고장 규칙을 정답으로 사용하지 않았다.
+
+새로 구현한 범위는 `data_engine/eda.py`의 단변량·관계·그룹 기술통계, `engineering/features.py`의 회전동력·온도차·회전 기본주파수, `core/evidence.py`의 Evidence/Stale 계약, `core/decision.py`와 `core/routing.py`의 규칙 초안이다. Streamlit에는 General EDA, Physical Features, Analysis Evidence, Deep Routing 최소 화면을 추가했다.
+
+현재 미검증 범위는 독립 Reference의 AI4I 실제 화면 실행, 사용자 검토 기반 추천 적합성, 실데이터 피처의 자동 속성 대응, Evidence 영속화 완전 검증, KAMP 범용성, KPI 측정이다. 이 범위가 검증되기 전 추천 품질을 성공으로 보고하지 않는다.

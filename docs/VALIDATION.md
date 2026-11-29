@@ -71,3 +71,18 @@ python -m tests.validate_inspection
 상세 근거: [실데이터 결과](validation/inspection-real-data.json), [실제 런타임 결과](validation/inspection-runtime.json), [Schema](attribute_profile.schema.json). 테스트 원본과 Registry 보존 해시도 회귀 테스트에 포함된다. AppTest의 bare-mode ScriptRunContext 안내는 기존 테스트 환경 경고다.
 
 브라우저 픽셀/렌더링 검사는 미실행이며 실제 외부 AI 호출 0회다. 외부 AI의 의미 정확도·고급 공학 분석·현장 고장 원인·추천 품질·KPI·GB급 성능과 전체 첫 릴리스 완료는 검증하지 않았다. 시간 절감 효과를 주장하지 않는다.
+
+## 2026-11-29 — ARC-EXP-001 초기 검증
+
+| 검사 | 결과 | 근거 |
+|---|---|---|
+| 전체 Python + Streamlit | PASS, 127개 | Streamlit 1.67.0 환경의 `test_*.py` 전체 회귀 |
+| EDA 합성 데이터 | PASS | Mean/Median/Std/IQR/Pearson/Spearman/Group 통계 |
+| 파생변수 합성 데이터 | PASS | 회전동력·온도차·회전 기본주파수 및 단위 음수 테스트 |
+| Decision/Route | PASS | UNKNOWN을 충족으로 승격하지 않고 BLOCKED/UNKNOWN/RECOMMENDED를 분리 |
+| Evidence | PASS | Dataset/Attribute/Column/Parameter 변경 시 stale 판별 |
+| Spearman 의존성 | PASS | 선택 라이브러리 없이 순위 기반 Pearson으로 계산 |
+
+AI4I 독립 기준 분석은 10,000행·14컬럼·결측 0·중복 0, SHA-256 `dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e`를 확인했다. 숫자 관계와 라벨 분포는 [REFERENCE_ANALYSIS](experiments/ARC-EXP-001/REFERENCE_ANALYSIS.md)에 기록했다.
+
+미검증: AI4I Track A/B 사용자 화면 실행, 속성 기반 자동 파생변수 대응, Evidence 프로젝트 영속화 실사용 검증, 라벨 누수 평가, 추천 Precision/Recall/KPI, 현장 데이터와 고장 원인 검증.

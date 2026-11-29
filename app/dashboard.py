@@ -99,7 +99,7 @@ def run():
     st.session_state.setdefault('menu','Overview')
     page=st.segmented_control(
         'Workspace',
-        ['Overview','Data Manager','Data Inspection','AI Index','Data Audit','Decision Engine','Knowledge','Reports'],
+        ['Overview','Data Manager','Data Inspection','AI Index','Data Audit','General EDA','Physical Features','Analysis Evidence','Deep Routing','Decision Engine','Knowledge','Reports'],
         key='menu',required=True,width='stretch',wrap=False,
     ) or 'Overview'
     datasets=state['datasets']
@@ -197,6 +197,24 @@ def run():
     elif page=='Data Audit':
         from app.audit_view import render
         render(data,pid,did,state['purpose'],render_profile)
+    elif page=='General EDA':
+        from app.exp001 import render_general_eda
+        render_general_eda(data,pid,did)
+    elif page=='Physical Features':
+        from app.exp001 import render_physical_features
+        render_physical_features(data)
+    elif page=='Analysis Evidence':
+        st.header('Analysis Evidence')
+        if not data:
+            st.info('Dataset을 먼저 등록하세요.')
+        else:
+            evidence=data.get('evidence_registry',[])
+            st.metric('Evidence',len(evidence))
+            if evidence: st.json(evidence)
+            else: st.info('아직 생성된 Evidence가 없습니다.')
+    elif page=='Deep Routing':
+        from app.exp001 import render_routing
+        render_routing(data,state['purpose'])
     elif page=='Decision Engine':
         if data and data.get('audit_state',{}).get('status') in {'failed','saved_result','source_required'}:
             st.info('최신 입력에 대한 감사가 준비되지 않았습니다. Data Audit에서 설정 또는 원본 연결을 확인하세요.');return

@@ -1,0 +1,65 @@
+import hashlib
+import json
+import uuid
+from datetime import datetime, timezone
+
+
+def create_evidence(method_id, method_version, dataset_id, dataset_version,
+                    attribute_profile_version, source_sha256, input_column_ids,
+                    analysis_unit, parameters, sample_count, computed_result,
+                    execution_status="computed", verification_status="unverified",
+                    applicable_scope=None, limitations=None):
+    identity = {
+        "method_id": method_id,
+        "method_version": method_version,
+        "dataset_id": dataset_id,
+        "dataset_version": dataset_version,
+        "attribute_profile_version": attribute_profile_version,
+        "source_sha256": source_sha256,
+        "input_column_ids": sorted(input_column_ids),
+        "analysis_unit": analysis_unit,
+        "parameters": parameters,
+    }
+    digest = hashlib.sha256(json.dumps(identity, sort_keys=True, ensure_ascii=False).encode("utf-8")).hexdigest()
+    return {
+        "evidence_id": "EV-" + digest[:16],
+        "method_id": method_id,
+        "method_version": method_version,
+        "dataset_id": dataset_id,
+        "dataset_version": dataset_version,
+        "attribute_profile_version": attribute_profile_version,
+        "source_sha256": source_sha256,
+        "input_column_ids": sorted(input_column_ids),
+        "analysis_unit": analysis_unit,
+        "parameters": parameters,
+        "sample_count": sample_count,
+        "computed_result": computed_result,
+        "execution_status": execution_status,
+        "verification_status": verification_status,
+        "applicable_scope": applicable_scope or "unknown",
+        "limitations": limitations or [],
+        "created_at": datetime.now(timezone.utc).isoformat(),
+        "uuid": str(uuid.uuid4()),
+    }
+
+
+def stale_evidence(evidence, dataset_version=None, attribute_profile_version=None,
+                  column_ids=None, parameters=None, method_version=None):
+    stale_reasons = []
+    if dataset_version is not None and evidence["dataset_version"] != dataset_version:
+        stale_reasons.append("dataset_version")
+    if attribute_profile_version is not None and evidence["attribute_profile_version"] != attribute_profile_version:
+        stale_reasons.append("attribute_profile_version")
+    if column_ids is not None and set(evidence["input_column_ids"]) != set(column_ids):
+        stale_reasons.append("input_column_ids")
+    if parameters is not None and evidence["parameters"] != parameters:
+        stale_reasons.append("parameters")
+    if method_version is not None and evidence["method_version"] != method_version:
+        stale_reasons.append("method_version")
+    if stale_reasons:
+        stale = dict(evidence)
+        stale["execution_status"] = "stale"
+        stale["stale_reasons"] = stale_reasons
+        stale["verification_status"] = "unverified"
+        return stale
+    return dict(evidence)

@@ -15,6 +15,10 @@ ARC.py → app/dashboard.py → 기존 메뉴와 Data Inspection 하위 작업 �
 | app/inspection_workspace.py | Quality / Explorer / Mapping / Profile / Preparation / History UI |
 | knowledge/, legacy/*.js | 기존 지식·판단 규칙 (Registry 내용 보존) |
 | engineering/, machine_learning/ | 후속 분석 경계, 미구현 알고리즘을 완성으로 표시하지 않음 |
+| data_engine/eda.py | General EDA의 단변량·관계·그룹 기술통계 |
+| engineering/features.py | 회전동력·온도차·회전 기본주파수 파생변수 |
+| core/evidence.py | Evidence ID·버전·출처·계산 상태·Stale 계약 |
+| core/decision.py, core/routing.py | Registry 규칙과 Evidence를 결합한 결정·경로 초안 |
 
 ## 데이터 계층과 식별
 
