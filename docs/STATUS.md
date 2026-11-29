@@ -1,6 +1,6 @@
 # ARC 현재 상태
 
-2026-11-29 · v0.1.2 확정 완료 · Intelligence Core Foundation.
+2026-11-29 · v0.1.3-dev 개발 시작 · Engine Independence & KAMP Engineering Validation.
 
 | 영역 | 현재 구현 | 남은 범위 |
 |---|---|---|

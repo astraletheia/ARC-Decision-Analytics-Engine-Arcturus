@@ -2,6 +2,16 @@
 
 새 버전 계보는 0.0.1부터 시작한다. 이전 V1/V2 내역은 [레거시 체인지로그](legacy/alt_history/root_documents/CHANGELOG.md)에 보존하며 ARC 릴리스 목록에 포함하지 않는다.
 
+## [0.1.3-dev] — Development
+
+### 다음 개발 단계
+
+- 독립 엔진 및 CLI 실행 체계
+- KAMP 저속 시계열 실증
+- Evidence 무결성 경계조건 검증
+- 공학 지식 기반 전문가 추론
+- 추천 정확도·재현율 및 LLM 대비 성능 측정
+
 ## [0.1.2] — Stable Development Release
 
 ### 2026-11-29 — Intelligence Core Foundation 확정

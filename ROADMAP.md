@@ -4,7 +4,7 @@ ARC(아크투러스)는 **Analysis Routing Core — 분석 경로 결정 엔진*
 
 * Project: ARCTURUS
 * Code Name: ARC
-* Current Version: v0.1.2
+* Current Version: v0.1.3-dev
 * Next Version: v0.1.3
 * Target Series: v0.2.x
 * Development Theme: Engine Independence & KAMP Engineering Validation
