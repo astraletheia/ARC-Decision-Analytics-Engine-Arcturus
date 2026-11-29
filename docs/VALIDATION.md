@@ -16,6 +16,19 @@ python -m tests.validate_automatic_audit
 
 기초 회귀가 통과하더라도 승인 전처리·전체 EDA 근거 통합·추천 KPI·물리적 타당성·고장 원인 정확도·실제 AI 호출·대용량 처리·전체 v0.0.1 릴리스 완료를 뜻하지 않는다.
 
+## 2026-11-29 — v0.1.2 Release Finalization
+
+| 검사 | 결과 | 근거 |
+|---|---|---|
+| Python 전체 회귀 | PASS, 151개 | `python -m unittest discover -s tests -p "test_*.py"` |
+| JavaScript 엔진 | PASS | `node tests/engine.cjs` |
+| AI4I 독립 수치 | PASS, 10개 지표 | 허용 오차 절대/ 상대 1e-6 |
+| 복합 규칙 | PASS | Aggregate TRUE/FALSE/UNKNOWN과 Leaf Trace 분리 |
+| Evidence Identity | PASS | 모든 Track의 Dataset/SHA/버전/Target Column ID 검증 |
+| Blind 실증 범위 | 한계 명시 | 전체 Approved Working Dataset 재실행은 v0.1.3 이관 |
+
+v0.1.2는 과거 개발 스냅샷이 아니라 최종 검증된 Intelligence Core 개발 릴리스로 기록된다. 추천 precision/recall, LLM 대비 KPI, 현장 일반화는 미측정이다.
+
 ## 2026-11-29 — v0.1.2-dev Intelligence Core Foundation
 
 | 검사 | 결과 | 근거 |

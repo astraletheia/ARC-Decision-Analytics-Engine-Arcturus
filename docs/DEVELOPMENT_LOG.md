@@ -1,5 +1,19 @@
 # ARC Development Log
 
+## 2026-11-29 — v0.1.2 Release Finalization
+
+버전을 0.1.2로 확정하고 Engine First, Validation Driven 개발 전략을 문서에 반영했다. AUDIT-001~003의 수정 전 산출물과 수정 후 산출물은 별도 보존한다.
+
+최종 검증은 Python 151개와 JavaScript 엔진 자체 점검, AI4I 독립 수치 10개 지표를 대상으로 수행한다. 전체 Approved Working Dataset Blind 재실행 등 미완료 항목은 v0.1.3로 이관한다.
+
+## 2026-11-29 — v0.1.2 Release Finalization
+
+`release/0.1.2`의 AUDIT-001~003 수정사항을 최종 검증하고 버전을 0.1.2로 확정했다. Aggregate 및 Leaf 규칙 상태를 분리해 복합 규칙의 최종 Decision Status를 정확히 계산하며, 모든 Evidence Track의 식별자와 대상 컬럼을 검증한다.
+
+Engine First, Validation Driven을 공식 개발 전략으로 반영했다. Streamlit은 보조 검토 인터페이스로 유지하고 신규 GUI 고도화는 HOLD한다.
+
+검증 통과 결과는 Python 151개, JavaScript 엔진 자체 점검, AI4I 독립 수치 10개 지표이다. 전체 Working Dataset Blind 재실행, KAMP 저속 시계열 실증, 독립 CLI 체계, 추천 정확도, LLM 비교는 v0.1.3 이후로 이관한다.
+
 ## 2026-11-29 — v0.1.2-dev Intelligence Core Foundation
 
 `release/0.1.2`에서 기존 180개 Knowledge Registry를 기준으로 Method Discovery와 Evidence Matching을 구현했다. 새로운 결과는 별도 엔진 복제 없이 `core/intelligence_core.py`가 Decision/Evidence 계약을 재사용한다.
