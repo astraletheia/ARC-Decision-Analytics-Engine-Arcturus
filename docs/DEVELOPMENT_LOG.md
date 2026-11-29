@@ -1,5 +1,11 @@
 # ARC Development Log
 
+## 2026-11-29 — v0.2.0 Engineering Intelligence 확정
+
+전체 시스템 버전을 0.2.0으로 확정하고 로드맵의 v0.2.x 목표를 코드명과 개발 순서로 정리했다.
+
+`practice_data/`는 본격 실증용 LAW 원시 데이터로 지정했다. AI4I 및 KAMP 원시 CSV는 이번 릴리스에서 수정하거나 Git 추적하지 않았다. 다음 실증은 LAW 데이터의 원시 파이프라인에서 시작한다.
+
 ## 2026-11-29 — v0.1.2 Release Finalization
 
 버전을 0.1.2로 확정하고 Engine First, Validation Driven 개발 전략을 문서에 반영했다. AUDIT-001~003의 수정 전 산출물과 수정 후 산출물은 별도 보존한다.

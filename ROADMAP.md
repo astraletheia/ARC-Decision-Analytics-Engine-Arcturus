@@ -1,13 +1,14 @@
-# ARC v0.1.2 Roadmap
+# ARC v0.2.0 Roadmap
 
 ARC(아크투러스)는 **Analysis Routing Core — 분석 경로 결정 엔진**이다. 데이터 특성에 따라 적절한 분석 경로를 결정한다. 현재 단계는 Data Inspection & Attribute Management이며, 기반 검증 이후 General EDA & Analysis Routing으로 진행한다. 상세 범위는 [정의서](docs/PROJECT_DEFINITION.md), 실제 구현 여부는 [STATUS](docs/STATUS.md)를 따른다.
 
 * Project: ARCTURUS
 * Code Name: ARC
-* Current Version: v0.1.2
-* Next Version: v0.1.3
+* Project: ARCTURUS
+* Code Name: ARC
+* Current Version: v0.2.0
 * Target Series: v0.2.x
-* Development Theme: Engine Independence & KAMP Engineering Validation
+* Development Theme: Engineering Intelligence
 * Classification: Engineering R&D Accelerator
 
 # 아크투러스 로드맵 관리
@@ -20,6 +21,23 @@ ARC(아크투러스)는 **Analysis Routing Core — 분석 경로 결정 엔진*
 | v0.3.x           | Advanced Analysis & ML             | 심화분석과 모델링까지 연결할 수 있는가?                 |
 | v0.4.x           | Competition Validation             | 실제 경쟁 환경에서 우위를 확보할 수 있는가?             |
 | v1.0.0           | Stable Product                     | 외부 사용자에게 안정적으로 제공할 수 있는가?            |
+
+
+
+# v0.2.x 개발 목표 재설정
+
+| 버전             | 코드명                       | 개발 목표                     |
+| ---------------- | ---------------------------- | ----------------------------- |
+| **v0.2.0** | Intelligence Core Foundation | 방법 탐색·Evidence·판단·라우팅 기반 확정 |
+| v0.2.1           | Engine Independence          | Streamlit 독립 실행 체계      |
+| v0.2.2           | KAMP Engineering Validation  | practice_data LAW 파이프라인 실증 |
+| v0.2.3           | Engineering Knowledge Engine | 공학 지식 기반 추론           |
+| v0.2.4           | Vibration Expert System      | 기계진동 전문가 시스템        |
+| v0.2.5           | DSP Expert System            | 디지털 신호처리 전문가 시스템 |
+| v0.2.6           | SQC Expert System            | 통계적 품질관리 전문가 시스템 |
+| v0.2.7           | Integrated Validation        | 전문가 시스템 통합 실증       |
+| v0.2.8           | Generalization Benchmark     | 처음 보는 제조데이터 평가     |
+| v0.2.9           | Performance Optimization     | 성능 개선 및 0.3 준비         |
 
 # Development Strategy
 
@@ -38,8 +56,6 @@ ARC(아크투러스)는 **Analysis Routing Core — 분석 경로 결정 엔진*
 ARC는 일회성 분석 프로젝트가 아닌 지속적인 공학 기술 자산으로 개발한다.
 
 경진대회는 초기 기술 검증 환경이며, 장기적으로는 축적된 전문가 지식과 제조데이터 대응 능력을 독립적인 분석 소프트웨어 및 기업 대상 기술 서비스로 제공하는 것을 목표로 한다.
-
-
 
 # ARC — Engine First Development Policy
 
@@ -129,18 +145,13 @@ Streamlit은 기존 기능 검토 및 보조적인 실증 인터페이스로 유
 
 UI는 ARC의 핵심 기술 자산이 아니라 핵심 기술에 접근하기 위한 인터페이스로 취급한다.
 
-# Next Development — v0.1.3
+# LAW 원시 데이터 파이프라인
 
-## 개발 목표
+`practice_data/`는 본격 실증을 시작하는 법적 제조 데이터 원시 입력이다. 현재 단계에서는 데이터 전처리, 라벨 해석, 파일 수정 또는 Git 추적을 수행하지 않는다.
 
-Engine Independence & KAMP Engineering Validation
+실증은 다음 원시 데이터 관점에서 시작한다.
 
-## 이관 항목
-
-- 전체 Approved Working Dataset 기반 Blind 검증
-- 독립 엔진 및 CLI 실행 체계
-- KAMP 저속 시계열 실증
-- Evidence 무결성 경계조건 추가 검증
-- 공학 지식 기반 전문가 추론
-- 추천 정확도 및 재현율 측정
-- LLM 대비 성능 비교
+- AI4I는 과거 검증 및 회귀 기준으로 보존한다.
+- `practice_data/ai4i+2020+predictive+maintenance+dataset/`은 LAW 데이터 계층의 AI4I 입력이다.
+- `practice_data/KAMP_raw data/`은 LAW 저속 시계열 원시 입력이다.
+- 원본 CSV는 Read-only로 취급하며 Working 사본과 Approved Preparation만 수정한다.

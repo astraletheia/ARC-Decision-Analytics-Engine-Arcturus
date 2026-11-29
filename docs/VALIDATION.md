@@ -16,6 +16,14 @@ python -m tests.validate_automatic_audit
 
 기초 회귀가 통과하더라도 승인 전처리·전체 EDA 근거 통합·추천 KPI·물리적 타당성·고장 원인 정확도·실제 AI 호출·대용량 처리·전체 v0.0.1 릴리스 완료를 뜻하지 않는다.
 
+## 2026-11-29 — v0.2.0 Release Finalization
+
+전체 시스템은 v0.2.0 Stable Intelligence Core Foundation으로 확정한다.
+
+`practice_data/`의 AI4I와 KAMP 원시 CSV는 본격 실증용 LAW 데이터로 분리하며 이번 릴리스에서 수정하거나 Git 추적하지 않는다.
+
+검증 대상은 기존 151개 Python 회귀, JavaScript 엔진 자체 점검, AI4I 독립 수치 10개 지표이다. 전체 LAW Working Dataset 실증과 추천 품질 측정은 후속 버전으로 이관한다.
+
 ## 2026-11-29 — v0.1.2 Release Finalization
 
 | 검사 | 결과 | 근거 |
