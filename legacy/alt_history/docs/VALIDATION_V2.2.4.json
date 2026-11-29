@@ -1,0 +1,67 @@
+{
+  "app_version": "2.2.4",
+  "actual_csv_cases": [
+    {
+      "file": "ai4i2020.csv",
+      "source_sha256": "dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e",
+      "rows": 10000,
+      "segments": null,
+      "stored_fs": null,
+      "initial_run_count": 1,
+      "reused_without_recalculation": true,
+      "final_mode": "semantic_update",
+      "initial_full_audit_seconds": 0.3287241000216454,
+      "status": "PASS"
+    },
+    {
+      "file": "press_data_normal.csv",
+      "source_sha256": "29bfb038118c71c2c5b21c8c837cfe3011b8316f42bcbf7ec48dc215f16c9d7d",
+      "rows": 20000,
+      "segments": 600,
+      "stored_fs": 10.000000000009095,
+      "initial_run_count": 1,
+      "reused_without_recalculation": true,
+      "final_mode": "full",
+      "initial_full_audit_seconds": 0.5211909997742623,
+      "status": "PASS"
+    },
+    {
+      "file": "outlier_data.csv",
+      "source_sha256": "f53a1410d6053f01a9764bb4ff96acb8c7b68b79cacd5252fc47184f2dfd5ad1",
+      "rows": 600,
+      "segments": 21,
+      "stored_fs": 10.000000000000036,
+      "initial_run_count": 1,
+      "reused_without_recalculation": true,
+      "final_mode": "full",
+      "initial_full_audit_seconds": 0.0933952999766916,
+      "status": "PASS"
+    },
+    {
+      "file": "preprocessed_data.csv",
+      "source_sha256": "999b2003c94deb1ce4ca182b54cac4d73a53371c90a1afedbafb169c0b19c88f",
+      "rows": 20599,
+      "segments": 620,
+      "stored_fs": 10.000000000009095,
+      "initial_run_count": 1,
+      "reused_without_recalculation": true,
+      "final_mode": "full",
+      "initial_full_audit_seconds": 1.3046164999250323,
+      "status": "PASS"
+    },
+    {
+      "file": "10_04_manifest_all.csv",
+      "source_sha256": "d08cc8510003ca705a7459b36d40f91f045b04515d035572a1ed1c631347111c",
+      "rows": 20599,
+      "segments": null,
+      "stored_fs": null,
+      "initial_run_count": 1,
+      "reused_without_recalculation": true,
+      "final_mode": "full",
+      "initial_full_audit_seconds": 0.8841313000302762,
+      "status": "PASS"
+    }
+  ],
+  "raw_files_unchanged": true,
+  "external_ai_calls": 0
+}

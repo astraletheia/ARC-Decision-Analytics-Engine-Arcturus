@@ -1,0 +1,5 @@
+# Keep portable source line endings and preserve hashed historical evidence exactly.
+* text=auto eol=lf
+legacy/alt_history/** -text
+legacy/arc_history/** -text
+knowledge/** -text

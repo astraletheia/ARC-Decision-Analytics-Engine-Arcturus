@@ -1,0 +1,23 @@
+{
+  "source_sha256": "d20388760e508c0c2c990e31c3aae153c0f571299759cd0a7b237a894bb95e9c",
+  "registry_counts": {
+    "config": 9,
+    "groups": 19,
+    "conditions": 259,
+    "domains": 9,
+    "gates": 13,
+    "methods": 180,
+    "presets": 5,
+    "references": 34,
+    "interpretationLevels": 6,
+    "engineeringRoutes": 6,
+    "topicMap": 5,
+    "guideRegistry": 5,
+    "recordRegistry": 11,
+    "v2Policies": 8,
+    "resultRegistry": 180,
+    "featureCandidates": 5,
+    "kampV2Routes": 10
+  },
+  "source_bytes": 2516638
+}

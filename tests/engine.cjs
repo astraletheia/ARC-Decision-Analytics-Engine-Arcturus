@@ -1,0 +1,26 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert');
+const KB=JSON.parse(fs.readFileSync('knowledge/registry.json','utf8'));
+const overrides=JSON.parse(fs.readFileSync('knowledge/rule_overrides.json','utf8'));
+KB.methods.forEach(m=>{if(overrides[m.id])m.applicability=overrides[m.id]});
+const context={KB,console};vm.createContext(context);
+vm.runInContext(fs.readFileSync('legacy/engine.js','utf8')+';globalThis.E=createEDSS(KB);',context);
+const E=context.E,tests=E.selfTest();
+assert(tests.every(t=>t.pass),JSON.stringify(tests));
+let s=E.preset('kamp');const id=E.scope.create(s,'dataset','fresh');
+assert.strictEqual(s.scopes.datasets[id].values.rows,null);
+assert.strictEqual(s.scopes.datasets[id].values.full_cycle,'UNKNOWN');
+for(const id of Object.keys(overrides)){assert(overrides[id].values.includes('detect'));}
+assert(E.importJSON(E.exportJSON(s)).schemaVersion===2);
+s=E.preset('kamp');s.values.goal='detect';
+for(const id of ['Q02','Q06','Q07_T2','Q07_SPE','Q08_RESID'])assert.notStrictEqual(E.evaluate(s).results.get(id).status,'na');
+assert.strictEqual(E.evaluate(s).results.get('Q09').status,'na');
+const ctx=E.scope.resolve(s),rid=ctx.contextKey+'|S03';
+s.analysisResults[rid]={id:rid,methodId:'S03',kind:'acf',context:ctx.context,contextKey:ctx.contextKey,version:1,sourceId:'test',inputSignature:E.results.dataSignature(s,'S03'),data:{answers:{usability:'usable',repeat:'YES'}},applicabilityAtRecord:'unknown',verificationStatus:'unverified'};
+assert.notStrictEqual(E.results.facts(s).patch.periodic,'YES');
+s.analysisResults[rid].verificationStatus='verified';
+assert.notStrictEqual(E.results.facts(s).patch.periodic,'YES');
+s.analysisResults[rid].applicabilityAtRecord='ready';
+assert.strictEqual(E.results.facts(s).patch.periodic,'YES');
+s.scopes.datasets.data0.version='changed';
+assert.notStrictEqual(E.results.facts(s).patch.periodic,'YES');
+console.log(JSON.stringify({selfTests:tests,scopeSPCEvidenceAssertions:'PASS'}));

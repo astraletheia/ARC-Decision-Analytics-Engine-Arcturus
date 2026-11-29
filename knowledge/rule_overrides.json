@@ -1,0 +1,74 @@
+{
+  "Q02": {
+    "op": "goal",
+    "values": [
+      "quality",
+      "improve",
+      "detect",
+      "diagnose"
+    ]
+  },
+  "Q06": {
+    "op": "goal",
+    "values": [
+      "quality",
+      "improve",
+      "detect",
+      "diagnose"
+    ]
+  },
+  "Q07": {
+    "op": "goal",
+    "values": [
+      "quality",
+      "improve",
+      "detect",
+      "diagnose"
+    ]
+  },
+  "Q06_EWMA": {
+    "op": "goal",
+    "values": [
+      "quality",
+      "improve",
+      "detect",
+      "diagnose"
+    ]
+  },
+  "Q06_CUSUM": {
+    "op": "goal",
+    "values": [
+      "quality",
+      "improve",
+      "detect",
+      "diagnose"
+    ]
+  },
+  "Q07_T2": {
+    "op": "goal",
+    "values": [
+      "quality",
+      "improve",
+      "detect",
+      "diagnose"
+    ]
+  },
+  "Q07_SPE": {
+    "op": "goal",
+    "values": [
+      "quality",
+      "improve",
+      "detect",
+      "diagnose"
+    ]
+  },
+  "Q08_RESID": {
+    "op": "goal",
+    "values": [
+      "quality",
+      "improve",
+      "detect",
+      "diagnose"
+    ]
+  }
+}

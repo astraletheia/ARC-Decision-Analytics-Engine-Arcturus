@@ -1,0 +1,21 @@
+{
+  "archived_source_files": 31,
+  "moves": {
+    "refactor.py": {
+      "target": "archive/migrations/v2.1.0/refactor.py",
+      "sha256": "e9e424b2e6671812d86596ec08df453cfc09246289776bfadadf2628b93de760"
+    },
+    "upgrade_v21.py": {
+      "target": "archive/migrations/v2.1.0/upgrade_v21.py",
+      "sha256": "ebfaa5f728587fa840eb550d23fa5acb84e5fd13a492e8e92a6ee3af48a35ca8"
+    },
+    "Readme.editor-recovery-20261129-01.md": {
+      "target": "archive/editor_recovery/Readme.editor-recovery-20261129-01.md",
+      "sha256": "9573beabeb0eaa2385e05881d88024f3484b2de8913c7ea7875d774df62f22e9"
+    },
+    "Readme.disk-recovery-20261129-01.md": {
+      "target": "archive/editor_recovery/Readme.disk-recovery-20261129-01.md",
+      "sha256": "3b83127081345480b3659e7d1c3bd8bc000e2cea8de087de165ea825d7031913"
+    }
+  }
+}

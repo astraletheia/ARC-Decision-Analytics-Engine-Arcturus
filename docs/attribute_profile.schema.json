@@ -1,0 +1,243 @@
+{
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "identity": {
+      "type": "object",
+      "properties": {
+        "dataset_id": {
+          "type": "string"
+        },
+        "source_file": {
+          "type": "string"
+        },
+        "source_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "data_version": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "dataset_id",
+        "source_file",
+        "source_sha256",
+        "data_version"
+      ],
+      "additionalProperties": false
+    },
+    "dataset_attributes": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "attribute_id": {
+            "type": "string"
+          },
+          "claims": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "value": {
+                  "type": [
+                    "string",
+                    "number",
+                    "integer",
+                    "boolean",
+                    "null",
+                    "array",
+                    "object"
+                  ]
+                },
+                "verification_status": {
+                  "enum": [
+                    "UNKNOWN",
+                    "AUTO_CANDIDATE",
+                    "AI_CANDIDATE",
+                    "USER_CONFIRMED",
+                    "DOCUMENT_VERIFIED",
+                    "COMPUTED",
+                    "NOT_APPLICABLE",
+                    "CONFLICT"
+                  ]
+                },
+                "information_source": {
+                  "type": "string"
+                },
+                "evidence": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string"
+                },
+                "updated_at": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "value",
+                "verification_status",
+                "information_source",
+                "evidence",
+                "description",
+                "updated_at"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 1,
+            "maxItems": 100
+          },
+          "selected": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "attribute_id",
+          "claims",
+          "selected"
+        ],
+        "additionalProperties": false
+      },
+      "maxProperties": 200
+    },
+    "column_attributes": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "column_name": {
+            "type": "string"
+          },
+          "attributes": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "object",
+              "properties": {
+                "attribute_id": {
+                  "type": "string"
+                },
+                "claims": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "value": {
+                        "type": [
+                          "string",
+                          "number",
+                          "integer",
+                          "boolean",
+                          "null",
+                          "array",
+                          "object"
+                        ]
+                      },
+                      "verification_status": {
+                        "enum": [
+                          "UNKNOWN",
+                          "AUTO_CANDIDATE",
+                          "AI_CANDIDATE",
+                          "USER_CONFIRMED",
+                          "DOCUMENT_VERIFIED",
+                          "COMPUTED",
+                          "NOT_APPLICABLE",
+                          "CONFLICT"
+                        ]
+                      },
+                      "information_source": {
+                        "type": "string"
+                      },
+                      "evidence": {
+                        "type": "string"
+                      },
+                      "description": {
+                        "type": "string"
+                      },
+                      "updated_at": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "value",
+                      "verification_status",
+                      "information_source",
+                      "evidence",
+                      "description",
+                      "updated_at"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "minItems": 1,
+                  "maxItems": 100
+                },
+                "selected": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              },
+              "required": [
+                "attribute_id",
+                "claims",
+                "selected"
+              ],
+              "additionalProperties": false
+            },
+            "maxProperties": 200
+          }
+        },
+        "required": [
+          "column_name",
+          "attributes"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "information_sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "unknown_information": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "conflicts": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "updated_at": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "identity",
+    "dataset_attributes",
+    "column_attributes",
+    "information_sources",
+    "unknown_information",
+    "conflicts",
+    "version",
+    "created_at",
+    "updated_at"
+  ],
+  "additionalProperties": false
+}

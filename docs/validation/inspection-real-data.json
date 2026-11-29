@@ -1,0 +1,81 @@
+{
+  "app_version": "0.1.0",
+  "phase": "Data Inspection & Attribute Management",
+  "actual_cases": [
+    {
+      "file": "ai4i2020.csv",
+      "source_sha256": "dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e",
+      "rows": 10000,
+      "columns": 14,
+      "label_disagreement": 27,
+      "target_one_without_aux": 9,
+      "aux_one_without_target": 18,
+      "multi_label_rows": 24,
+      "iqr_speed": 418,
+      "iqr_torque": 69,
+      "feature_candidates": 6,
+      "excluded_features": 8,
+      "failed_label_view_rows": 339,
+      "profile_roundtrip": true,
+      "working_delete_reaudited": true,
+      "undo_exact": true,
+      "raw_unchanged": true,
+      "status": "PASS"
+    },
+    {
+      "file": "press_data_normal.csv",
+      "source_sha256": "29bfb038118c71c2c5b21c8c837cfe3011b8316f42bcbf7ec48dc215f16c9d7d",
+      "rows": 20000,
+      "columns": 6,
+      "stored_sampling_hz": 10.000000000009095,
+      "segments": 600,
+      "profile_roundtrip": true,
+      "working_delete_reaudited": true,
+      "undo_exact": true,
+      "raw_unchanged": true,
+      "status": "PASS"
+    },
+    {
+      "file": "outlier_data.csv",
+      "source_sha256": "f53a1410d6053f01a9764bb4ff96acb8c7b68b79cacd5252fc47184f2dfd5ad1",
+      "rows": 600,
+      "columns": 6,
+      "stored_sampling_hz": 10.000000000000036,
+      "segments": 21,
+      "profile_roundtrip": true,
+      "working_delete_reaudited": true,
+      "undo_exact": true,
+      "raw_unchanged": true,
+      "status": "PASS"
+    },
+    {
+      "file": "preprocessed_data.csv",
+      "source_sha256": "999b2003c94deb1ce4ca182b54cac4d73a53371c90a1afedbafb169c0b19c88f",
+      "rows": 20599,
+      "columns": 12,
+      "stored_sampling_hz": 10.000000000009095,
+      "segments": 620,
+      "profile_roundtrip": true,
+      "working_delete_reaudited": true,
+      "undo_exact": true,
+      "raw_unchanged": true,
+      "status": "PASS"
+    },
+    {
+      "file": "10_04_manifest_all.csv",
+      "source_sha256": "d08cc8510003ca705a7459b36d40f91f045b04515d035572a1ed1c631347111c",
+      "rows": 20599,
+      "columns": 9,
+      "stored_sampling_hz": null,
+      "segments": null,
+      "profile_roundtrip": true,
+      "working_delete_reaudited": true,
+      "undo_exact": true,
+      "raw_unchanged": true,
+      "status": "PASS"
+    }
+  ],
+  "external_ai_calls": 0,
+  "knowledge_registry_modified": false,
+  "performance_kpi_measured": false
+}

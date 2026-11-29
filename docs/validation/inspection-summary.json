@@ -1,0 +1,7 @@
+{
+  "python_tests": 115,
+  "pre_inspection_snapshot_files": 73,
+  "all_snapshot_hashes_match": true,
+  "schema_matches_runtime": true,
+  "app_version": "0.1.0"
+}

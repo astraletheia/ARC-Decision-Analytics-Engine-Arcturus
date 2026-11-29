@@ -1,0 +1,151 @@
+{
+  "app_version": "2.2.3",
+  "source_sha256": "dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e",
+  "row_count": 10000,
+  "columns": 14,
+  "roles": {
+    "UDI": "Identifier",
+    "Product ID": "Product ID",
+    "Type": "Categorical Variable",
+    "Air temperature [K]": "Numeric Signal",
+    "Process temperature [K]": "Numeric Signal",
+    "Rotational speed [rpm]": "Numeric Signal",
+    "Torque [Nm]": "Numeric Signal",
+    "Tool wear [min]": "Numeric Signal",
+    "Machine failure": "Target Label",
+    "TWF": "Auxiliary Label",
+    "HDF": "Auxiliary Label",
+    "PWF": "Auxiliary Label",
+    "OSF": "Auxiliary Label",
+    "RNF": "Auxiliary Label"
+  },
+  "feature_columns": [
+    "Type",
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]"
+  ],
+  "signal_columns": [
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]"
+  ],
+  "label_distribution": {
+    "Machine failure": {
+      "0": 9661,
+      "1": 339
+    },
+    "TWF": {
+      "0": 9954,
+      "1": 46
+    },
+    "HDF": {
+      "0": 9885,
+      "1": 115
+    },
+    "PWF": {
+      "0": 9905,
+      "1": 95
+    },
+    "OSF": {
+      "0": 9902,
+      "1": 98
+    },
+    "RNF": {
+      "0": 9981,
+      "1": 19
+    }
+  },
+  "multi_label_rows": 24,
+  "label_disagreement": {
+    "status": "computed",
+    "comparison": "target == OR(auxiliary); 1값 구조 비교이며 의미는 별도 확인",
+    "count": 27,
+    "compared_rows": 10000,
+    "excluded_missing_rows": 0,
+    "target_one_without_auxiliary": 9,
+    "auxiliary_one_without_target": 18,
+    "rows": [
+      1221,
+      1302,
+      1437,
+      1748,
+      2072,
+      2559,
+      2749,
+      3065,
+      3452,
+      4044,
+      4684,
+      5471,
+      5489,
+      5495,
+      5509,
+      5536,
+      5553,
+      5639,
+      5941,
+      6091,
+      6478,
+      6913,
+      6960,
+      7488,
+      7868,
+      8506,
+      9015
+    ],
+    "correction": "none; original labels preserved"
+  },
+  "unconfirmed_role": {
+    "user_value": "Unknown",
+    "user_source": "unknown",
+    "automatic_value": "Unknown",
+    "effective_value": "Unknown",
+    "conflict": false,
+    "effective_source": "unknown"
+  },
+  "confirmed_role": {
+    "user_value": "Unknown",
+    "user_source": "unknown",
+    "automatic_value": "Mixed",
+    "effective_value": "Mixed",
+    "conflict": false,
+    "effective_source": "verified_label_distribution"
+  },
+  "decision_bridge": "PASS",
+  "note": "AI4I is a synthetic industry-like benchmark; KAMP is checked separately. Original audit.md not found; baseline reproduced with V2.2.2.",
+  "kamp_regression": [
+    {
+      "file": "press_data_normal.csv",
+      "row_count": 20000,
+      "segments": 600,
+      "stored_fs": 10.000000000009095,
+      "status": "PASS"
+    },
+    {
+      "file": "outlier_data.csv",
+      "row_count": 600,
+      "segments": 21,
+      "stored_fs": 10.000000000000036,
+      "status": "PASS"
+    },
+    {
+      "file": "preprocessed_data.csv",
+      "row_count": 20599,
+      "segments": 620,
+      "stored_fs": 10.000000000009095,
+      "status": "PASS"
+    },
+    {
+      "file": "10_04_manifest_all.csv",
+      "row_count": 20599,
+      "segments": null,
+      "stored_fs": null,
+      "status": "PASS"
+    }
+  ]
+}

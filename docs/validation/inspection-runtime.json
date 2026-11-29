@@ -1,0 +1,33 @@
+{
+  "entrypoint_status": "ready",
+  "fixture_sections": [
+    {
+      "page": "Data Quality",
+      "status": "ready"
+    },
+    {
+      "page": "Data Explorer",
+      "status": "ready"
+    },
+    {
+      "page": "Attribute Mapping",
+      "status": "ready"
+    },
+    {
+      "page": "AI Profile",
+      "status": "ready"
+    },
+    {
+      "page": "Data Preparation",
+      "status": "ready"
+    },
+    {
+      "page": "Operation History",
+      "status": "ready"
+    }
+  ],
+  "preview_approval_commit_undo": "PASS",
+  "final_status": "ready",
+  "external_ai_calls": 0,
+  "browser_visual_render_checked": false
+}

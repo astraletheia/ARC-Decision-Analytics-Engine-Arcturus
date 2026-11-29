@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "session_id": "s_836f7278e79e7b9c1c5e415eccfbf388",
+  "status": "ready",
+  "observed_at": "2026-11-28T21:04:11Z",
+  "page": {
+    "url_path": "",
+    "title": "ARC"
+  },
+  "pages": [
+    {
+      "url_path": "",
+      "title": "ARC"
+    }
+  ],
+  "query_params": {},
+  "tree": {
+    "type": "root",
+    "children": [
+      {
+        "type": "main",
+        "children": [
+          {
+            "type": "title",
+            "props": {
+              "body": "ARC — Analysis Routing Core"
+            }
+          },
+          {
+            "type": "caption",
+            "props": {
+              "body": "v0.1.0 · 아크투러스 · 분석 경로 결정 엔진 · 개발 중 (정식 릴리스 전)"
+            }
+          },
+          {
+            "type": "segmented_control",
+            "key": "menu",
+            "props": {
+              "label": "Workspace",
+              "options": [
+                "Overview",
+                "Data Manager",
+                "AI Index",
+                "Data Audit",
+                "Decision Engine",
+                "Knowledge",
+                "Reports"
+              ],
+              "selection_mode": "single",
+              "required": true,
+              "disabled": false,
+              "label_visibility": "visible",
+              "on_change": "rerun"
+            },
+            "value_schema": {
+              "type": "string"
+            },
+            "value": "Overview"
+          },
+          {
+            "type": "columns",
+            "children": [
+              {
+                "type": "column",
+                "children": [
+                  {
+                    "type": "metric",
+                    "props": {
+                      "label": "프로젝트",
+                      "value": "LOCAL",
+                      "label_visibility": "visible"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "column",
+                "children": [
+                  {
+                    "type": "metric",
+                    "props": {
+                      "label": "등록 Dataset",
+                      "value": 0,
+                      "label_visibility": "visible"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "column",
+                "children": [
+                  {
+                    "type": "metric",
+                    "props": {
+                      "label": "현재 단계",
+                      "value": "CSV 등록 / 감사",
+                      "label_visibility": "visible"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "markdown",
+            "props": {
+              "body": "분석 목적: explore"
+            }
+          },
+          {
+            "type": "markdown",
+            "props": {
+              "body": "마지막 감사: 없음"
+            }
+          },
+          {
+            "type": "info",
+            "props": {
+              "body": "다음 작업: Data Manager에서 CSV를 등록하고 Data Audit를 실행하세요."
+            }
+          }
+        ]
+      },
+      {
+        "type": "sidebar",
+        "children": [
+          {
+            "type": "text_input",
+            "key": "pid",
+            "props": {
+              "label": "Project ID",
+              "type": "default",
+              "disabled": false,
+              "required": false,
+              "autocomplete": "",
+              "label_visibility": "visible",
+              "on_change": "rerun"
+            },
+            "value_schema": {
+              "type": "string"
+            },
+            "value": "LOCAL"
+          },
+          {
+            "type": "selectbox",
+            "key": "purpose_LOCAL",
+            "props": {
+              "label": "분석 목적",
+              "options": [
+                "explore",
+                "detect",
+                "diagnose",
+                "quality",
+                "forecast",
+                "improve",
+                "modal"
+              ],
+              "disabled": false,
+              "required": false,
+              "label_visibility": "visible",
+              "accept_new_options": false,
+              "filter_mode": "fuzzy",
+              "on_change": "rerun"
+            },
+            "value_schema": {
+              "type": "string"
+            },
+            "value": "explore"
+          },
+          {
+            "type": "button",
+            "key": "$$ID-ee3c99f9668ea73b6bf9633a3922922f-None",
+            "props": {
+              "label": "프로젝트 상태 저장",
+              "type": "secondary",
+              "disabled": false
+            }
+          },
+          {
+            "type": "button",
+            "key": "$$ID-94b37104e269c9fbce83fce66b19b8a2-None",
+            "props": {
+              "label": "저장 상태 복원",
+              "type": "secondary",
+              "disabled": false
+            }
+          }
+        ]
+      },
+      {
+        "type": "event",
+        "children": []
+      },
+      {
+        "type": "bottom",
+        "children": []
+      }
+    ]
+  },
+  "actions": [
+    {
+      "key": "menu",
+      "kind": "value",
+      "type": "segmented_control",
+      "label": "Workspace"
+    },
+    {
+      "key": "pid",
+      "kind": "value",
+      "type": "text_input",
+      "label": "Project ID"
+    },
+    {
+      "key": "purpose_LOCAL",
+      "kind": "value",
+      "type": "selectbox",
+      "label": "분석 목적"
+    },
+    {
+      "key": "$$ID-ee3c99f9668ea73b6bf9633a3922922f-None",
+      "kind": "trigger",
+      "type": "button",
+      "label": "프로젝트 상태 저장"
+    },
+    {
+      "key": "$$ID-94b37104e269c9fbce83fce66b19b8a2-None",
+      "kind": "trigger",
+      "type": "button",
+      "label": "저장 상태 복원"
+    }
+  ]
+}

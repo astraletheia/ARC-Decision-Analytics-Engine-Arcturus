@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="dark">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ALT Decision System</title>
+<style>
+:root{color-scheme:dark;--background-primary:#141618;--background-secondary:#202326;--text-normal:#e7e9ec;--text-muted:#a3aab3;--background-modifier-border:#363b42;--font-interface:system-ui,"Malgun Gothic",sans-serif;--font-monospace:Consolas,monospace}
+:root[data-theme=light]{color-scheme:light;--background-primary:#fff;--background-secondary:#f2f4f6;--text-normal:#20242a;--text-muted:#5b6571;--background-modifier-border:#d5dbe1}
+*{box-sizing:border-box}body{margin:0;padding:12px 20px 24px;background:var(--background-primary);color:var(--text-normal);font-family:var(--font-interface)}
+.alt-toolbar{max-width:1500px;margin:auto;display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:10px 0;border-bottom:1px solid var(--background-modifier-border)}
+.alt-brand{font-weight:800;font-size:20px;letter-spacing:.14em;margin-right:auto}.alt-toolbar button,.alt-toolbar label,.alt-note button{font:inherit;font-size:12px;cursor:pointer;background:var(--background-secondary);color:var(--text-normal);border:1px solid var(--background-modifier-border);border-radius:5px;padding:8px 12px}.alt-toolbar button:hover{border-color:var(--text-muted)}
+.alt-message{max-width:1500px;margin:8px auto;color:var(--text-muted);font-size:12px;min-height:18px;white-space:pre-wrap}.alt-note{max-width:1500px;margin:10px auto;padding:12px;border:1px solid var(--background-modifier-border);border-radius:8px;font-size:13px}.alt-note input{background:var(--background-primary);color:var(--text-normal);border:1px solid var(--background-modifier-border);padding:8px;width:min(300px,100%);border-radius:4px}.alt-note a{color:var(--text-normal);margin:8px}.alt-note[hidden]{display:none}#fatal{color:#e28b8b;white-space:pre-wrap}
+</style></head>
+<body>
+<header class="alt-toolbar"><span class="alt-brand">ALT <small style="font-size:10px;letter-spacing:normal;color:var(--text-muted)">V2.0.0 / PYTHON EDITION</small></span>
+<button id="save" type="button">설정 JSON 저장</button><button id="load" type="button">JSON 불러오기</button><input type="file" id="loadFile" accept=".json,application/json" hidden>
+<button id="report" type="button">보고서 MD 저장</button><button id="test" type="button">자가 점검</button><button id="theme" type="button">라이트 / 다크</button></header>
+<div class="alt-message" id="altMessage" role="status" aria-live="polite">상태는 메모리에만 유지됩니다. 새로고침 전에 JSON을 저장하세요.</div>
+<section class="alt-note" id="notePanel" hidden><strong>Obsidian 노트 연결</strong><p id="notePath"></p><label>Vault 이름 <input id="vaultName" placeholder="실제 Vault 이름"></label><a id="noteLink" target="_blank" rel="noopener">Obsidian에서 열기</a><button id="closeNote">닫기</button><p>Obsidian URI를 사용합니다. 브라우저에서 외부 앱 실행을 허용해야 하며, 기존 노트의 경로가 맞아야 합니다. 자동 노트 생성은 하지 않습니다(잘못된 경로는 열지 마세요).</p></section>
+<div id="fatal" role="alert"></div><main id="altHost"></main>
+<script>/*__ALT_PAYLOAD__*/</script>
+</body></html>
