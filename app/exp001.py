@@ -47,6 +47,7 @@ def render_general_eda(data, pid, did):
                     limitations=["극단값 후보는 이상·고장 또는 데이터 오류로 확정하지 않습니다."],
                     evidence_type="descriptive_statistics",
                     analysis_track="label-assisted",
+                    physical_quantities=[],
                     target_column_names=columns,
                     result_type="univariate_statistics",
                 )
@@ -105,7 +106,7 @@ def render_physical_features(data):
         st.error(str(exc))
 
 
-def render_routing(data, purpose):
+def render_routing(data, purpose, did=None):
     st.header("Deep Analysis Routing")
     if not data:
         st.info("Dataset을 먼저 등록하세요.")
@@ -115,18 +116,25 @@ def render_routing(data, purpose):
         st.info("최신 Data Audit를 먼저 실행하세요.")
         return
     registry = load_registry()
-    selected_ids = st.multiselect(
-        "검토 방법",
-        ["D06", "D07", "S14", "S15", "V04", "V06", "Q02"],
-        default=["D06", "D07", "S14", "V06"],
-    )
+    expert_mode = st.checkbox("전문가 수동 검토 모드", value=False)
+    if expert_mode:
+        selected_ids = st.multiselect(
+            "검토 방법",
+            ["D06", "D07", "S14", "S15", "V04", "V06", "Q02"],
+            default=["D06", "D07", "S14", "V06"],
+        )
+    else:
+        selected_ids = None
     methods = {method["id"]: method for method in registry["methods"]}
     conditions = audit_conditions(profile)
     conditions["goal"] = purpose
+    conditions["dataset_id"] = did
+    conditions["source_sha256"] = profile.get("source_sha256") or data.get("metadata", {}).get("sha256")
+    conditions["dataset_version"] = profile.get("workspace_identity", {}).get("data_version", 0)
+    conditions["attribute_profile_version"] = profile.get("attribute_profile", {}).get("version", 0)
     conditions.setdefault("raw_waveform", "UNKNOWN")
     conditions.setdefault("sensor_fs", "UNKNOWN")
     evidence_ids = [item["evidence_id"] for item in data.get("evidence_registry", [])]
-    evidence_by_method = {method_id: evidence_ids for method_id in selected_ids}
     auto_discovery = discover_methods(
         profile=profile,
         conditions=conditions,
@@ -141,13 +149,25 @@ def render_routing(data, purpose):
         st.json(auto_discovery["candidates"])
         if st.checkbox("Registry 후보 제외 근거 표시", key="exp001_discovery_excluded"):
             st.json(auto_discovery["excluded"])
-        st.json(match_evidence_to_methods(
+        evidence_matching = match_evidence_to_methods(
             data.get("evidence_registry", []),
             registry=registry,
             conditions=conditions,
-        ))
+        )
+        st.json(evidence_matching)
+    evidence_by_method = {
+        item["method_id"]: item["supporting_evidence"]
+        for item in evidence_matching["matches"]
+    }
+    if expert_mode:
+        route_ids = selected_ids
+    else:
+        route_ids = [
+            item["method_id"] for item in auto_discovery["candidates"]
+            if item["discovery_status"] != "NOT_APPLICABLE"
+        ]
     routes = build_routes(
-        [methods[method_id] for method_id in selected_ids if method_id in methods],
+        [methods[method_id] for method_id in route_ids if method_id in methods],
         conditions,
         evidence_by_method,
     )

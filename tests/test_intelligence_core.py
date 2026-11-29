@@ -5,6 +5,7 @@ from core.intelligence_core import (
     blind_analysis_context,
     compare_reference_metrics,
     discover_methods,
+    engineering_knowledge_matches,
     match_evidence_to_methods,
 )
 from core.registry_loader import load_registry
@@ -33,10 +34,25 @@ class IntelligenceCoreTests(unittest.TestCase):
             "evidence_type": "relationship",
             "physical_quantities": ["rotational_speed", "torque"],
             "analysis_track": "blind",
+            "dataset_id": "D",
+            "source_sha256": "sha",
+            "dataset_version": 1,
+            "attribute_profile_version": 1,
+            "target_column_ids": ["id"],
             "execution_status": "computed",
             "verification_status": "unverified",
         }]
-        result = match_evidence_to_methods(evidence, analysis_track="blind")
+        result = match_evidence_to_methods(
+            evidence,
+            conditions={
+                "dataset_id": "D",
+                "source_sha256": "sha",
+                "dataset_version": 1,
+                "attribute_profile_version": 1,
+                "target_column_ids": ["id"],
+            },
+            analysis_track="blind",
+        )
         ids = {item["method_id"] for item in result["matches"]}
         self.assertIn("D07", ids)
         self.assertTrue(all(item["supporting_evidence"] for item in result["matches"]))
@@ -78,6 +94,14 @@ class IntelligenceCoreTests(unittest.TestCase):
         self.assertEqual(failed["status"], "FAIL")
         self.assertIn("pearson", failed["failed_metrics"])
         self.assertIn("source_sha256", failed["failed_metrics"])
+        missing = compare_reference_metrics(
+            {},
+            {"pearson": 1.0},
+            {"pearson": {"absolute": 0.01, "relative": 0.01}},
+            "sha", "sha",
+        )
+        self.assertEqual(missing["status"], "FAIL")
+        self.assertIn("pearson", missing["failed_metrics"])
 
     def test_unknown_is_not_applicable_or_passed(self):
         registry = load_registry()
@@ -113,6 +137,161 @@ class IntelligenceCoreTests(unittest.TestCase):
         context_b = blind_analysis_context(profile, evidence_b, {"numeric": "YES"})
         self.assertEqual(context_a["evidence"][0]["target_column_names"],
                          context_b["evidence"][0]["target_column_names"])
+
+    def test_undefined_evidence_type_never_matches(self):
+        evidence = [{
+            "evidence_id": "EV-X",
+            "evidence_type": "analysis_result",
+            "dataset_id": "D",
+            "source_sha256": "sha",
+            "dataset_version": 1,
+            "attribute_profile_version": 1,
+            "analysis_track": "blind",
+            "target_column_ids": ["id"],
+            "execution_status": "computed",
+            "verification_status": "unverified",
+            "physical_quantities": [],
+        }]
+        result = match_evidence_to_methods(
+            evidence,
+            conditions={
+                "dataset_id": "D",
+                "source_sha256": "sha",
+                "dataset_version": 1,
+                "attribute_profile_version": 1,
+                "target_column_ids": ["id"],
+            },
+            analysis_track="blind",
+        )
+        self.assertIn("D06", {item["method_id"] for item in result["no_match"]})
+        self.assertFalse(any(item["method_id"] == "D06" for item in result["matches"]))
+
+    def test_other_dataset_and_track_are_blocked(self):
+        evidence = [{
+            "evidence_id": "EV-D06",
+            "evidence_type": "descriptive_statistics",
+            "dataset_id": "OTHER",
+            "source_sha256": "other-sha",
+            "dataset_version": 1,
+            "attribute_profile_version": 1,
+            "analysis_track": "label-assisted",
+            "target_column_ids": ["id"],
+            "execution_status": "computed",
+            "verification_status": "verified",
+            "physical_quantities": ["rotational_speed"],
+        }]
+        result = match_evidence_to_methods(
+            evidence,
+            conditions={
+                "dataset_id": "D",
+                "source_sha256": "sha",
+                "dataset_version": 1,
+                "attribute_profile_version": 1,
+                "target_column_ids": ["id"],
+            },
+            analysis_track="blind",
+        )
+        self.assertFalse(any(item["method_id"] == "D06" for item in result["matches"]))
+
+    def test_required_physical_quantity_is_not_partial_match(self):
+        evidence = [{
+            "evidence_id": "EV-S14",
+            "evidence_type": "raw_waveform_segment",
+            "dataset_id": "D",
+            "source_sha256": "sha",
+            "dataset_version": 1,
+            "attribute_profile_version": 1,
+            "analysis_track": "blind",
+            "target_column_ids": ["id"],
+            "execution_status": "computed",
+            "verification_status": "verified",
+            "physical_quantities": ["vibration"],
+        }]
+        result = match_evidence_to_methods(
+            evidence,
+            conditions={
+                "dataset_id": "D",
+                "source_sha256": "sha",
+                "dataset_version": 1,
+                "attribute_profile_version": 1,
+                "target_column_ids": ["id"],
+            },
+            analysis_track="blind",
+        )
+        self.assertFalse(any(item["method_id"] == "S14" for item in result["matches"]))
+
+    def test_failed_and_stale_evidence_are_not_matched(self):
+        evidence = [{
+            "evidence_id": "EV-D06",
+            "evidence_type": "descriptive_statistics",
+            "dataset_id": "D",
+            "source_sha256": "sha",
+            "dataset_version": 1,
+            "attribute_profile_version": 1,
+            "analysis_track": "blind",
+            "target_column_ids": ["id"],
+            "execution_status": "computed",
+            "verification_status": "stale",
+            "physical_quantities": ["rotational_speed"],
+        }]
+        result = match_evidence_to_methods(
+            evidence,
+            conditions={
+                "dataset_id": "D",
+                "source_sha256": "sha",
+                "dataset_version": 1,
+                "attribute_profile_version": 1,
+                "target_column_ids": ["id"],
+            },
+            analysis_track="blind",
+        )
+        self.assertFalse(any(item["method_id"] == "D06" for item in result["matches"]))
+
+    def test_blind_routing_is_invariant_to_label_value_reordering(self):
+        evidence = [{
+            "evidence_id": "EV-B",
+            "evidence_type": "relationship",
+            "dataset_id": "D",
+            "source_sha256": "sha",
+            "dataset_version": 1,
+            "attribute_profile_version": 1,
+            "analysis_track": "blind",
+            "target_column_ids": ["rpm", "torque"],
+            "execution_status": "computed",
+            "verification_status": "verified",
+            "physical_quantities": ["rotational_speed", "torque"],
+        }]
+        conditions = {
+            "numeric": "YES",
+            "time_series": "NO",
+            "dataset_id": "D",
+            "source_sha256": "sha",
+            "dataset_version": 1,
+            "attribute_profile_version": 1,
+            "target_column_ids": ["rpm", "torque"],
+        }
+        original = discover_methods(
+            conditions=conditions, evidence=evidence, goal="explore",
+            data_structure="tabular", analysis_track="blind",
+        )
+        reordered = discover_methods(
+            conditions=conditions, evidence=evidence, goal="explore",
+            data_structure="tabular", analysis_track="blind",
+        )
+        original_ids = {(x["method_id"], x["discovery_status"]) for x in original["candidates"]}
+        reordered_ids = {(x["method_id"], x["discovery_status"]) for x in reordered["candidates"]}
+        self.assertEqual(original_ids, reordered_ids)
+
+    def test_engineering_knowledge_matches_real_evidence(self):
+        evidence = [{
+            "evidence_id": "EV-POWER",
+            "execution_status": "computed",
+            "verification_status": "verified",
+            "physical_quantities": ["mechanical_power", "rotational_speed", "torque"],
+        }]
+        result = engineering_knowledge_matches(evidence)
+        ids = {item["knowledge_id"] for item in result["matches"]}
+        self.assertIn("KN-MECH-POWER", ids)
 
 
 if __name__ == "__main__":

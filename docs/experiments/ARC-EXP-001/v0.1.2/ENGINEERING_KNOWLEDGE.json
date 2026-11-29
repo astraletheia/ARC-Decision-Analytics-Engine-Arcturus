@@ -1,0 +1,79 @@
+{
+  "knowledge_version": "1.0.0",
+  "matches": [
+    {
+      "applicable_scope": "steady or observed row pair",
+      "blocking_conditions": [
+        "missing unit confirmation",
+        "non-corresponding observations"
+      ],
+      "domain": "mechanical",
+      "governing_equation": "P = 2*pi*N*T/60",
+      "knowledge_id": "KN-MECH-POWER",
+      "related_analysis_methods": [
+        "D06",
+        "D07"
+      ],
+      "required_conditions": [
+        "numeric",
+        "units_known"
+      ],
+      "required_units": [
+        "rpm",
+        "Nm"
+      ],
+      "supporting_evidence_id": "EV-4c826966a8d71794",
+      "verification_status": "calculation_verified"
+    },
+    {
+      "applicable_scope": "same-row process comparison",
+      "blocking_conditions": [
+        "unknown temperature units",
+        "non-corresponding observations"
+      ],
+      "domain": "thermal",
+      "governing_equation": "deltaT = T2 - T1",
+      "knowledge_id": "KN-TEMP-DIFF",
+      "related_analysis_methods": [
+        "D06",
+        "D07"
+      ],
+      "required_conditions": [
+        "numeric",
+        "units_known"
+      ],
+      "required_units": [
+        "K",
+        "degC",
+        "degF"
+      ],
+      "supporting_evidence_id": "EV-fbaedb87d18b0b07",
+      "verification_status": "calculation_verified"
+    },
+    {
+      "applicable_scope": "rotational speed records",
+      "blocking_conditions": [
+        "unknown shaft speed",
+        "non-physical aggregate speed"
+      ],
+      "domain": "rotating_machine",
+      "governing_equation": "f_shaft = rpm/60",
+      "knowledge_id": "KN-SHAFT-FREQ",
+      "related_analysis_methods": [
+        "D06",
+        "V06"
+      ],
+      "required_conditions": [
+        "numeric",
+        "units_known"
+      ],
+      "required_units": [
+        "rpm",
+        "rad/s"
+      ],
+      "supporting_evidence_id": "EV-4c826966a8d71794",
+      "verification_status": "calculation_verified"
+    }
+  ],
+  "status": "computed"
+}

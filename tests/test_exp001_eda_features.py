@@ -57,7 +57,10 @@ class EXP001EDAAndFeatures(unittest.TestCase):
     def test_feature_negative_and_evidence_stale(self):
         with self.assertRaises(ValueError):
             mechanical_power([60], [10], rpm_unit="K")
-        evidence = create_evidence("EDA-UNIVARIATE", "1", "D", 1, 0, "sha", ["col"], "rows", {}, 4, {})
+        evidence = create_evidence(
+            "EDA-UNIVARIATE", "1", "D", 1, 0, "sha", ["col"], "rows", {}, 4, {},
+            evidence_type="descriptive_statistics",
+        )
         stale = stale_evidence(evidence, dataset_version=2)
         self.assertEqual(stale["execution_status"], "stale")
         self.assertIn("dataset_version", stale["stale_reasons"])
@@ -150,6 +153,21 @@ class EXP001EDAAndFeatures(unittest.TestCase):
         unknown = evaluate_method(d07, {"numeric": "YES", "time_series": "UNKNOWN", "controls": "UNKNOWN"})
         self.assertIn(static["decision_status"], {"RECOMMENDED", "CONDITIONAL"})
         self.assertEqual(unknown["decision_status"], "UNKNOWN")
+
+    def test_compound_and_or_unknown_and_false(self):
+        from core.decision import evaluate_rule_tri
+        and_rule = {"op": "and", "rules": [
+            {"op": "is", "id": "a", "value": "YES"},
+            {"op": "is", "id": "b", "value": "YES"},
+        ]}
+        or_rule = {"op": "or", "rules": [
+            {"op": "is", "id": "a", "value": "YES"},
+            {"op": "is", "id": "b", "value": "YES"},
+        ]}
+        self.assertEqual(evaluate_rule_tri(and_rule, {"a": "YES", "b": "UNKNOWN"})[0], "UNKNOWN")
+        self.assertEqual(evaluate_rule_tri(and_rule, {"a": "YES", "b": "NO"})[0], "FALSE")
+        self.assertEqual(evaluate_rule_tri(or_rule, {"a": "NO", "b": "UNKNOWN"})[0], "UNKNOWN")
+        self.assertEqual(evaluate_rule_tri(or_rule, {"a": "YES", "b": "NO"})[0], "TRUE")
 
 
 if __name__ == "__main__":

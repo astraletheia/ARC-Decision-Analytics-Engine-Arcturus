@@ -1,3015 +1,934 @@
 {
   "analysis_track": "both",
+  "matched_method_count": 3,
   "matches": [
     {
       "evidence_types": [
-        "analysis_result"
+        "descriptive_statistics",
+        "effect_comparison"
       ],
-      "match_count": 7,
-      "method_id": "D01",
-      "method_name": "문제 정의 · CTQ·평가 단위",
+      "match_count": 2,
+      "method_id": "D06",
+      "method_name": "기술통계·분포·효과 크기",
       "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
+        "EV-4c826966a8d71794",
+        "EV-4ccdf7a42544a291"
       ]
     },
     {
       "evidence_types": [
-        "analysis_result"
+        "operating_area",
+        "relationship"
       ],
-      "match_count": 7,
-      "method_id": "D02",
-      "method_name": "데이터 계층·라벨 감사",
+      "match_count": 2,
+      "method_id": "D07",
+      "method_name": "운전 Regime·변화점 탐색",
       "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
+        "EV-fbaedb87d18b0b07",
+        "EV-716e848b54bb58dc"
       ]
     },
     {
       "evidence_types": [
-        "analysis_result"
+        "operating_area",
+        "relationship"
       ],
-      "match_count": 7,
-      "method_id": "D03",
-      "method_name": "Timestamp·Gap·Segment 감사",
+      "match_count": 2,
+      "method_id": "D08",
+      "method_name": "SIPOC·Process Mapping",
       "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "D04",
-      "method_name": "결측·복제행·센서 포화 감사",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "D05",
-      "method_name": "측정체계·센서 의미 감사",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "D09",
-      "method_name": "물리 가설·반증 계획",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "S01",
-      "method_name": "RMS·AC RMS·Peak·Crest Factor",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "S02",
-      "method_name": "Rolling Statistics·RMS",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "S03",
-      "method_name": "ACF·PACF 반복구조",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "S04",
-      "method_name": "Peak-to-Peak 반복 경계",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "S05",
-      "method_name": "저장 신호 FFT·Periodogram",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "S06",
-      "method_name": "물리 파형 FFT·대역 해석",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "S07",
-      "method_name": "Welch PSD",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "S08",
-      "method_name": "저차 Harmonic·대역 에너지",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "S09",
-      "method_name": "Cross-correlation·지연 탐색",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "S10",
-      "method_name": "Cross PSD·Coherence·Phase",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "S11",
-      "method_name": "STFT·Spectrogram",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "S12",
-      "method_name": "CWT·DWT·Wavelet Packet · 방법군",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "S13",
-      "method_name": "Hilbert Envelope Analysis",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "S14",
-      "method_name": "FIR·IIR·Butterworth 필터",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "S15",
-      "method_name": "Detrending·Median·Savitzky–Golay",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "S16",
-      "method_name": "Zero-phase·온라인 지연 검토",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "S17",
-      "method_name": "위상 정규화·Template Matching",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "S18",
-      "method_name": "DTW·Motif Discovery",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "S19",
-      "method_name": "불규칙 샘플 Lomb–Scargle",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "V01",
-      "method_name": "1자유도 자유·강제진동 모델",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "V02",
-      "method_name": "로그감쇠·감쇠비 추정",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "V03",
-      "method_name": "공진·동적 확대·전달률",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "V04",
-      "method_name": "FEM 고유치·Mode Shape",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "V05",
-      "method_name": "EMA 주파수·감쇠 추정",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "V06",
-      "method_name": "OMA 주파수·감쇠 후보",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "V07",
-      "method_name": "EMA·OMA 전체 Mode Shape · 방법군",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "V08",
-      "method_name": "FRF·동적 강성·임피던스",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "V09",
-      "method_name": "ODS·운전 변형 형상",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "V10",
-      "method_name": "회전 Order Tracking",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "V11",
-      "method_name": "불평형·축 휨 후보 · 방법군",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "V12",
-      "method_name": "축정렬·이완·마찰 후보 · 방법군",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "V13",
-      "method_name": "베어링 결함 후보 · 방법군",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "V14",
-      "method_name": "기어 결함·Sideband 후보",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "V15",
-      "method_name": "펌프 맥동·캐비테이션 후보",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T01",
-      "method_name": "표본 구조·유효 n·검정력",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T02",
-      "method_name": "Welch t-test",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T03",
-      "method_name": "Student t-test",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T04",
-      "method_name": "대응 t-test·Wilcoxon · 방법군",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T05",
-      "method_name": "Mann–Whitney U",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T06",
-      "method_name": "ANOVA·Welch ANOVA·Kruskal · 방법군",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T07",
-      "method_name": "Block Bootstrap·제약 Permutation",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T08",
-      "method_name": "독립 Bootstrap·신뢰구간",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T09",
-      "method_name": "카이제곱·비율 검정 · 방법군",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T10",
-      "method_name": "Pearson·Spearman·Kendall · 방법군",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T11",
-      "method_name": "부분상관·교란·교호작용 · 방법군",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T12",
-      "method_name": "선형·다중·Polynomial 회귀 · 방법군",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T13",
-      "method_name": "Robust Regression·잔차 진단 · 방법군",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T14",
-      "method_name": "VIF·특징 중복·공선성",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T15",
-      "method_name": "PCA·SVD 특징 추출",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T16",
-      "method_name": "Mahalanobis Distance",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T17",
-      "method_name": "K-means·GMM·계층 군집 · 방법군",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T18",
-      "method_name": "DBSCAN·밀도 군집",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T19",
-      "method_name": "다중검정·효과크기·CI",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "Q01",
-      "method_name": "Phase I 안정성·합리적 부분군",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "Q02",
-      "method_name": "I-MR 관리도 · 방법군",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "Q03",
-      "method_name": "Xbar-R·Xbar-S 관리도 · 방법군",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "Q04",
-      "method_name": "p·np 불량품 관리도 · 방법군",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "Q05",
-      "method_name": "c·u 결함 관리도 · 방법군",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "Q06",
-      "method_name": "EWMA·CUSUM · 방법군",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "Q07",
-      "method_name": "Hotelling T²·PCA SPE/Q · 방법군",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "Q08",
-      "method_name": "잔차·상태별 관리도 · 방법군",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "Q09",
-      "method_name": "Cp·Cpk 안정 공정능력 · 방법군",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "Q10",
-      "method_name": "Pp·Ppk 관측 공정성능 · 방법군",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "Q11",
-      "method_name": "비정규·분위수 공정능력",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "Q12",
-      "method_name": "ARL·오경보·검출지연 설계",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "Q13",
-      "method_name": "DPMO·기회 정의",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "I01",
-      "method_name": "DMAIC·Control Plan",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "I02",
-      "method_name": "DMADV 설계 검토",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "I03",
-      "method_name": "Pareto·Fishbone·5 Why",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "I04",
-      "method_name": "FMEA·조치 위험도",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "I05",
-      "method_name": "MSA·Gage R&R",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "I06",
-      "method_name": "DOE·Factorial Design",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "I07",
-      "method_name": "Response Surface 최적화",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "I08",
-      "method_name": "원인 재현·Root Cause 검증",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "I09",
-      "method_name": "개입·개선 효과 검증",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "M01",
-      "method_name": "정상 기준 Robust Baseline",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "M02",
-      "method_name": "Isolation Forest",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "M03",
-      "method_name": "One-Class SVM",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "M04",
-      "method_name": "LOF·KNN 거리 이상탐지 · 방법군",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "M05",
-      "method_name": "PCA 재구성·T² 이상탐지",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "M06",
-      "method_name": "Logistic·Tree·Random Forest 분류 · 방법군",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "M07",
-      "method_name": "Gradient Boosting·XGBoost·SVM · 방법군",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "M08",
-      "method_name": "Autoencoder",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "M09",
-      "method_name": "시계열 예측·LSTM 잔차 · 방법군",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "M10",
-      "method_name": "Fault Isolation·Diagnosis",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "M11",
-      "method_name": "RUL·생존분석",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "M12",
-      "method_name": "OOD·Operating Support·Abstain",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "M13",
-      "method_name": "Feature Selection·Stability",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "E01",
-      "method_name": "시간·그룹·누수 분할 설계",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "E02",
-      "method_name": "고정 Test 검출 성능 평가",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "E03",
-      "method_name": "Coverage·미평가·검출 수율",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "E04",
-      "method_name": "사건 검출·지연·알람 정책",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "E05",
-      "method_name": "파라미터·Gap·Boundary 민감도",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "E06",
-      "method_name": "Ablation·해석·외부 검증",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "E07",
-      "method_name": "점검·조치·재검증 의사결정",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "E08",
-      "method_name": "환경·버전·판단 기록",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "K01",
-      "method_name": "KAMP Rolling RMS-IQR·Missed",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "K02",
-      "method_name": "AI2 Anchor·Cycle 검증",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "K03",
-      "method_name": "Return-to-start Error",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "K04",
-      "method_name": "Cycle Timing Deviation·Support",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "K05",
-      "method_name": "PORD · 프로젝트 정의 지표",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "K06",
-      "method_name": "CNVG · 프로젝트 정의 지표",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "K07",
-      "method_name": "Cycle Harmonic Share",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "K08",
-      "method_name": "Cycle Template RMSE·Correlation",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "K09",
-      "method_name": "OCVT · 프로젝트 정의 지표",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "K10",
-      "method_name": "Partial Cycle·국소 패턴 경로",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "K11",
-      "method_name": "Low-RMS Regime·Coupling",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "K12",
-      "method_name": "Full Cycle·Gap Coverage 감사",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T04_TT",
-      "method_name": "대응 t-test",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T04_WX",
-      "method_name": "Wilcoxon signed-rank",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T06_CLASSIC",
-      "method_name": "등분산 일원 ANOVA",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T06_WELCH",
-      "method_name": "Welch ANOVA",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T06_KRUSKAL",
-      "method_name": "Kruskal–Wallis",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T09_CHI2",
-      "method_name": "카이제곱 독립성 검정",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T09_PROP",
-      "method_name": "두 비율 검정",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T10_PEARSON",
-      "method_name": "Pearson 상관계수",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T10_SPEARMAN",
-      "method_name": "Spearman 순위상관",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T10_KENDALL",
-      "method_name": "Kendall tau",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T11_PARTIAL",
-      "method_name": "부분상관",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T11_INTERACTION",
-      "method_name": "교호작용 회귀",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T12_SIMPLE",
-      "method_name": "단순 선형 회귀",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T12_MULTI",
-      "method_name": "다중 선형 회귀",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T12_POLY",
-      "method_name": "다항 회귀",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T13_HUBER",
-      "method_name": "Huber 강건 회귀",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T13_RANSAC",
-      "method_name": "RANSAC 강건 회귀",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T13_DIAG",
-      "method_name": "잔차 진단",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T17_KMEANS",
-      "method_name": "K-means",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T17_GMM",
-      "method_name": "Gaussian Mixture",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "T17_HIER",
-      "method_name": "계층 군집",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "Q02_I",
-      "method_name": "Individuals 관리도",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "Q02_MR",
-      "method_name": "Moving Range 관리도",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "Q03_R",
-      "method_name": "Xbar-R 관리도",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "Q03_S",
-      "method_name": "Xbar-S 관리도",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "Q04_P",
-      "method_name": "p 불량률 관리도",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "Q04_NP",
-      "method_name": "np 불량품 수 관리도",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "Q05_C",
-      "method_name": "c 결함 수 관리도",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "Q05_U",
-      "method_name": "u 기회당 결함 관리도",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "Q06_EWMA",
-      "method_name": "EWMA 관리도",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "Q06_CUSUM",
-      "method_name": "양방향 CUSUM 관리도",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "Q07_T2",
-      "method_name": "Hotelling T²",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "Q07_SPE",
-      "method_name": "PCA SPE/Q",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "Q08_RESID",
-      "method_name": "정상 모델 잔차 관리도",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "Q08_REGIME",
-      "method_name": "운전상태별 관리도",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "Q09_CP",
-      "method_name": "Cp · 양측 잠재 공정능력",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "Q09_CPK",
-      "method_name": "Cpk · 편심 반영 / 단측은 Cpu·Cpl",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "Q09_CPU",
-      "method_name": "Cpu · 상한 공정능력",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "Q09_CPL",
-      "method_name": "Cpl · 하한 공정능력",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "Q10_PP",
-      "method_name": "Pp · 양측 관측 산포",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "Q10_PPK",
-      "method_name": "Ppk · 관측기간 규격 대비",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "V07_EMA",
-      "method_name": "EMA 전체 Mode Shape",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "V07_OMA",
-      "method_name": "OMA 전체 Mode Shape",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "V11_UNBALANCE",
-      "method_name": "불평형 1X 후보",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "V11_BENT",
-      "method_name": "축 휨 1X·2X 후보",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "V12_ALIGN",
-      "method_name": "축정렬 불량 후보",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "V12_LOOSE",
-      "method_name": "기계적 이완 후보",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "V12_RUB",
-      "method_name": "마찰·접촉 후보",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "V13_DIRECT",
-      "method_name": "베어링 결함 직접 스펙트럼 후보",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "V13_ENV",
-      "method_name": "베어링 Envelope 후보",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "M04_LOF",
-      "method_name": "LOF Novelty 탐지",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "M04_KNN",
-      "method_name": "KNN 거리 탐지",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "M06_LOGIT",
-      "method_name": "Logistic 분류",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "M06_TREE",
-      "method_name": "Decision Tree 분류",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "M06_RF",
-      "method_name": "Random Forest 분류",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "M07_GB",
-      "method_name": "Gradient Boosting 분류",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "M07_XGB",
-      "method_name": "XGBoost 분류",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "M07_SVM",
-      "method_name": "SVM 분류",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "M09_AR",
-      "method_name": "선형 AR·단순 예측 잔차",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "M09_LSTM",
-      "method_name": "LSTM 예측 잔차",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "S12_CWT",
-      "method_name": "CWT 시간-Scale 분석",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "S12_DWT",
-      "method_name": "DWT 다중해상도 분석",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ]
-    },
-    {
-      "evidence_types": [
-        "analysis_result"
-      ],
-      "match_count": 7,
-      "method_id": "S12_WPT",
-      "method_name": "Wavelet Packet 에너지",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
+        "EV-fbaedb87d18b0b07",
+        "EV-716e848b54bb58dc"
       ]
     }
   ],
+  "no_match": [
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "D01",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "D02",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "D03",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "D04",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "D05",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "D09",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S01",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S02",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S03",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S04",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S05",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S06",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S07",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S08",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S09",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S10",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S11",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S12",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S13",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S14",
+      "reason": "No Evidence satisfied the explicit match rule and identity checks."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S15",
+      "reason": "No Evidence satisfied the explicit match rule and identity checks."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S16",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S17",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S18",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S19",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V01",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V02",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V03",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V04",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V05",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V06",
+      "reason": "No Evidence satisfied the explicit match rule and identity checks."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V07",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V08",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V09",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V10",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V11",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V12",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V13",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V14",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V15",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T01",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T02",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T03",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T04",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T05",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T06",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T07",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T08",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T09",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T10",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T11",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T12",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T13",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T14",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T15",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T16",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T17",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T18",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T19",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q01",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q02",
+      "reason": "No Evidence satisfied the explicit match rule and identity checks."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q03",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q04",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q05",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q06",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q07",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q08",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q09",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q10",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q11",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q12",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q13",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "I01",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "I02",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "I03",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "I04",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "I05",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "I06",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "I07",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "I08",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "I09",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M01",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M02",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M03",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M04",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M05",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M06",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M07",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M08",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M09",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M10",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M11",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M12",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M13",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "E01",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "E02",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "E03",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "E04",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "E05",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "E06",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "E07",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "E08",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "K01",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "K02",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "K03",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "K04",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "K05",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "K06",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "K07",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "K08",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "K09",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "K10",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "K11",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "K12",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T04_TT",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T04_WX",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T06_CLASSIC",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T06_WELCH",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T06_KRUSKAL",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T09_CHI2",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T09_PROP",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T10_PEARSON",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T10_SPEARMAN",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T10_KENDALL",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T11_PARTIAL",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T11_INTERACTION",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T12_SIMPLE",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T12_MULTI",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T12_POLY",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T13_HUBER",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T13_RANSAC",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T13_DIAG",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T17_KMEANS",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T17_GMM",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "T17_HIER",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q02_I",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q02_MR",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q03_R",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q03_S",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q04_P",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q04_NP",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q05_C",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q05_U",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q06_EWMA",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q06_CUSUM",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q07_T2",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q07_SPE",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q08_RESID",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q08_REGIME",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q09_CP",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q09_CPK",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q09_CPU",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q09_CPL",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q10_PP",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "Q10_PPK",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V07_EMA",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V07_OMA",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V11_UNBALANCE",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V11_BENT",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V12_ALIGN",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V12_LOOSE",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V12_RUB",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V13_DIRECT",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "V13_ENV",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M04_LOF",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M04_KNN",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M06_LOGIT",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M06_TREE",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M06_RF",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M07_GB",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M07_XGB",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M07_SVM",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M09_AR",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "M09_LSTM",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S12_CWT",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S12_DWT",
+      "reason": "No explicit Evidence Matching rule is registered."
+    },
+    {
+      "discovery_status": "NO_MATCH",
+      "method_id": "S12_WPT",
+      "reason": "No explicit Evidence Matching rule is registered."
+    }
+  ],
+  "no_match_method_count": 177,
   "status": "computed"
 }

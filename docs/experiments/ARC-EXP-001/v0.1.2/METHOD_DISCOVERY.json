@@ -19,15 +19,7 @@
         "torque"
       ],
       "purpose": "무엇을 검출·예측하고 어떤 조치에 연결할지 정한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": []
     },
     {
@@ -49,15 +41,7 @@
         "torque"
       ],
       "purpose": "행·구간·사건·설비 수와 상태 라벨의 뜻을 분리한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": []
     },
     {
@@ -80,15 +64,7 @@
         "torque"
       ],
       "purpose": "결측·복제·flatline·클리핑을 따로 기록한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": []
     },
     {
@@ -110,15 +86,7 @@
         "torque"
       ],
       "purpose": "취득·저장주파수, 물리량, 단위, 부착 위치, 내부 처리를 확인한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": []
     },
     {
@@ -141,7 +109,10 @@
         "torque"
       ],
       "purpose": "Mean·Median·SD·IQR·왜도·첨도와 차이의 크기를 요약한다.",
-      "supporting_evidence": [],
+      "supporting_evidence": [
+        "EV-4c826966a8d71794",
+        "EV-4ccdf7a42544a291"
+      ],
       "unknown_conditions": []
     },
     {
@@ -163,7 +134,10 @@
         "torque"
       ],
       "purpose": "시간·운전조건에 따른 분포·관계의 변화 후보를 찾는다.",
-      "supporting_evidence": [],
+      "supporting_evidence": [
+        "EV-fbaedb87d18b0b07",
+        "EV-716e848b54bb58dc"
+      ],
       "unknown_conditions": [
         "controls",
         "segmented"
@@ -188,15 +162,7 @@
         "torque"
       ],
       "purpose": "Train·선택 Validation·Calibration·최종 Test를 분리한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "groups",
         "temporal_split"
@@ -221,15 +187,7 @@
         "torque"
       ],
       "purpose": "분할·피크·필터·윈도우·경계 설정의 영향을 비교한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "segmented"
       ]
@@ -253,15 +211,7 @@
         "torque"
       ],
       "purpose": "입력·규칙·데이터 버전·결과·미검증 사항을 재현 가능하게 남긴다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "reproducible"
       ]
@@ -285,15 +235,7 @@
         "torque"
       ],
       "purpose": "진폭·변동·충격성 특징을 구분한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "saturation_checked",
         "units_known"
@@ -318,15 +260,7 @@
         "torque"
       ],
       "purpose": "독립·대응·군집·시간 의존성을 정하고 정밀도를 검토한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "enough_samples"
       ]
@@ -350,15 +284,7 @@
         "torque"
       ],
       "purpose": "여러 특징·가설의 탐색에서 과도한 유의성 해석을 줄인다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "effect_report"
       ]
@@ -380,7 +306,10 @@
         "torque"
       ],
       "purpose": "공정 입력·출력·작업 단계와 센서 관측 범위를 연결한다.",
-      "supporting_evidence": [],
+      "supporting_evidence": [
+        "EV-fbaedb87d18b0b07",
+        "EV-716e848b54bb58dc"
+      ],
       "unknown_conditions": [
         "objective",
         "process_known"
@@ -403,15 +332,7 @@
         "torque"
       ],
       "purpose": "가진·응답·교란 후보와 확인·반증에 필요한 측정을 명시한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "confounders",
         "objective",
@@ -442,15 +363,7 @@
         "torque"
       ],
       "purpose": "독립 Test에서 오경보·미검출·PR-AUC·ROC-AUC를 평가한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "abstain_policy",
         "classification_counts_valid",
@@ -480,15 +393,7 @@
         "torque"
       ],
       "purpose": "대상 전체 중 실제 판정 가능한 비율과 제외 이유를 보고한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "abstain_policy",
         "classification_counts_valid"
@@ -514,15 +419,7 @@
         "torque"
       ],
       "purpose": "경보 지속·hysteresis·reset과 사건 단위 검출 지연을 검증한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "delay_measurable",
         "events_log",
@@ -547,15 +444,7 @@
         "torque"
       ],
       "purpose": "특징·모델의 추가 가치와 새 날짜·설비 일반화를 평가한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "external_validation",
         "features_ready",
@@ -580,15 +469,7 @@
         "torque"
       ],
       "purpose": "데이터 오류·새 운전조건·이상 패턴·원인 검증 상태별 조치를 정한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "cause_validated",
         "objective",
@@ -613,15 +494,7 @@
         "torque"
       ],
       "purpose": "AI2 반복구조 후보를 외부 기준·민감도로 검증한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "periodic",
         "process_known",
@@ -647,15 +520,7 @@
         "torque"
       ],
       "purpose": "특정 lag 뒤 값이 얼마나 원 수준으로 돌아오는지 비교한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "record_sufficient",
         "segmented",
@@ -682,15 +547,7 @@
         "torque"
       ],
       "purpose": "반복 시간과 전류 수준의 정상 지원영역을 분리한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "calibration_set",
         "cycle_valid",
@@ -718,15 +575,7 @@
         "torque"
       ],
       "purpose": "전류 RMS에 조건부인 진동 RMS의 회귀 잔차 이탈을 측정한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "calibration_set",
         "cycle_valid",
@@ -758,15 +607,7 @@
         "torque"
       ],
       "purpose": "기준 중앙값으로 정규화한 진동/전류 비율 이탈을 본다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "calibration_set",
         "cycle_valid",
@@ -796,15 +637,7 @@
         "torque"
       ],
       "purpose": "위상 정규화 파형의 저차 DFT 성분 비율을 비교한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "cycle_valid",
         "full_cycle",
@@ -831,15 +664,7 @@
         "torque"
       ],
       "purpose": "정상 위상 파형과의 형태 차이를 측정한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "calibration_set",
         "cycle_valid",
@@ -867,15 +692,7 @@
         "torque"
       ],
       "purpose": "사이클 기본파의 진동/전류 복소비와 상대 위상 이탈을 본다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "calibration_set",
         "cycle_valid",
@@ -905,15 +722,7 @@
         "torque"
       ],
       "purpose": "완전 Cycle 밖의 짧은 구간을 별도 분석한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "normal_train",
         "partial_cycle",
@@ -943,15 +752,7 @@
         "torque"
       ],
       "purpose": "추세·단발 잡음과 보존할 변화 구조를 구분한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "filter_valid",
         "segmented"
@@ -978,15 +779,7 @@
         "torque"
       ],
       "purpose": "주기 길이와 진폭을 분리해 파형 형태를 비교한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "cycle_valid",
         "full_cycle",
@@ -1018,15 +811,7 @@
         "torque"
       ],
       "purpose": "분산이 다른 두 독립집단의 평균 차이를 검정한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "effect_report",
         "enough_samples",
@@ -1060,15 +845,7 @@
         "torque"
       ],
       "purpose": "등분산인 두 독립집단의 평균 차이를 검정한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "effect_report",
         "enough_samples",
@@ -1096,15 +873,7 @@
         "torque"
       ],
       "purpose": "정당하게 매칭된 전후 차이를 분석한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "effect_report",
         "enough_samples",
@@ -1133,15 +902,7 @@
         "torque"
       ],
       "purpose": "대응 t-test: 정당하게 매칭된 전후 차이를 분석한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "effect_report",
         "enough_samples",
@@ -1172,15 +933,7 @@
         "torque"
       ],
       "purpose": "Wilcoxon signed-rank: 정당하게 매칭된 전후 차이를 분석한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "effect_report",
         "enough_samples",
@@ -1213,15 +966,7 @@
         "torque"
       ],
       "purpose": "독립집단의 확률적 순서·분포 차이를 검토한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "effect_report",
         "enough_samples",
@@ -1253,15 +998,7 @@
         "torque"
       ],
       "purpose": "여러 집단 차이를 가정에 맞춰 검토한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "effect_report",
         "enough_samples",
@@ -1295,15 +1032,7 @@
         "torque"
       ],
       "purpose": "등분산 일원 ANOVA: 여러 집단 차이를 가정에 맞춰 검토한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "effect_report",
         "enough_samples",
@@ -1337,15 +1066,7 @@
         "torque"
       ],
       "purpose": "Kruskal–Wallis: 여러 집단 차이를 가정에 맞춰 검토한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "effect_report",
         "enough_samples",
@@ -1379,15 +1100,7 @@
         "torque"
       ],
       "purpose": "Welch ANOVA: 여러 집단 차이를 가정에 맞춰 검토한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "effect_report",
         "enough_samples",
@@ -1395,6 +1108,33 @@
         "independence_consistent",
         "independent",
         "normality"
+      ]
+    },
+    {
+      "alternatives": [],
+      "discovery_status": "UNKNOWN",
+      "expected_outputs": [
+        "Block Bootstrap·제약 Permutation 결과·적용 범위·출처",
+        "블록 길이별 CI·Lag 구조·효과분포 및 오류/미평가 기록"
+      ],
+      "failed_conditions": [],
+      "method_id": "T07",
+      "method_name": "Block Bootstrap·제약 Permutation",
+      "passed_conditions": [
+        "numeric"
+      ],
+      "physical_quantities": [
+        "rotational_speed",
+        "temperature",
+        "torque"
+      ],
+      "purpose": "시계열·군집 의존성을 보존해 불확실성을 평가한다.",
+      "supporting_evidence": [],
+      "unknown_conditions": [
+        "enough_samples",
+        "groups",
+        "stationary",
+        "time_series"
       ]
     },
     {
@@ -1420,15 +1160,7 @@
         "torque"
       ],
       "purpose": "독립 분석단위의 통계량 신뢰구간을 추정한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "enough_samples",
         "independence_consistent",
@@ -1460,15 +1192,7 @@
         "torque"
       ],
       "purpose": "범주별 빈도·불량률의 차이를 분석한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "effect_report",
         "enough_samples",
@@ -1500,15 +1224,7 @@
         "torque"
       ],
       "purpose": "카이제곱 독립성 검정: 범주별 빈도·불량률의 차이를 분석한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "effect_report",
         "enough_samples",
@@ -1541,15 +1257,7 @@
         "torque"
       ],
       "purpose": "두 비율 검정: 범주별 빈도·불량률의 차이를 분석한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "binomial_ok",
         "counts_defective",
@@ -1578,15 +1286,7 @@
         "torque"
       ],
       "purpose": "동시 관측 변수의 선형·단조 관계를 탐색한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "confounders",
         "multivariate",
@@ -1612,15 +1312,7 @@
         "torque"
       ],
       "purpose": "Kendall tau: 동시 관측 변수의 선형·단조 관계를 탐색한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "confounders",
         "monotonic",
@@ -1650,15 +1342,7 @@
         "torque"
       ],
       "purpose": "Pearson 상관계수: 동시 관측 변수의 선형·단조 관계를 탐색한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "confounders",
         "multivariate",
@@ -1684,15 +1368,7 @@
         "torque"
       ],
       "purpose": "Spearman 순위상관: 동시 관측 변수의 선형·단조 관계를 탐색한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "confounders",
         "monotonic",
@@ -1719,15 +1395,7 @@
         "torque"
       ],
       "purpose": "운전조건을 통제한 조건부 관계를 비교한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "confounders",
         "controls",
@@ -1757,15 +1425,7 @@
         "torque"
       ],
       "purpose": "교호작용 회귀: 운전조건을 통제한 조건부 관계를 비교한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "confounders",
         "controls",
@@ -1796,15 +1456,7 @@
         "torque"
       ],
       "purpose": "부분상관: 운전조건을 통제한 조건부 관계를 비교한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "confounders",
         "controls",
@@ -1832,15 +1484,7 @@
         "torque"
       ],
       "purpose": "설명변수로 응답의 조건부 평균을 모델링한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "confounders",
         "enough_samples",
@@ -1873,15 +1517,7 @@
         "torque"
       ],
       "purpose": "다중 선형 회귀: 설명변수로 응답의 조건부 평균을 모델링한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "confounders",
         "design_full_rank",
@@ -1914,15 +1550,7 @@
         "torque"
       ],
       "purpose": "다항 회귀: 설명변수로 응답의 조건부 평균을 모델링한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "confounders",
         "design_full_rank",
@@ -1958,15 +1586,7 @@
         "torque"
       ],
       "purpose": "단순 선형 회귀: 설명변수로 응답의 조건부 평균을 모델링한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "confounders",
         "design_full_rank",
@@ -1995,15 +1615,7 @@
         "torque"
       ],
       "purpose": "영향점·이분산·자기상관·비선형 잔차를 검토한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "confounders",
         "multivariate"
@@ -2028,15 +1640,7 @@
         "torque"
       ],
       "purpose": "잔차 진단: 영향점·이분산·자기상관·비선형 잔차를 검토한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "confounders",
         "features_ready",
@@ -2062,15 +1666,7 @@
         "torque"
       ],
       "purpose": "Huber 강건 회귀: 영향점·이분산·자기상관·비선형 잔차를 검토한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "confounders",
         "feature_scaling",
@@ -2097,15 +1693,7 @@
         "torque"
       ],
       "purpose": "RANSAC 강건 회귀: 영향점·이분산·자기상관·비선형 잔차를 검토한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "confounders",
         "features_ready",
@@ -2130,15 +1718,7 @@
         "torque"
       ],
       "purpose": "특징 간 중복과 회귀계수 불안정을 확인한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "enough_samples",
         "features_ready",
@@ -2167,15 +1747,7 @@
         "torque"
       ],
       "purpose": "상관된 다변량 관측을 저차 구조로 요약한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "enough_samples",
         "features_ready",
@@ -2202,15 +1774,7 @@
         "torque"
       ],
       "purpose": "기준 공분산을 고려한 다변량 거리를 계산한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "cov_invertible",
         "features_ready",
@@ -2238,15 +1802,7 @@
         "torque"
       ],
       "purpose": "운전조건·분포의 군집 후보를 탐색한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "enough_samples",
         "features_ready",
@@ -2275,15 +1831,7 @@
         "torque"
       ],
       "purpose": "Gaussian Mixture: 운전조건·분포의 군집 후보를 탐색한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "cov_invertible",
         "enough_samples",
@@ -2313,15 +1861,7 @@
         "torque"
       ],
       "purpose": "계층 군집: 운전조건·분포의 군집 후보를 탐색한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "distance_metric_valid",
         "enough_samples",
@@ -2351,15 +1891,7 @@
         "torque"
       ],
       "purpose": "K-means: 운전조건·분포의 군집 후보를 탐색한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "distance_metric_valid",
         "enough_samples",
@@ -2385,15 +1917,7 @@
         "torque"
       ],
       "purpose": "밀도 기반 군집과 외곽 관측을 탐색한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "enough_samples",
         "features_ready",
@@ -2421,15 +1945,7 @@
         "torque"
       ],
       "purpose": "날짜·중복·역전·단절을 점검하고 연속 구간을 정의한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": []
     },
     {
@@ -2453,15 +1969,7 @@
         "torque"
       ],
       "purpose": "10행 RMS와 정상 IQR fences를 검토하고 미평가를 분리한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "calibration_set",
         "normal_train",
@@ -2489,15 +1997,7 @@
         "torque"
       ],
       "purpose": "낮은 RMS 정상 상태에서도 관계·주기·형태가 유지되는지 본다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "controls",
         "normal_train"
@@ -2522,15 +2022,7 @@
         "torque"
       ],
       "purpose": "완전 경계·부분 구간·짧은 Segment·지원영역 밖의 분모를 분리한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "abstain_policy",
         "cycle_counts_valid",
@@ -2561,15 +2053,7 @@
         "torque"
       ],
       "purpose": "구간 내 시간에 따른 수준·변동을 감시한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "segmented",
         "uniform"
@@ -2601,15 +2085,7 @@
         "torque"
       ],
       "purpose": "반복 후보와 지연 의존성을 확인한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "fs",
         "record_length_consistent",
@@ -2646,15 +2122,7 @@
         "torque"
       ],
       "purpose": "시간 기준 후보를 추출한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "periodic",
         "segmented",
@@ -2685,15 +2153,7 @@
         "torque"
       ],
       "purpose": "저장된 수치열의 주파수 구조를 기술한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "anti_alias",
         "fs",
@@ -2735,15 +2195,7 @@
         "torque"
       ],
       "purpose": "관측된 원시 파형의 물리적 주파수 성분을 검토한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "anti_alias",
         "calibrated",
@@ -2787,15 +2239,7 @@
         "torque"
       ],
       "purpose": "창 평균으로 스펙트럼 추정 분산을 줄인다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "fs",
         "multi_windows",
@@ -2837,15 +2281,7 @@
         "torque"
       ],
       "purpose": "기본주기와 대역별 상대 강도를 비교한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "fs",
         "periodic",
@@ -2889,15 +2325,7 @@
         "torque"
       ],
       "purpose": "두 채널의 시간차 관계를 탐색한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "confounders",
         "fs",
@@ -2936,15 +2364,7 @@
         "torque"
       ],
       "purpose": "주파수별 선형 연관성과 상대 위상을 확인한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "anti_alias",
         "fs",
@@ -2991,15 +2411,7 @@
         "torque"
       ],
       "purpose": "시간에 따라 달라지는 관측 대역의 성분을 본다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "fs",
         "nfft_valid",
@@ -3044,15 +2456,7 @@
         "torque"
       ],
       "purpose": "다중 해상도로 과도 신호·대역 변화를 분해한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "fs",
         "raw_waveform",
@@ -3093,15 +2497,7 @@
         "torque"
       ],
       "purpose": "CWT 시간-Scale 분석: 다중 해상도로 과도 신호·대역 변화를 분해한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "fs",
         "raw_waveform",
@@ -3142,15 +2538,7 @@
         "torque"
       ],
       "purpose": "DWT 다중해상도 분석: 다중 해상도로 과도 신호·대역 변화를 분해한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "fs",
         "raw_waveform",
@@ -3191,15 +2579,7 @@
         "torque"
       ],
       "purpose": "Wavelet Packet 에너지: 다중 해상도로 과도 신호·대역 변화를 분해한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "fs",
         "raw_waveform",
@@ -3240,15 +2620,7 @@
         "torque"
       ],
       "purpose": "분리된 고주파 공진대역의 진폭 변조를 분석한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "band_isolated",
         "envelope_valid",
@@ -3292,15 +2664,7 @@
         "torque"
       ],
       "purpose": "목적 대역과 위상 요구에 맞는 필터를 설계한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "anti_alias",
         "filter_valid",
@@ -3336,15 +2700,7 @@
         "torque"
       ],
       "purpose": "filtfilt·center rolling의 미래 참조와 경계 영향을 검증한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "filter_valid"
       ]
@@ -3373,15 +2729,7 @@
         "torque"
       ],
       "purpose": "비균일 시간 늘어짐 또는 반복 패턴을 탐색한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "record_sufficient",
         "segmented"
@@ -3411,56 +2759,12 @@
         "torque"
       ],
       "purpose": "실제 시각을 사용하는 주기성 대안을 검토한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
+      "supporting_evidence": [],
       "unknown_conditions": [
         "record_sufficient",
         "target_defined",
         "target_geometry",
         "target_nyquist"
-      ]
-    },
-    {
-      "alternatives": [],
-      "discovery_status": "BLOCKED",
-      "expected_outputs": [
-        "Block Bootstrap·제약 Permutation 결과·적용 범위·출처",
-        "블록 길이별 CI·Lag 구조·효과분포 및 오류/미평가 기록"
-      ],
-      "failed_conditions": [
-        "time_series"
-      ],
-      "method_id": "T07",
-      "method_name": "Block Bootstrap·제약 Permutation",
-      "passed_conditions": [
-        "numeric"
-      ],
-      "physical_quantities": [
-        "rotational_speed",
-        "temperature",
-        "torque"
-      ],
-      "purpose": "시계열·군집 의존성을 보존해 불확실성을 평가한다.",
-      "supporting_evidence": [
-        "EV-73b6b4f8ca2de5b2",
-        "EV-64a7f7a15d4119d3",
-        "EV-7f3e9ad0c557a334",
-        "EV-32df5d9bd707fa6d",
-        "EV-f4957cf744ca423c",
-        "EV-169f420e16538f70",
-        "EV-3075d4b8076933b6"
-      ],
-      "unknown_conditions": [
-        "enough_samples",
-        "groups",
-        "stationary"
       ]
     }
   ],

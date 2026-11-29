@@ -91,9 +91,36 @@ def main():
     if args.evidence:
         evidence_payload = json.loads(Path(args.evidence).read_text(encoding="utf-8"))
         evidence_items = evidence_payload.get("evidence", [])
+        evidence_payload_sha = evidence_payload.get("source_sha256")
+        if not evidence_payload_sha:
+            print("Evidence source SHA-256 is missing")
+            raise SystemExit(2)
+        evidence_payload_dataset_version = evidence_payload.get("dataset_version")
+        evidence_payload_attribute_version = evidence_payload.get("attribute_profile_version")
+        if evidence_payload_dataset_version is None:
+            print("Evidence dataset version is missing")
+            raise SystemExit(2)
+        if evidence_payload_attribute_version is None:
+            print("Evidence attribute profile version is missing")
+            raise SystemExit(2)
         arc_values = {}
-        evidence_sha = None
+        evidence_dataset_versions = set()
+        evidence_attribute_versions = set()
         for item in evidence_items:
+            if not item.get("source_sha256"):
+                print("Evidence source SHA-256 is missing")
+                raise SystemExit(2)
+            if item["source_sha256"] != evidence_payload_sha or item["source_sha256"] != result["source_sha256"]:
+                print("Evidence source SHA-256 mismatch")
+                raise SystemExit(2)
+            if item.get("dataset_version") is None or item["dataset_version"] != evidence_payload_dataset_version:
+                print("Evidence dataset version mismatch")
+                raise SystemExit(2)
+            if item.get("attribute_profile_version") is None or item["attribute_profile_version"] != evidence_payload_attribute_version:
+                print("Evidence attribute profile version mismatch")
+                raise SystemExit(2)
+            evidence_dataset_versions.add(item.get("dataset_version"))
+            evidence_attribute_versions.add(item.get("attribute_profile_version"))
             computed = item.get("computed_result", {})
             method_id = item.get("method_id")
             if method_id == "EDA-UNIVARIATE":
@@ -136,7 +163,7 @@ def main():
             reference_values,
             tolerances,
             result["source_sha256"],
-            evidence_payload.get("source_sha256", result["source_sha256"]),
+            evidence_payload_sha,
         )
         result["verification"] = verification
         if args.fail_on_mismatch and verification["status"] != "PASS":

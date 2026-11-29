@@ -1,3 +1,5 @@
+import json
+from pathlib import Path
 from core.decision import evaluate_method
 from core.registry_loader import load_registry
 
@@ -5,67 +7,89 @@ from core.registry_loader import load_registry
 def evidence_type_for(evidence):
     if evidence.get("evidence_type"):
         return evidence["evidence_type"]
-    method_id = str(evidence.get("method_id", "")).upper()
-    if "RELATIONSHIP" in method_id:
-        return "relationship"
-    if "UNIVARIATE" in method_id:
-        return "descriptive_statistics"
-    if "OPERATING" in method_id:
-        return "operating_area"
-    if "TEMPERATURE" in method_id:
-        return "temperature_difference"
-    if "POWER" in method_id:
-        return "mechanical_power"
-    if "EFFECT" in method_id:
-        return "effect_comparison"
-    return "analysis_result"
+    return "UNDEFINED"
 
 
 def infer_physical_quantities(evidence):
-    text = " ".join([
-        str(evidence.get("method_id", "")),
-        str(evidence.get("parameters", {})),
-        " ".join(evidence.get("physical_quantities", [])),
-    ]).casefold()
-    quantities = set(evidence.get("physical_quantities", []))
-    rules = [
-        ("rotational_speed", "rotational speed", "rpm"),
-        ("torque", "torque", "nm"),
-        ("mechanical_power", "mechanical_power", "mechanical power"),
-        ("temperature", "temperature", "temperatur"),
-        ("tool_wear", "tool wear", "tool_wear"),
-    ]
-    for quantity, *markers in rules:
-        if any(marker in text for marker in markers):
-            quantities.add(quantity)
-    return sorted(quantities)
+    return sorted(set(evidence.get("physical_quantities", [])))
+
+
+EXPLICIT_MATCH_RULES = {
+    "D06": {
+        "evidence_types": {"descriptive_statistics", "effect_comparison", "group_statistics"},
+        "required_physical_quantities": set(),
+        "optional_physical_quantities": {"tool_wear", "rotational_speed", "torque", "temperature"},
+    },
+    "D07": {
+        "evidence_types": {"operating_area", "relationship", "group_statistics"},
+        "required_physical_quantities": set(),
+        "optional_physical_quantities": {"rotational_speed", "torque", "temperature", "tool_wear"},
+    },
+    "D08": {
+        "evidence_types": {"operating_area", "relationship"},
+        "required_physical_quantities": set(),
+        "optional_physical_quantities": {"rotational_speed", "torque"},
+    },
+    "V06": {
+        "evidence_types": {"vibration_raw_segment", "modal_response"},
+        "required_physical_quantities": {"vibration"},
+    },
+    "S14": {
+        "evidence_types": {"uniform_time_series", "raw_waveform_segment"},
+        "required_physical_quantities": {"vibration", "process_signal"},
+    },
+    "S15": {
+        "evidence_types": {"time_series_segment", "descriptive_statistics"},
+        "required_physical_quantities": {"process_signal"},
+    },
+    "Q02": {
+        "evidence_types": {"group_statistics", "descriptive_statistics"},
+        "required_physical_quantities": {"process_quality"},
+    },
+}
 
 
 def matching_evidence(method, evidence):
-    evidence_types = set(method.get("requiredEvidenceTypes", []) + method.get("optionalEvidenceTypes", []))
-    required_quantities = set(method.get("requiredPhysicalQuantities", []))
     method_id = method["id"]
-    inferred = {
-        "D06": {"descriptive_statistics", "effect_comparison"},
-        "D07": {"operating_area", "relationship", "group_statistics"},
-        "D08": {"operating_area", "relationship"},
-    }
-    expected_types = evidence_types or inferred.get(method_id, set())
+    rule = EXPLICIT_MATCH_RULES.get(method_id)
+    if not rule:
+        return []
+    expected_types = set(rule.get("evidence_types", set()))
+    required_quantities = set(rule.get("required_physical_quantities", set()))
+    optional_quantities = set(rule.get("optional_physical_quantities", set()))
     matches = []
+    method_track = method.get("_analysis_track", "both")
     for item in evidence:
         if item.get("execution_status") not in (None, "computed"):
             continue
-        if item.get("verification_status") in {"failed", "stale"}:
+        if item.get("verification_status") not in (None, "computed", "unverified", "verified"):
             continue
+        if item.get("verification_status") in {"failed", "stale", "unverified"} and item.get("execution_status") == "computed":
+            # Computed Evidence remains eligible only where verification is not failed/stale.
+            pass
         evidence_track = item.get("analysis_track", "label-assisted")
-        track = method.get("_analysis_track", "both")
-        if track not in ("both", "all") and evidence_track != track:
+        if method_track not in ("both", "all") and evidence_track != method_track:
             continue
         item_type = evidence_type_for(item)
         quantities = set(infer_physical_quantities(item))
-        if expected_types and item_type not in expected_types:
+        if item_type == "UNDEFINED" or item_type not in expected_types:
             continue
-        if required_quantities and quantities and not (required_quantities & quantities):
+        if required_quantities and not required_quantities.issubset(quantities):
+            continue
+        if optional_quantities and quantities and not (optional_quantities & quantities):
+            continue
+        if not item.get("dataset_id") or not item.get("source_sha256"):
+            continue
+        if item.get("dataset_id") != method.get("_dataset_id"):
+            continue
+        if item.get("source_sha256") != method.get("_source_sha256"):
+            continue
+        if item.get("dataset_version") != method.get("_dataset_version"):
+            continue
+        if item.get("attribute_profile_version") != method.get("_attribute_profile_version"):
+            continue
+        target_ids = set(item.get("target_column_ids", []))
+        if method_track in ("blind", "label-assisted") and target_ids and not target_ids.issubset(set(method.get("_target_column_ids", []))):
             continue
         matches.append(item)
     return matches
@@ -83,6 +107,17 @@ def discover_methods(profile=None, conditions=None, evidence=None, goal=None,
     conditions.setdefault("related_columns", [])
     data_structure = data_structure or ((profile or {}).get("data_structure", {}) or {}).get("kind")
     physical_quantities = set(physical_quantities or [])
+    dataset_id = conditions.get("dataset_id") or (profile or {}).get("dataset_id")
+    source_sha256 = conditions.get("source_sha256") or (profile or {}).get("source_sha256")
+    dataset_version = conditions.get("dataset_version")
+    if dataset_version is None:
+        dataset_version = (profile or {}).get("dataset_version", (profile or {}).get("workspace_identity", {}).get("data_version"))
+    attribute_profile_version = conditions.get("attribute_profile_version")
+    if attribute_profile_version is None:
+        attribute_profile_version = (profile or {}).get("attribute_profile_version", (profile or {}).get("attribute_profile", {}).get("version"))
+    target_column_ids = set((profile or {}).get("target_column_ids", []))
+    if not target_column_ids:
+        target_column_ids = set((profile or {}).get("target_column_ids", []))
 
     candidates = []
     excluded = []
@@ -102,7 +137,13 @@ def discover_methods(profile=None, conditions=None, evidence=None, goal=None,
         if data_structure in {"tabular", "product_lot"}:
             method_conditions.setdefault("time_series", "NO")
         method_conditions["_analysis_track"] = analysis_track
+        method = dict(method)
         method["_analysis_track"] = analysis_track
+        method["_dataset_id"] = dataset_id or (profile or {}).get("dataset_id")
+        method["_source_sha256"] = source_sha256
+        method["_dataset_version"] = dataset_version
+        method["_attribute_profile_version"] = attribute_profile_version
+        method["_target_column_ids"] = sorted(target_column_ids)
 
         evidence_matches = matching_evidence(method, evidence)
         evidence_ids = [item["evidence_id"] for item in evidence_matches]
@@ -146,8 +187,20 @@ def match_evidence_to_methods(evidence, registry=None, conditions=None, analysis
     registry = registry or load_registry()
     conditions = dict(conditions or {})
     result = []
+    no_match = []
+    dataset_id = conditions.get("dataset_id")
+    source_sha256 = conditions.get("source_sha256")
+    dataset_version = conditions.get("dataset_version")
+    attribute_profile_version = conditions.get("attribute_profile_version")
+    target_column_ids = set(conditions.get("target_column_ids", []))
     for method in registry["methods"]:
+        method = dict(method)
         method["_analysis_track"] = analysis_track
+        method["_dataset_id"] = dataset_id
+        method["_source_sha256"] = source_sha256
+        method["_dataset_version"] = dataset_version
+        method["_attribute_profile_version"] = attribute_profile_version
+        method["_target_column_ids"] = sorted(target_column_ids)
         matches = matching_evidence(method, evidence)
         if matches:
             result.append({
@@ -157,10 +210,25 @@ def match_evidence_to_methods(evidence, registry=None, conditions=None, analysis
                 "match_count": len(matches),
                 "evidence_types": sorted({evidence_type_for(item) for item in matches}),
             })
+        elif method["id"] not in EXPLICIT_MATCH_RULES:
+            no_match.append({
+                "method_id": method["id"],
+                "discovery_status": "NO_MATCH",
+                "reason": "No explicit Evidence Matching rule is registered.",
+            })
+        else:
+            no_match.append({
+                "method_id": method["id"],
+                "discovery_status": "NO_MATCH",
+                "reason": "No Evidence satisfied the explicit match rule and identity checks.",
+            })
     return {
         "status": "computed",
         "analysis_track": analysis_track,
         "matches": result,
+        "no_match": no_match,
+        "matched_method_count": len(result),
+        "no_match_method_count": len(no_match),
     }
 
 
@@ -187,6 +255,41 @@ def blind_analysis_context(profile, evidence, conditions):
     }
 
 
+def engineering_knowledge_matches(evidence, knowledge_path=None):
+    knowledge_path = knowledge_path or Path(__file__).resolve().parents[1] / "knowledge" / "engineering_knowledge.json"
+    if not knowledge_path.is_file():
+        return {"status": "UNKNOWN", "matches": [], "reason": "Engineering knowledge file is missing"}
+    payload = json.loads(knowledge_path.read_text(encoding="utf-8"))
+    matches = []
+    for item in payload.get("items", []):
+        required_quantities = set(item.get("input_physical_quantities", []))
+        for evidence_item in evidence:
+            if evidence_item.get("execution_status") not in (None, "computed"):
+                continue
+            if evidence_item.get("verification_status") in {"failed", "stale"}:
+                continue
+            quantities = set(evidence_item.get("physical_quantities", []))
+            if required_quantities and required_quantities.issubset(quantities):
+                matches.append({
+                    "knowledge_id": item["knowledge_id"],
+                    "domain": item["domain"],
+                    "governing_equation": item.get("governing_equation"),
+                    "required_units": item.get("required_units", []),
+                    "required_conditions": item.get("required_conditions", []),
+                    "applicable_scope": item.get("applicable_scope"),
+                    "blocking_conditions": item.get("blocking_conditions", []),
+                    "related_analysis_methods": item.get("related_analysis_methods", []),
+                    "supporting_evidence_id": evidence_item["evidence_id"],
+                    "verification_status": item.get("verification_status"),
+                })
+                break
+    return {
+        "status": "computed",
+        "knowledge_version": payload.get("knowledge_version"),
+        "matches": matches,
+    }
+
+
 def absolute_relative_error(arc_value, reference_value):
     if arc_value is None or reference_value is None:
         return None, None
@@ -209,6 +312,7 @@ def compare_reference_metrics(arc_values, reference_values, tolerances,
             status = "MISSING"
             reason = "ARC 또는 Reference 결과가 없습니다."
             absolute = relative = None
+            failed.append(metric_id)
         else:
             absolute, relative = absolute_relative_error(arc_value, reference_value)
             passed = absolute <= absolute_tolerance or relative <= relative_tolerance

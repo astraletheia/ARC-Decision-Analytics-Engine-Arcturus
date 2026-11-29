@@ -1,6 +1,85 @@
 import uuid
 
 
+def evaluate_rule_tri(rule, conditions):
+    op = rule.get("op")
+    if op in {"is", "eq"}:
+        condition_id = rule["id"]
+        actual = conditions.get(condition_id, "UNKNOWN")
+        if actual in (None, "", "UNKNOWN"):
+            return "UNKNOWN", condition_id
+        matched = actual == rule.get("value")
+        return ("TRUE" if matched else "FALSE"), condition_id
+    if op == "known":
+        condition_id = rule["id"]
+        actual = conditions.get(condition_id)
+        if actual in (None, "", "UNKNOWN"):
+            return "UNKNOWN", condition_id
+        return "TRUE", condition_id
+    if op in {"gte", "gt", "lte", "lt", "between"}:
+        condition_id = rule["id"]
+        actual = conditions.get(condition_id)
+        if actual in (None, "", "UNKNOWN"):
+            return "UNKNOWN", condition_id
+        try:
+            if op == "gte":
+                matched = actual >= rule["value"]
+            elif op == "gt":
+                matched = actual > rule["value"]
+            elif op == "lte":
+                matched = actual <= rule["value"]
+            elif op == "lt":
+                matched = actual < rule["value"]
+            else:
+                matched = rule["min"] <= actual <= rule["max"]
+            return ("TRUE" if matched else "FALSE"), condition_id
+        except (TypeError, ValueError):
+            return "UNKNOWN", condition_id
+    if op == "or":
+        values = [evaluate_rule_tri(item, conditions) for item in rule.get("rules", [])]
+        states = [value for value, _ in values]
+        if "TRUE" in states:
+            state = "TRUE"
+        elif "UNKNOWN" in states:
+            state = "UNKNOWN"
+        else:
+            state = "FALSE"
+        return state, ",".join(ids for _, ids in values)
+    if op == "and":
+        values = [evaluate_rule_tri(item, conditions) for item in rule.get("rules", [])]
+        states = [value for value, _ in values]
+        if "FALSE" in states:
+            state = "FALSE"
+        elif "UNKNOWN" in states:
+            state = "UNKNOWN"
+        else:
+            state = "TRUE"
+        return state, ",".join(ids for _, ids in values)
+    if op == "not":
+        state, condition_ids = evaluate_rule_tri(rule["rule"], conditions)
+        return ({"TRUE": "FALSE", "FALSE": "TRUE", "UNKNOWN": "UNKNOWN"}[state], condition_ids)
+    if op == "method":
+        condition_id = "method_" + rule["id"]
+        actual = conditions.get(condition_id)
+        if actual in (None, "", "UNKNOWN"):
+            return "UNKNOWN", condition_id
+        return ("TRUE" if actual == "READY" else "FALSE"), condition_id
+    if op == "if":
+        when, _ = evaluate_rule_tri(rule["when"], conditions)
+        if when == "UNKNOWN":
+            then_state, then_ids = evaluate_rule_tri(rule["then"], conditions)
+            else_state, else_ids = evaluate_rule_tri(rule["else"], conditions)
+            return ("UNKNOWN" if then_state != else_state else then_state,
+                    then_ids + "," + else_ids)
+        branch = rule["then"] if when == "TRUE" else rule["else"]
+        return evaluate_rule_tri(branch, conditions)
+    if op == "const":
+        return ("TRUE" if rule.get("value") in ("YES", "TRUE", True) else
+                "FALSE" if rule.get("value") in ("NO", "FALSE", False) else "UNKNOWN",
+                rule.get("id", "const"))
+    return "UNKNOWN", rule.get("id", op)
+
+
 def evaluate_rule(rule, conditions):
     op = rule.get("op")
     if op == "is":
@@ -79,16 +158,15 @@ def evaluate_method(method, conditions, evidence_ids=None, rule_version="arc-exp
         failed = []
         unknown = []
         for rule in rules:
-            ok, condition_ids = evaluate_rule(rule, conditions)
+            state, condition_ids = evaluate_rule_tri(rule, conditions)
             ids = condition_ids.split(",") if isinstance(condition_ids, str) else [str(condition_ids)]
-            for condition_id in ids:
-                actual = conditions.get(condition_id)
-                if ok:
+            for condition_id in sorted(set(ids)):
+                if state == "TRUE":
                     passed.append(condition_id)
-                elif actual in (None, "", "UNKNOWN"):
-                    unknown.append(condition_id)
-                else:
+                elif state == "FALSE":
                     failed.append(condition_id)
+                else:
+                    unknown.append(condition_id)
         return {"passed": sorted(set(passed)), "failed": sorted(set(failed)), "unknown": sorted(set(unknown))}
 
     required_result = evaluate_rules(required)
@@ -99,7 +177,7 @@ def evaluate_method(method, conditions, evidence_ids=None, rule_version="arc-exp
         status = "BLOCKED"
     elif required_result["unknown"] or blocking_result["unknown"]:
         status = "UNKNOWN"
-    elif recommended_result["unknown"]:
+    elif recommended_result["unknown"] or recommended_result["failed"]:
         status = "CONDITIONAL"
     elif required_result["unknown"]:
         status = "UNKNOWN"

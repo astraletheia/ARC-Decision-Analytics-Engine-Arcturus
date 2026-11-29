@@ -218,7 +218,7 @@ def run():
             else: st.info('아직 생성된 Evidence가 없습니다.')
     elif page=='Deep Routing':
         from app.exp001 import render_routing
-        render_routing(data,state['purpose'])
+        render_routing(data,state['purpose'],did)
     elif page=='Decision Engine':
         if data and data.get('audit_state',{}).get('status') in {'failed','saved_result','source_required'}:
             st.info('최신 입력에 대한 감사가 준비되지 않았습니다. Data Audit에서 설정 또는 원본 연결을 확인하세요.');return
