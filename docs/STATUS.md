@@ -1,6 +1,6 @@
 # ARC 현재 상태
 
-2026-11-29 · v0.1.0 개발 중 · Data Inspection & Attribute Management.
+2026-11-29 · v0.0.1 개발 중 · Data Inspection & Attribute Management.
 
 | 영역 | 현재 구현 | 남은 범위 |
 |---|---|---|

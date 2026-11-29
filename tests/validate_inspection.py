@@ -15,7 +15,7 @@ from data_engine.preprocessing import preview,commit,undo
 
 def run():
     baseline=json.loads((ROOT/'legacy/alt_history/docs/KAMP_VALIDATION.json').read_text(encoding='utf-8'))
-    prior=json.loads((ROOT/'docs/validation/v0.1.0-baseline.json').read_text(encoding='utf-8'))
+    prior=json.loads((ROOT/'docs/validation/v0.0.1-baseline.json').read_text(encoding='utf-8'))
     expected_sha={x['file']:x['source_sha256'] for x in prior['actual_csv_cases']}
     paths=[next(ROOT.parent.glob('보유데이터셋/**/ai4i2020.csv'))]+[ROOT.parent/'제조데이터분석/data'/x['source_file'] for x in baseline]
     results=[]

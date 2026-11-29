@@ -28,7 +28,7 @@ Raw bytes는 data.raw와 metadata.sha256으로 검증한다. Working은 frame, r
 
 ## Attribute Profile 1.0
 
-[JSON Schema](attribute_profile.schema.json)는 앱 버전 0.1.0과 독립적이다. 프로필은 identity(dataset_id, source_file, source_sha256, data_version), dataset_attributes, column_attributes(안정 컬럼 ID→이름/속성), information_sources, unknown_information, conflicts, version, created_at, updated_at으로 구성한다.
+[JSON Schema](attribute_profile.schema.json)는 앱 버전 0.0.1과 독립적이다. 프로필은 identity(dataset_id, source_file, source_sha256, data_version), dataset_attributes, column_attributes(안정 컬럼 ID→이름/속성), information_sources, unknown_information, conflicts, version, created_at, updated_at으로 구성한다.
 
 각 속성은 attribute_id, claims[], selected를 갖는다. claim은 value, verification_status, information_source, evidence, description, updated_at을 가진다. 수치 미확인은 null+UNKNOWN이다. 의미·역할·자료형·단위·통계 유형·척도·물리 범위·규격/관리 한계·센서/라벨 조건은 독립 속성이다. 사용자 정의 속성도 같은 계약을 따른다.
 

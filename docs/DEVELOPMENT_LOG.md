@@ -1,12 +1,12 @@
 # ARC Development Log
 
-## 2026-11-29 — v0.1.0 계보 재정립
+## 2026-11-29 — v0.0.1 계보 재정립
 
 사용자 요청에 따라 외부 프로젝트 정의서를 읽고 새 프로젝트 정체성을 ARC(아크투러스), Analysis Routing Core로 정했다. 정의서의 계획은 개발 기준으로 반영하고 모든 기능의 즉시 구현·릴리스·외부 공개 지시로 해석하지 않았다.
 
 재정립 직전 소스·설정·문서 82개를 해시와 함께 보존했다. 기존 archive와 문서·과거 버전 전용 검증 스크립트를 legacy/alt_history/로 이관했다. 원문 정의서는 바이트 그대로 보존했다. 제조 원본·과거 프로젝트 결과·Git 이력은 변경하지 않았다.
 
-폴더/진입점·화면·보고서·JS 연결·AI 설정 이름·현재 문서를 ARC 기준으로 정리했다. VERSION은 0.1.0이며 개발 중으로 표시한다. 선행 Registry와 감사 계산은 재사용한다. 전처리·핵심 EDA 표준화·근거 기반 추천·KPI 실증은 미완료 목표로 남긴다. 검증 결과는 [VALIDATION](VALIDATION.md)에 별도로 기록한다.
+폴더/진입점·화면·보고서·JS 연결·AI 설정 이름·현재 문서를 ARC 기준으로 정리했다. VERSION은 0.0.1이며 개발 중으로 표시한다. 선행 Registry와 감사 계산은 재사용한다. 전처리·핵심 EDA 표준화·근거 기반 추천·KPI 실증은 미완료 목표로 남긴다. 검증 결과는 [VALIDATION](VALIDATION.md)에 별도로 기록한다.
 
 Python 72개, JavaScript 자체 점검 12개와 추가 단언, 실제 CSV 5개, 새 경로의 Streamlit 런타임 및 HTML 내보내기 검증을 통과했다. 원본 CSV·정의서와 지식 Registry를 보존했다. 사용자용 서버는 ARC.py 진입점으로 재시작하며 테스트용 agent API 서버는 검증 후 종료한다.
 
@@ -46,7 +46,7 @@ P1의 물리 허용범위/MAD/포화·복제 컬럼·다중 CSV 비교/병합은
 
 ### 후속 준비
 
-analysis_contract는 데이터/속성 버전·행/컬럼 ID·Feature 집합·검사·관측 구조·Attribute Profile·Evidence/Decision 필드 계약을 제공한다. 현재 Audit와 검토된 공통 센서 사실은 기존 조건 브리지에 전달한다. Knowledge Registry의 내용을 바꾸지 않았다. 완전한 Evidence Registry 및 Decision History UI·추천 엔진 확장은 이 계약을 기준으로 이어간다. 버전은 0.1.0을 유지하며 릴리스·원격 Push·Git 이력 삭제를 하지 않았다.
+analysis_contract는 데이터/속성 버전·행/컬럼 ID·Feature 집합·검사·관측 구조·Attribute Profile·Evidence/Decision 필드 계약을 제공한다. 현재 Audit와 검토된 공통 센서 사실은 기존 조건 브리지에 전달한다. Knowledge Registry의 내용을 바꾸지 않았다. 완전한 Evidence Registry 및 Decision History UI·추천 엔진 확장은 이 계약을 기준으로 이어간다. 버전은 0.0.1을 유지하며 릴리스·원격 Push·Git 이력 삭제를 하지 않았다.
 
 ## 2026-11-29 — ARC-EXP-001 TASK 001~초기 구현
 

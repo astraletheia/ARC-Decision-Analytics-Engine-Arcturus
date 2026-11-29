@@ -170,10 +170,10 @@ def run():
                 st.button('README 연결 및 AI 인덱스 해석',on_click=navigate,args=('AI Index',),key='go_ai_'+did)
                 from data_engine.semantics import role_proposals
                 proposals=role_proposals(df)
-                if data.get('role_inference_version')!='arc-0.1.0':
+                if data.get('role_inference_version')!='arc-0.0.1':
                     st.info('이 Dataset은 이전 분류 규칙으로 등록됐습니다. 최신 자동 후보를 적용한 뒤 역할을 검토하세요.')
                     if st.button('현재 기준의 자동 역할 후보로 갱신',key='refresh_roles_'+did):
-                        data['roles']=infer_roles(df);data['role_confirmations']={};data['role_inference_version']='arc-0.1.0'
+                        data['roles']=infer_roles(df);data['role_confirmations']={};data['role_inference_version']='arc-0.0.1'
                         if data.get('index_spec'): data['index_spec']['status']='stale'
                         ensure_audit(data,pid,did,state['purpose'])
                         st.rerun()

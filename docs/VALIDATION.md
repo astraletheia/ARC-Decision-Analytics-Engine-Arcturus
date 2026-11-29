@@ -1,6 +1,6 @@
 # ARC Validation
 
-버전 0.1.0 개발 기반의 이름·경로 전환 및 계승 기능 회귀를 검증한다. 과거 버전 검증은 legacy/alt_history/docs/에 보존하며 ARC의 신규 결과로 간주하지 않는다.
+버전 0.0.1 개발 기반의 이름·경로 전환 및 계승 기능 회귀를 검증한다. 과거 버전 검증은 legacy/alt_history/docs/에 보존하며 ARC의 신규 결과로 간주하지 않는다.
 
 ## 재현 명령
 
@@ -14,7 +14,7 @@ python -m tests.validate_automatic_audit
 
 실데이터 검증 스크립트는 상위 작업 폴더의 보유데이터셋/ 내 AI4I와 제조데이터분석/data/ 내 기존 KAMP CSV 4개가 필요하다. 없으면 해당 파일을 제공해야 하며 모의 데이터 통과로 대체하지 않는다.
 
-기초 회귀가 통과하더라도 승인 전처리·전체 EDA 근거 통합·추천 KPI·물리적 타당성·고장 원인 정확도·실제 AI 호출·대용량 처리·전체 v0.1.0 릴리스 완료를 뜻하지 않는다.
+기초 회귀가 통과하더라도 승인 전처리·전체 EDA 근거 통합·추천 KPI·물리적 타당성·고장 원인 정확도·실제 AI 호출·대용량 처리·전체 v0.0.1 릴리스 완료를 뜻하지 않는다.
 
 ## 2026-11-29 — 새 계보 전환 검증
 
@@ -27,7 +27,7 @@ python -m tests.validate_automatic_audit
 | 원본 불변 | PASS | CSV 입력 SHA-256 전후 일치, 외부 AI 호출 0회 |
 | 과거 자산 보존 | PASS | 재정립 직전 82개 사본·이관 문서 해시, 이전 소스·Registry 동일성 |
 | 현재 문서 링크 | PASS | README·로드맵·체인지로그·docs의 로컬 Markdown 링크 |
-| 실제 Streamlit 런타임 | PASS, ready | ARC 제목·v0.1.0·아크투러스·개발 중 표시, 예외 없음 |
+| 실제 Streamlit 런타임 | PASS, ready | ARC 제목·v0.0.1·아크투러스·개발 중 표시, 예외 없음 |
 | HTML 내보내기 | PASS | ARC.py --export-html, ARC 이름·버전·JS 연결 토큰 검사 |
 
 | 데이터 | 행 수 | 결과 |

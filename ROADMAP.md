@@ -1,4 +1,4 @@
-# ARC v0.1.0 Roadmap
+# ARC v0.0.1 Roadmap
 
 ARC(아크투러스)는 **Analysis Routing Core — 분석 경로 결정 엔진**이다. 데이터 특성에 따라 적절한 분석 경로를 결정한다. 현재 단계는 Data Inspection & Attribute Management이며, 기반 검증 이후 General EDA & Analysis Routing으로 진행한다. 상세 범위는 [정의서](docs/PROJECT_DEFINITION.md), 실제 구현 여부는 [STATUS](docs/STATUS.md)를 따른다.
 
@@ -9,12 +9,12 @@ ARC(아크투러스)는 **Analysis Routing Core — 분석 경로 결정 엔진*
 | M0 기반 정리·Audit | 사용자 확인 매핑, Unknown, 데이터/라벨/시간 감사 | AI4I·KAMP 회귀, 원본 불변, 누수 방지, 미확인 보존 | 검사·속성·승인 사본·이력 P0 구현 및 검증 |
 | M1 핵심 EDA | 필수 통계·분포·관계·그룹 분석의 선택 실행 | 전제별 실행/보류 구분, 표준 근거·출처 출력 | 일부 기초 시각화 재사용, 통합 목표 미완료 |
 | M2 근거 기반 Routing | 추천·근거·전제·한계·우선순위·다음 행동 | 실제 EDA 근거→Registry→추천 연결, 부적합 차단 | 기존 조건 엔진 재사용, 통합 목표 미완료 |
-| M3 v0.1.0 실증·릴리스 | 재현 가능한 보고서·KPI·체크리스트 | AI4I/KAMP와 수동 대비 측정, 한계 공개 | 예정 |
-| M4 협업 검토 | 정통맨 대상 시연·역할 협의 | v0.1.0 실증 이후 협업 여부 결정 | 미합의·예정 |
+| M3 v0.0.1 실증·릴리스 | 재현 가능한 보고서·KPI·체크리스트 | AI4I/KAMP와 수동 대비 측정, 한계 공개 | 예정 |
+| M4 협업 검토 | 정통맨 대상 시연·역할 협의 | v0.0.1 실증 이후 협업 여부 결정 | 미합의·예정 |
 | M5 DACON 실전 | 실제 문제 기반 개선 기록 | 분석 시간·추천 활용성·누락 기록 | 예정 |
 | M6 KAMP 실전 | 공식 일정·과제에 따른 검증 | 공고 확인 후 과제·데이터 기준 확정 | 일정 미확정 |
 
-## 현재 단계와 v0.1.0 범위
+## 현재 단계와 v0.0.1 범위
 
 현재 P0는 Inspection / Attribute Mapping / 외부 Profile / 승인 Preparation / Operation History / 후속 계약이다. P1은 선택적 후속 범위이며 P0 완료를 지연시키지 않는다. 구현 결과와 남은 범위는 docs/STATUS.md를 따른다.
 

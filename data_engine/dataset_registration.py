@@ -19,5 +19,5 @@ def register_csv(datasets, name, raw, role='Unknown', encoding='auto', separator
     frame,metadata=read_csv(raw,encoding,separator)
     metadata.update(filename=name.replace('\\','/').split('/')[-1],role=role,role_source='user' if role!='Unknown' else 'unknown')
     did='dataset_'+uuid.uuid4().hex[:12]
-    datasets[did]={'raw':raw,'metadata':metadata,'roles':infer_roles(frame),'role_inference_version':'arc-0.1.0'}
+    datasets[did]={'raw':raw,'metadata':metadata,'roles':infer_roles(frame),'role_inference_version':'arc-0.0.1'}
     return did,'registered'

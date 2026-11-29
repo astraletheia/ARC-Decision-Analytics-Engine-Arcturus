@@ -1,9 +1,9 @@
-# ARCTURUS / ARC v0.1.0 프로젝트 정의
+# ARCTURUS / ARC v0.0.1 프로젝트 정의
 
 - Full Name: **Analysis Routing Core — 분석 경로 결정 엔진**
 - Classification: Engineering Analysis Accelerator
 - Current Phase: **Data Inspection & Attribute Management**
-- Version: **0.1.0, 개발 중 / Unreleased**
+- Version: **0.0.1, 개발 중 / Unreleased**
 - 기준일: 2026-11-29
 
 ## 목적

@@ -1,6 +1,6 @@
 # ARC development rules
 
-현재 개인 주도 개발이다. 아래 담당 표는 v0.1.0 시연 후 협업 시 검토할 제안이며 확정된 공동 개발 체계가 아니다. 코드 버전은 0.1.0, 상태는 개발 중이다.
+현재 개인 주도 개발이다. 아래 담당 표는 v0.0.1 시연 후 협업 시 검토할 제안이며 확정된 공동 개발 체계가 아니다. 코드 버전은 0.0.1, 상태는 개발 중이다.
 
 ## 담당 영역과 파일 관리
 
@@ -56,7 +56,7 @@
 - Do not modify original KAMP analysis scripts during infrastructure work.
 - No destructive Git operations or remote push without authorization.
 
-## ARC v0.1.0 scope
+## ARC v0.0.1 scope
 
 - Follow docs/PROJECT_DEFINITION.md, ROADMAP.md and docs/STATUS.md. Distinguish planned, implemented, computed and validated states.
 - The milestone is Audit → approved preprocessing → core EDA → evidence → analysis routing. Do not mark the full milestone complete from inherited regression tests.
